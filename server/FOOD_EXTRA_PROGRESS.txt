@@ -1,0 +1,31 @@
+FOOD EXTRA (CONTRACT ADDENDUM G1-B keys on food entries) - progress
+Task: keep sugars_g, fiber_g, salt_g, sat_fat_g, grams, portion and ANY unknown food keys through sync.
+Status: DONE (not committed). Only server\main.py changed + new tests\test_food_extra.py + this file.
+
+Changes (server\main.py only):
+- food DDL gains `extra TEXT NOT NULL DEFAULT '{}'` (fresh databases).
+- init_db: existing food table without `extra` -> copy DB to <db>.bak-v17 once (same shutil.copy2 pattern as the
+  bak-v02..bak-v13 migrations), then _DB.add_column(c, "food", "extra", ...) inside the init transaction.
+  Idempotent: second run finds the column, makes no backup.
+- class Food: model_config extra="allow".
+- clean_food_extra(model_extra) -> JSON text for the column; row_to_food merges extra under the column values
+  (a stored extra key can never override a known key). Used by POST /api/sync (push + pull) and GET /api/food.
+- No other table, endpoint or module changed. mcp_tools add_food INSERT leaves extra at its '{}' default.
+
+Behaviour (documented in main.py above clean_food_extra):
+- sugars_g/fiber_g/salt_g/sat_fat_g/grams: finite, >= 0, <= 100000; null kept as null; anything else -> key dropped
+  (lenient like every other field: never a 422). Numeric strings ("3") are accepted, same rule as protein_g.
+- portion: object or dropped; kind/basis/unit strings capped 20 chars; value/pack_g number rule (pack_g may be null);
+  approx bool; bad parts dropped; unknown sub-keys kept.
+- unknown keys kept; NaN/Infinity inside -> null; nesting deeper than 8 -> null (pull always valid JSON).
+- server-owned names (user_id, device_id, server_modified, extra) are never stored as extra.
+- SIZE CAP 8 KB (UTF-8 of the cleaned JSON): when over, ALL unknown keys (and unknown portion sub-keys) are dropped,
+  the typed G1-B keys are kept; the entry and its old columns are always stored.
+- Last write wins on the whole entry (same as workouts/routines): a newer push WITHOUT the extra keys clears them.
+
+Tests (server\.venv\Scripts\python.exe, temp data, spare ports, sequential):
+  test_food_extra 36/36, test_v06 98, test_v095 65, test_v120 9, test_v130 125, test_vault 137,
+  test_control_layer 151, test_reports 99, test_labels 108, test_products 112, test_stdio_cli 30 - all pass.
+  Extra: test_v073 54, test_v07 136, test_v08 55 - all pass.
+Not verified: the live server (port 8000, server\data) was not touched or restarted; its migration runs on its next
+start and will write server\data\gymbuddy db .bak-v17 first.

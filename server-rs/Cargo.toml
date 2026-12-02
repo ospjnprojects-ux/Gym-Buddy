@@ -1,0 +1,74 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/sync",
+    "crates/files",
+    "crates/products",
+    "crates/reports",
+    "crates/labels",
+    "crates/admin",
+    "crates/server",
+    "tools/loadtest",
+]
+
+[workspace.package]
+version = "0.17.0"
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.80"
+publish = false
+
+[workspace.dependencies]
+gb-core = { path = "crates/core" }
+gb-sync = { path = "crates/sync" }
+gb-files = { path = "crates/files" }
+gb-products = { path = "crates/products" }
+gb-reports = { path = "crates/reports" }
+gb-labels = { path = "crates/labels" }
+gb-admin = { path = "crates/admin" }
+
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "fs", "io-util", "process", "signal", "sync", "time"] }
+axum = { version = "0.7", default-features = false, features = ["json", "query", "tokio", "http1", "matched-path", "original-uri"] }
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio", "server", "server-graceful", "http1", "service"] }
+http = "1"
+http-body = "1"
+http-body-util = "0.1"
+tower = { version = "0.5", default-features = false, features = ["util"] }
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+tokio-util = { version = "0.7", features = ["io"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+serde_path_to_error = "0.1"
+rusqlite = { version = "0.32", features = ["bundled", "backup"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+scrypt = { version = "0.11", default-features = false }
+sha2 = "0.10"
+sha1 = "0.10"
+hex = "0.4"
+base64 = "0.22"
+subtle = "2"
+rand = { version = "0.8", default-features = false, features = ["std", "std_rng", "getrandom"] }
+regex = { version = "1", default-features = false, features = ["std", "perf", "unicode"] }
+fancy-regex = "0.13"
+parking_lot = "0.12"
+
+[profile.dev]
+debug = false
+incremental = false
+
+# scrypt (logins), sqlite and json are slow unoptimised: optimise dependencies even in dev builds
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+# panic = "abort" is NOT used on purpose: a bug in one request handler must answer 500 (SPEC 2.6) and keep the
+# server running; the middleware catches the unwind. Abort would take every phone's connection down with it.
+panic = "unwind"
+strip = true
+debug = false

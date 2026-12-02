@@ -1,0 +1,15 @@
+{
+  "min_build": 16,
+  "major": [
+    "Problem reports: when something goes wrong in the app, it is noted on this phone (the last 200) so bugs can be found and fixed. A report holds only the app version, phone model, Android version, the screen, the error and the names of the last screens; never your food, workouts, notes, names, places, photos, barcodes or passwords",
+    "New setting 'Send problem reports': Off, Ask each time (the default) or Always. 'Ask each time' shows exactly what would be sent after a problem, with Send once, Always send and Not now",
+    "Settings > Diagnostics: see every report, the exact text that is sent, Copy it, Send it or Clear the list. 'Send report' there always works, even with the setting Off",
+    "Reports go only to your own server. Without a connection they wait on the phone and are sent later",
+    "Label reading gets better over time: when product sharing is on, confirming a label also sends what the phone read next to what you confirmed (product data only, nothing about you), so the reading can be measured and improved",
+    "Fewer wrong numbers from label reading: units are checked (a nutrient is never in litres, a 330 l serving is read as ml), values must add up, the printed % daily-value column is used as a second check, look-alike digits (6 and 9, 1 and 7, 0 and 8) get an amber 'Use X' suggestion, and misspelt words are repaired and marked. Nothing is changed silently except a lost decimal point; you always confirm"
+  ],
+  "minor": [
+    "Feedback: a bug can carry a problem snapshot (switch off by default)",
+    "If the app crashes completely, the crash is noted and offered as a report the next time you open it"
+  ]
+}

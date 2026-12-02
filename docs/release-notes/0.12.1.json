@@ -1,0 +1,11 @@
+{
+  "min_build": 16,
+  "major": [
+    "The sets bars now sit inside the expanded exercise, so you can change sets right where you are",
+    "The pen opens the full editor in place, with Save as new normal or Just this workout"
+  ],
+  "minor": [
+    "A small Save as new normal button appears when your sets differ from the session, with Undo",
+    "Save as new normal writes to Main, or to the variant you are using"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+ "format": 1,
+ "version": 1,
+ "per": "100 g edible portion",
+ "unknown": "null is UNKNOWN, never 0",
+ "nutrients": [
+  {
+   "key": "energy_kcal",
+   "en": "Energy",
+   "unit": "kcal",
+   "group": "macro",
+   "max": 900
+  },
+  {
+   "key": "protein_g",
+   "en": "Protein",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "carbs_g",
+   "en": "Carbohydrate",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "sugars_g",
+   "en": "of which sugars",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "fibre_g",
+   "en": "Fibre",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "fat_g",
+   "en": "Fat",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "sat_fat_g",
+   "en": "of which saturated",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "mono_fat_g",
+   "en": "of which monounsaturated",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "poly_fat_g",
+   "en": "of which polyunsaturated",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "trans_fat_g",
+   "en": "of which trans",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "cholesterol_mg",
+   "en": "Cholesterol",
+   "unit": "mg",
+   "group": "macro",
+   "max": 5000
+  },
+  {
+   "key": "water_g",
+   "en": "Water",
+   "unit": "g",
+   "group": "macro",
+   "max": 100
+  },
+  {
+   "key": "calcium_mg",
+   "en": "Calcium",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 3000
+  },
+  {
+   "key": "iron_mg",
+   "en": "Iron",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 150
+  },
+  {
+   "key": "magnesium_mg",
+   "en": "Magnesium",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 1000
+  },
+  {
+   "key": "phosphorus_mg",
+   "en": "Phosphorus",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 2000
+  },
+  {
+   "key": "potassium_mg",
+   "en": "Potassium",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 10000
+  },
+  {
+   "key": "sodium_mg",
+   "en": "Sodium",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 40000
+  },
+  {
+   "key": "zinc_mg",
+   "en": "Zinc",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 100
+  },
+  {
+   "key": "copper_mg",
+   "en": "Copper",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 20
+  },
+  {
+   "key": "manganese_mg",
+   "en": "Manganese",
+   "unit": "mg",
+   "group": "mineral",
+   "max": 100
+  },
+  {
+   "key": "selenium_ug",
+   "en": "Selenium",
+   "unit": "ug",
+   "group": "mineral",
+   "max": 2000
+  },
+  {
+   "key": "iodine_ug",
+   "en": "Iodine",
+   "unit": "ug",
+   "group": "mineral",
+   "max": 10000
+  },
+  {
+   "key": "vit_a_rae_ug",
+   "en": "Vitamin A (RAE)",
+   "unit": "ug",
+   "group": "vitamin",
+   "max": 50000
+  },
+  {
+   "key": "vit_b1_mg",
+   "en": "Vitamin B1 (thiamine)",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 20
+  },
+  {
+   "key": "vit_b2_mg",
+   "en": "Vitamin B2 (riboflavin)",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 20
+  },
+  {
+   "key": "vit_b3_mg",
+   "en": "Vitamin B3 (niacin)",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 200
+  },
+  {
+   "key": "vit_b5_mg",
+   "en": "Vitamin B5 (pantothenic acid)",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 50
+  },
+  {
+   "key": "vit_b6_mg",
+   "en": "Vitamin B6",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 20
+  },
+  {
+   "key": "vit_b9_ug",
+   "en": "Vitamin B9 (folate)",
+   "unit": "ug",
+   "group": "vitamin",
+   "max": 5000
+  },
+  {
+   "key": "vit_b12_ug",
+   "en": "Vitamin B12",
+   "unit": "ug",
+   "group": "vitamin",
+   "max": 1000
+  },
+  {
+   "key": "vit_c_mg",
+   "en": "Vitamin C",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 3000
+  },
+  {
+   "key": "vit_d_ug",
+   "en": "Vitamin D",
+   "unit": "ug",
+   "group": "vitamin",
+   "max": 1000
+  },
+  {
+   "key": "vit_e_mg",
+   "en": "Vitamin E",
+   "unit": "mg",
+   "group": "vitamin",
+   "max": 500
+  },
+  {
+   "key": "vit_k_ug",
+   "en": "Vitamin K",
+   "unit": "ug",
+   "group": "vitamin",
+   "max": 5000
+  }
+ ]
+}

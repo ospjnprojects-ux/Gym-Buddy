@@ -1,0 +1,34 @@
+G1-B FOOD FLOW (ADDENDUM G1, agent B) - progress log
+=====================================================
+2026-11-07
+- Read CONTRACT G1 (+F1/F2/D2), BUILD_RULES, HANDOFF, food code, label_ui, label_read (read only), menu, server food sync.
+- Server finding (read only): server/main.py class Food(BaseModel) has NO extra="allow" and the food table has fixed
+  columns; row_to_food returns only the old keys -> the NEW FoodEntry keys (sugars_g, fiber_g, salt_g, sat_fat_g,
+  grams, portion) are DROPPED by the plain food sync. The phone keeps them locally (extra JSON column).
+- Plan (files):
+  lib/food_flow/portion.dart       pure: Nutrients, FoodPortion (wire map), FoodChoice, portion options, grams/nutrient math, entry builder
+  lib/food_flow/portion_memory.dart last portion per food (SharedPreferences, injectable)
+  lib/food_flow/portion_step.dart  PortionPicker widget + showPortionSheet
+  lib/food_flow/scan_tray.dart     known-product tray (photo, per100/per pack, allergens, Eat, Edit, Crosscheck)
+  lib/food_flow/crosscheck.dart    crosscheck page (zoomed photo, boxes, OCR text, parsed, This is right / Type the real value)
+  lib/food_flow/add_food_sheet.dart search sheet (scanner icon in field, recents, menu items, Add a new food last)
+  lib/food_flow/food_flow.dart     orchestration: openAddFood / openScanFlow
+  lib/label_ui/net_quantity.dart   Net Qty / Net Wt parsing from OCR boxes and quantity strings
+  food_model.dart: typed sugars_g/fiber_g/salt_g/sat_fat_g/grams/portion; OffProduct.packG/packUnit; FoodDb.recent()
+  diet_screen.dart: round + FAB (key diet-add), dashboard hook line for agent C
+- WRITTEN + analyze clean (own files): portion.dart, portion_memory.dart, portion_step.dart, number_dialog.dart (own controller;
+  steppers.typeNumber disposes its controller during the dialog's exit animation -> "used after disposed" in tests),
+  scan_tray.dart, crosscheck.dart, add_food_sheet.dart, food_flow.dart, label_ui/net_quantity.dart; edits in food_model,
+  diet_screen (FAB + hook), food_sheet (name/template prefill; typed kcal/amount change clears G1 keys), label_values/
+  label_session/label_store/label_review (net quantity row, confirmField), menu_screen (eat button, injectable recents).
+- tests: g1b_model_test + g1b_ui_test 31/31 pass; g1b_golden_test 8 goldens generated and VIEWED (tray, crosscheck,
+  add sheet, portion step; light+dark). Clock for default meal injectable (foodFlowClock) so goldens are stable.
+- NEXT: regression run food*, menu*, label_ui*, v61, v62, diag*, widget_test; update broken goldens (menu rows, diet).
+- Regression (food*, menu*, label_ui*, v61, v62*, diag*, widget_test, g1b*): 321 pass, 7 failed -> goldens updated + VIEWED
+  (menu_list(_dark), menu_search_telugu_dark, menu_group_sheet: new 'Eat this' + button; food_ui_diet_entry: round + and
+  agent C's dashboard). Agent C replaced my hook line with NutritionDashboard (as planned).
+  STILL FAILING (not caused by G1-B): widget_test "Stored session -> four tabs..." expects 'Nothing logged for this day'
+  on screen; agent C's taller dashboard pushes it below the fold. Fix belongs to C / manager (scroll or skipOffstage).
+- flutter analyze (whole app): No issues found. Release notes appended to docs/release-notes/0.17.0.json.
+- Release APK build started via the lock.
+- Release APK built via the lock (114.9 MB, 457 s); not copied, not published, not committed, nothing run on a phone. DONE.

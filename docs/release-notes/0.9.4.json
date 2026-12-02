@@ -1,0 +1,12 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "The colour lines are straight again: plain vertical lines with straight links, no bending",
+    "The focused card is even taller, filling more of the screen",
+    "Opening and closing follow your finger: a card starts to collapse the moment your finger moves up or down, instead of waiting until you let go"
+  ],
+  "minor": [
+    "Smoother expand and collapse transitions on the Timeline",
+    "Rows still stay upright and simply move back and fade at the ends"
+  ]
+}

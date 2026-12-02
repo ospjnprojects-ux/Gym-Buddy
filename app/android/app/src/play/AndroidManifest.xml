@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play build ('play' flavor). Merged over src/main/AndroidManifest.xml.
+     Google Play does not allow an app to update itself from outside Play, so everything
+     the sideload build needs for self-updates is REMOVED here:
+       - REQUEST_INSTALL_PACKAGES ("Install unknown apps")
+       - UPDATE_PACKAGES_WITHOUT_USER_ACTION (silent self-update)
+       - the FileProvider that hands downloaded APKs to the installer
+       - the receiver of our own PackageInstaller sessions
+     Updates of the Play build come from Google Play only. Check with the merged manifest:
+     build/app/intermediates/merged_manifest/playRelease/.../AndroidManifest.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove"/>
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" tools:node="remove"/>
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.updates"
+            tools:node="remove"/>
+        <receiver android:name="com.gymbuddy.gymbuddy.UpdateResultReceiver" tools:node="remove"/>
+    </application>
+</manifest>

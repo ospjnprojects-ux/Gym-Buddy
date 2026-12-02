@@ -1,0 +1,15 @@
+﻿{
+  "min_build": 9,
+  "major": [
+    "End-of-session check-in: take a progress photo, log your body weight, and add a voice or text note (and a video if you like)",
+    "Diet: add what you ate each day with calories, or scan a barcode to fill in the nutrition automatically",
+    "Feedback: send ideas and bug reports to your server, with voice notes",
+    "Countdown exercises: run a timer for planks, wall sits and yoga, and stop early if you need to"
+  ],
+  "minor": [
+    "Progress now shows a body-weight chart and a photo timeline with side-by-side compare",
+    "New Diet tab in the bottom bar",
+    "The server app reads feedback and voice notes and plays them in the Users tab",
+    "Photos, voice notes and videos stay private and sync to your server only when you tap Sync"
+  ]
+}

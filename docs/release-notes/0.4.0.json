@@ -1,0 +1,12 @@
+﻿{
+  "major": [
+    "Plan your day: the Today tab now lists your sessions; create one (or start from a routine), tap it, and slide to start",
+    "Slide to start and slide to stop replace the old buttons",
+    "A new start-to-end time bar replaces the ticking timer and shows your total time when you finish"
+  ],
+  "minor": [
+    "Add exercise now sits at the end of the exercise list",
+    "One way to delete: press, hold and drag to the dustbin at the top; swipe right to duplicate an exercise, swipe left to edit",
+    "A friendly empty state on Today with one-tap routine shortcuts"
+  ]
+}

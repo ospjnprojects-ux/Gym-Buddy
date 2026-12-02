@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "count": 13,
+  "items": [
+    {"id": "mango", "name_en": "Mango", "name_te_draft": "మామిడి", "te_transliteration": "mamidi", "aliases": ["aam"], "group": "fruits", "origin": "native", "native_or_introduced": "native to India", "confidence": "verified-by-source", "uncertain": false, "scientific_name": "Mangifera indica", "ifct_code": "H010", "ifct_name": "Mango, ripe", "ifct_url": "https://example.org/ifct"},
+    {"id": "banana", "name_en": "Banana", "name_te_draft": "అరటి", "te_transliteration": "arati", "aliases": ["kela"], "group": "fruits", "origin": "native", "native_or_introduced": "native to India (Indo-Malayan)", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "papaya", "name_en": "Papaya", "name_te_draft": "బొప్పాయి", "te_transliteration": "boppayi", "aliases": [], "group": "fruits", "origin": "introduced", "native_or_introduced": "introduced (Americas, 16th c.)", "confidence": "draft", "uncertain": true},
+    {"id": "guava", "name_en": "Guava", "name_te_draft": "జామ", "te_transliteration": "jama", "aliases": [], "group": "fruits", "origin": "introduced", "native_or_introduced": "introduced (Americas)", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "tomato", "name_en": "Tomato", "name_te_draft": "టమాటా", "te_transliteration": "tamata", "aliases": ["tomatoes"], "group": "vegetables (kura)", "origin": "introduced", "native_or_introduced": "introduced (South America, 16th c.)", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "brinjal", "name_en": "Brinjal", "name_te_draft": "వంకాయ", "te_transliteration": "vankaya", "aliases": ["eggplant", "aubergine"], "group": "vegetables (kura)", "origin": "native", "native_or_introduced": "native to India", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "okra", "name_en": "Okra", "name_te_draft": "బెండకాయ", "te_transliteration": "bendakaya", "aliases": ["ladies finger"], "group": "vegetables (kura)", "origin": "unsure", "native_or_introduced": "unsure (India or Africa)", "confidence": "unsure", "uncertain": true},
+    {"id": "potato", "name_en": "Potato", "name_te_draft": "బంగాళాదుంప", "te_transliteration": "bangaladumpa", "aliases": [], "group": "vegetables (kura)", "origin": "introduced", "native_or_introduced": "introduced (Americas)", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "rice", "name_en": "Rice", "name_te_draft": "బియ్యం", "te_transliteration": "biyyam", "aliases": ["paddy"], "group": "cereals & millets", "origin": "native", "native_or_introduced": "native to India", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "wheat", "name_en": "Wheat", "name_te_draft": "గోధుమ", "te_transliteration": "godhuma", "aliases": [], "group": "cereals & millets", "origin": "na", "native_or_introduced": "N tradition", "confidence": "verified-by-source", "uncertain": false},
+    {"id": "ragi", "name_en": "Finger millet", "name_te_draft": "రాగి", "te_transliteration": "ragi", "aliases": ["nachni"], "group": "cereals & millets", "origin": "native", "native_or_introduced": "native to India", "confidence": "verified-by-owner", "uncertain": false},
+    {"id": "salt", "name_en": "Salt", "name_te_draft": "", "te_transliteration": "", "aliases": [], "group": "others", "origin": "unsure", "native_or_introduced": "unsure", "confidence": "unsure", "uncertain": true},
+    {"id": "", "name_en": "No id row is skipped"}
+  ]
+}

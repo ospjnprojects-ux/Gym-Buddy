@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview before Android 12 (previewImage). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="110dp" android:height="110dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="44dp" android:height="44dp" android:gravity="center" android:drawable="@drawable/ic_widget_flame" />
+</layer-list>

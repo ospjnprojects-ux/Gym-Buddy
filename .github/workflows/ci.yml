@@ -1,0 +1,95 @@
+# Continuous integration for GymBuddy.
+# - server: every plain-script test in server/tests (each exits non-zero on failure) on Windows,
+#   the platform the server is developed and run on (some tests cover Windows-only features).
+# - conformance: the black-box API suite in tests/conformance against a throw-away server
+#   (spare port 18000, temporary data folder).
+# - flutter-analyze: static analysis of the phone app and the Windows control panel.
+# Golden/widget tests are NOT run here: golden images are rendered on Windows with real fonts and
+# differ per OS. Run `flutter test` locally (see CONTRIBUTING.md).
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  server:
+    name: Server tests
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: server/requirements.txt
+      - name: Install server dependencies
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r server/requirements.txt psutil
+      - name: Run server tests
+        shell: pwsh
+        run: |
+          $failed = @()
+          foreach ($t in Get-ChildItem server/tests -Filter 'test_*.py' | Sort-Object Name) {
+            Write-Host "::group::$($t.Name)"
+            python $t.FullName
+            $code = $LASTEXITCODE
+            Write-Host "::endgroup::"
+            if ($code -ne 0) { $failed += $t.Name; Write-Host "::error::$($t.Name) failed (exit $code)" }
+          }
+          if ($failed.Count -gt 0) { Write-Host "Failed: $($failed -join ', ')"; exit 1 }
+          Write-Host "All server tests passed."
+
+  conformance:
+    name: API conformance
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: server/requirements.txt
+      - name: Install server dependencies
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r server/requirements.txt psutil
+      - name: Run conformance suite
+        shell: pwsh
+        env:
+          GYMBUDDY_TEST_PORT: "18000"
+        run: python tests/conformance/run.py
+
+  flutter-analyze:
+    name: Flutter analyze (${{ matrix.project }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [app, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: flutter pub get
+        working-directory: ${{ matrix.project }}
+        run: flutter pub get
+      - name: flutter analyze
+        working-directory: ${{ matrix.project }}
+        run: flutter analyze

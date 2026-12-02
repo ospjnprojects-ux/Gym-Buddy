@@ -1,0 +1,102 @@
+# Builds the Rust GymBuddy server (server-rs/) for the Jetson Nano (aarch64 Linux, fully static musl),
+# Linux x86_64 (static musl) and Windows x86_64, runs the unit tests and the black-box conformance suite
+# (tests/conformance) against the Linux x86_64 build, and uploads the binaries as workflow artifacts.
+# A tag `rust-v*` also attaches them to a GitHub release.
+name: rust-release
+
+on:
+  push:
+    paths: ["server-rs/**", "tests/conformance/**", "docs/api/**", ".github/workflows/rust-release.yml"]
+    tags: ["rust-v*"]
+  pull_request:
+    paths: ["server-rs/**", "tests/conformance/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-unknown-linux-musl, aarch64-unknown-linux-musl
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: server-rs
+      - name: Install zig + cargo-zigbuild (C cross compiler for the bundled SQLite)
+        run: |
+          python3 -m pip install --user ziglang==0.13.0
+          cargo install cargo-zigbuild --locked
+      - name: fmt + clippy
+        working-directory: server-rs
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace -- -D warnings
+      - name: unit tests
+        working-directory: server-rs
+        run: cargo test --workspace
+      - name: build x86_64 + aarch64 (static musl)
+        working-directory: server-rs
+        run: |
+          cargo zigbuild --release --target x86_64-unknown-linux-musl -p gymbuddy-server
+          cargo zigbuild --release --target aarch64-unknown-linux-musl -p gymbuddy-server
+          file target/aarch64-unknown-linux-musl/release/gymbuddy-server
+          ls -l target/*/release/gymbuddy-server
+      - name: conformance suite against the x86_64 build
+        run: |
+          python3 -m pip install --user httpx
+          python3 tests/conformance/run.py
+        env:
+          GYMBUDDY_SERVER_CMD: ${{ github.workspace }}/server-rs/target/x86_64-unknown-linux-musl/release/gymbuddy-server --port {port} --data {data}
+          GYMBUDDY_TEST_PORT: "18000"
+      - name: package
+        run: |
+          mkdir -p dist
+          cp server-rs/target/aarch64-unknown-linux-musl/release/gymbuddy-server dist/gymbuddy-server-aarch64-linux-musl
+          cp server-rs/target/x86_64-unknown-linux-musl/release/gymbuddy-server dist/gymbuddy-server-x86_64-linux-musl
+          (cd dist && sha256sum * > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gymbuddy-server-linux
+          path: dist/*
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: server-rs
+      - name: build
+        working-directory: server-rs
+        run: cargo build --release -p gymbuddy-server
+      - name: package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item server-rs/target/release/gymbuddy-server.exe dist/gymbuddy-server-x86_64-windows.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gymbuddy-server-windows
+          path: dist/*
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/rust-v')
+    needs: [linux, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*

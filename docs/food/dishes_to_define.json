@@ -1,0 +1,217 @@
+[
+ {
+  "id": "pachipulusu",
+  "name_en": "Pachi pulusu",
+  "name_te": "పచ్చిపులుసు",
+  "te_transliteration": "pachi pulusu",
+  "status": "described by owner",
+  "description": "A soupy, tangy stew eaten with rice. Raw vegetables are boiled directly in raw (uncooked) tamarind juice (gujju). Not a leaf or ingredient.",
+  "key_ingredient_ids": [
+   "tamarind",
+   "onion",
+   "green_chilli",
+   "curry_leaves",
+   "turmeric",
+   "salt"
+  ],
+  "notes": "Owner description. Exact vegetable list, spices and proportions still to be defined by owner."
+ },
+ {
+  "id": "pappu",
+  "name_en": "Pappu (dal)",
+  "name_te": "పప్పు",
+  "te_transliteration": "pappu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "mudda_pappu",
+  "name_en": "Mudda pappu",
+  "name_te": "ముద్దపప్పు",
+  "te_transliteration": "mudda pappu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "tomato_pappu",
+  "name_en": "Tomato pappu",
+  "name_te": "టమాటా పప్పు",
+  "te_transliteration": "tamata pappu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "sambar",
+  "name_en": "Sambar",
+  "name_te": "సాంబారు",
+  "te_transliteration": "sambaru",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "rasam",
+  "name_en": "Rasam (charu)",
+  "name_te": "చారు",
+  "te_transliteration": "chaaru",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "pulusu",
+  "name_en": "Pulusu",
+  "name_te": "పులుసు",
+  "te_transliteration": "pulusu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "gutti_vankaya",
+  "name_en": "Gutti vankaya kura",
+  "name_te": "గుత్తి వంకాయ కూర",
+  "te_transliteration": "gutti vankaya kura",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "gongura_pachadi",
+  "name_en": "Gongura pachadi",
+  "name_te": "గోంగూర పచ్చడి",
+  "te_transliteration": "gongura pachadi",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "avakaya",
+  "name_en": "Avakaya (mango pickle)",
+  "name_te": "ఆవకాయ",
+  "te_transliteration": "avakaya",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "pulihora",
+  "name_en": "Pulihora (tamarind rice)",
+  "name_te": "పులిహోర",
+  "te_transliteration": "pulihora",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "biryani",
+  "name_en": "Biryani",
+  "name_te": "బిర్యానీ",
+  "te_transliteration": "biryani",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "pesarattu",
+  "name_en": "Pesarattu",
+  "name_te": "పెసరట్టు",
+  "te_transliteration": "pesarattu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "idli",
+  "name_en": "Idli",
+  "name_te": "ఇడ్లీ",
+  "te_transliteration": "idli",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "dosa",
+  "name_en": "Dosa",
+  "name_te": "దోసె",
+  "te_transliteration": "dose",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "garelu",
+  "name_en": "Garelu (vada)",
+  "name_te": "గారెలు",
+  "te_transliteration": "garelu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "upma",
+  "name_en": "Upma",
+  "name_te": "ఉప్మా",
+  "te_transliteration": "upma",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "chepala_pulusu",
+  "name_en": "Chepala pulusu (fish stew)",
+  "name_te": "చేపల పులుసు",
+  "te_transliteration": "chepala pulusu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "natu_kodi_kura",
+  "name_en": "Naatu kodi kura (country chicken curry)",
+  "name_te": "నాటుకోడి కూర",
+  "te_transliteration": "naatu kodi kura",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "bobbatlu",
+  "name_en": "Bobbatlu (puran poli)",
+  "name_te": "బొబ్బట్లు",
+  "te_transliteration": "bobbatlu",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "perugu_annam",
+  "name_en": "Perugu annam (curd rice)",
+  "name_te": "పెరుగు అన్నం",
+  "te_transliteration": "perugu annam",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "kobbari_pachadi",
+  "name_en": "Kobbari pachadi",
+  "name_te": "కొబ్బరి పచ్చడి",
+  "te_transliteration": "kobbari pachadi",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ },
+ {
+  "id": "bendakaya_fry",
+  "name_en": "Bendakaya fry",
+  "name_te": "బెండకాయ ఫ్రై",
+  "te_transliteration": "bendakaya fry",
+  "status": "name placeholder - owner to define",
+  "description": null,
+  "key_ingredient_ids": []
+ }
+]

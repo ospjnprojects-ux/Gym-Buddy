@@ -1,0 +1,13 @@
+G1-C progress (agent C) - DONE 2026-11-07
+- nutrition_adapter.dart, nutrition_math.dart, composition_pie.dart, nutrition_dashboard.dart (NutritionDashboard)
+- food_widget_sync.dart (diary -> widget), food_scan_router.dart (widget camera -> B's food_flow openScanFlow)
+- native: native_widgets.dart updateFood + WidgetKind.food; FoodWidget.kt; Widgets.kt / NativeChannels.kt hooks;
+  widget_food.xml, widget_food_info.xml, ic_widget_camera, previews, strings, manifest receiver, NATIVE_NOTES.md
+- reminder_hub.dart: app hub attaches FoodWidgetSync; handleAction diverts action 'food_scan'
+- test_support.dart: resetForTests for the two singletons
+- diet_screen.dart: B's hook placeholder + old _summary() card replaced by NutritionDashboard
+- tests g1c_nutrition / g1c_dashboard / g1c_widget_bridge / g1c_golden (+ g1c_fixtures); goldens viewed
+- food_ui_diet_entry.png golden regenerated (summary card replaced), viewed
+- analyze clean; 244 related tests pass; release APK built via the lock (not copied)
+- NOT verified on a phone: widget look, refresh, camera deep link (cold/warm), signed-out tap.
+- today_golden_test failures seen are from another agent's game_strip/home_shell change, not G1-C.

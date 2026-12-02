@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview before Android 12 (previewImage). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="250dp" android:height="110dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="72dp" android:height="36dp" android:gravity="bottom|end"
+        android:bottom="14dp" android:right="14dp" android:drawable="@drawable/widget_button_bg" />
+    <item android:width="10dp" android:height="10dp" android:gravity="top|start"
+        android:top="18dp" android:left="16dp" android:drawable="@drawable/widget_dot" />
+</layer-list>

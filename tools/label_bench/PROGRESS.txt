@@ -1,0 +1,22 @@
+F1.0 label bench - progress log (so a restarted agent can continue)
+- photos/: read-only copies of the 9 photos (server\data untouched after copy)
+- truth.json: hand-typed ground truth (done)
+- .venv: Python 3.11.4 venv; installed rapidocr-onnxruntime 1.4.4 (PP-OCRv4 mobile, models in wheel),
+  rapidocr 3.10.0 (PP-OCRv5/v6 models fetched into .venv\Lib\site-packages\rapidocr\models), rembg 2.0.86
+- PaddleOCR skipped: dry-run = ~55 packages incl. paddlepaddle, paddlex, pandas, modelscope, huggingface_hub,
+  aiohttp, cryptography; RapidOCR runs the same PP-OCR models via onnxruntime anyway.
+- Tesseract: not on this machine (not installed, per rules). EasyOCR/docTR: need torch -> skipped.
+- ocr_run.py <engine> <variant> -> raw/*.json ; score.py -> results.md/results.json ; parse_label.py = parser
+- run_all.ps1 runs jobs one at a time behind ramgate.py (>=1500 MB free)
+- done: rapid_v4 raw, rapid_v5m raw (both run with <1.5 GB free -> slow timings, rerun later), rapid_v6s raw
+- done: v6s gray/up15/deskew/combo, v6m raw (60-170 s/photo, 823 MB peak: too slow). results.md = table.
+- finding so far: rapid_v6s raw best: 48/54 fields per photo (89%), 26/27 (96%) best-of-two photos (combine.py);
+  pre-processing does NOT help overall. Heritage paragraph 'Energy..Total Sugars' line missed by detector on nutrition.jpg.
+- DONE cut-out: u2net (1.3-2.1 s/img, peak 1010 MB), isnet-general-use (3.1-4.1 s, peak 1436 MB); viewed sheets:
+  u2net better overall (isnet LOST the white top of the curd pouch); both remove the hand; both fine on glass bottles.
+  composites re-made with `cutout.py --recomposite u2net isnet-general-use` (softer bloom, flat-lay drop shadow).
+  cut-out jobs ran with a 1.0 GB gate (RAM stayed ~1.0-1.1 GB for 25+ min).
+- 15:08 FINISHED. Not run (RAM stayed 0.5-1.1 GB free for >1 h): rapid_v5s (PP-OCRv5 server), rapid_v6s_lo
+  (sensitive detector), fair-timing reruns of v4/v5m, u2netp. Final report handed back to the caller.
+- older note - queued (run_queue.ps1, background): cut:u2net, cut:isnet-general-use, ocr v4/v5m reruns (old timings kept as
+  raw\*_timing_lowram.txt), ocr v5s raw, cut:u2netp. RAM was ~500 MB free at 13:10, gate waits.

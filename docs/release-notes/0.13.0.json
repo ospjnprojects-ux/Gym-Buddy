@@ -1,0 +1,14 @@
+{
+  "min_build": 16,
+  "major": [
+    "Encrypted backup: your data is scrambled on your phone with a key only you hold, and the server can never read it",
+    "Set up with 24 recovery words; if you lose your phone you can restore everything on a new one with the same account",
+    "You always see whether data is being sent: an indicator on every screen, a log of every send and an option to be asked before each one"
+  ],
+  "minor": [
+    "A Devices screen lists the phones on your account and lets you sign one out, for example a lost one",
+    "A Prove it is scrambled view shows one of your items next to what the server actually receives",
+    "Photos and videos can be included in the backup, on Wi-Fi only; they are off by default",
+    "Your old readable data on the server can be deleted after your first backup finishes; nothing is deleted automatically"
+  ]
+}

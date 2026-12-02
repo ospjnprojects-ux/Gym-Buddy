@@ -1,0 +1,16 @@
+{
+  "min_build": 16,
+  "major": [
+    "Diet > Quiz & Knowledge: learn the Telugu and English names of 184 everyday foods, works offline",
+    "Check names: one big card per food with the Telugu name, the transliteration and the English name. Tap Correct, Wrong or Not sure; Wrong lets you type the right Telugu spelling (Telugu keyboard, or 'తెలుగు | transliteration') and a note. Undo and Skip included",
+    "Quiz: quick rounds of 5 questions (English to Telugu, Telugu to English, food group, native or introduced), the right answer shown at once, and 'Doubt this? Flag it' when something looks wrong",
+    "Facts: search in English, Telugu or transliteration, filter by group, and open a card for the names, origin, availability, the IFCT 2017 row and a Sources link"
+  ],
+  "minor": [
+    "Gems are now called Rubies (same pink stones, same balance)",
+    "Earn Rubies: +1 for each food name you check (up to 30 a day), +2 for each right quiz answer (up to 20 a day); both are listed on the Rubies screen",
+    "Your corrections stay on this phone until you press 'Send my corrections'. Only your name checks and notes are sent, nothing else. 'Send automatically' is off unless you switch it on",
+    "Many Telugu names and facts are still drafts and are marked 'draft'; your checks are what will fix them",
+    "The new logs and activity console is part of the desktop server app only; nothing about it is added to the phone"
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder for the P/C/F bars bitmap (layout preview only). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="200dp" android:height="46dp"><shape android:shape="rectangle"><solid android:color="#00000000"/></shape></item>
+    <item android:width="120dp" android:height="6dp" android:gravity="top|start" android:top="6dp" android:left="16dp" android:drawable="@drawable/widget_chip_bg"/>
+    <item android:width="150dp" android:height="6dp" android:gravity="top|start" android:top="20dp" android:left="16dp" android:drawable="@drawable/widget_chip_bg"/>
+    <item android:width="90dp" android:height="6dp" android:gravity="top|start" android:top="34dp" android:left="16dp" android:drawable="@drawable/widget_chip_bg"/>
+</layer-list>

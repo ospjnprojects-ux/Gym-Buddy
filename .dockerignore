@@ -1,0 +1,8 @@
+# Docker build context = repo root, but only the server code is needed (deploy/jetson/docker/Dockerfile).
+# Without this file Docker would upload app/build (gigabytes) and, on a dev machine, server/data (private).
+*
+!server/
+server/data/
+server/.venv/
+**/__pycache__/
+**/*.pyc

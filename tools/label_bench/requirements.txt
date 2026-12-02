@@ -1,0 +1,13 @@
+# Optional label engine (server-side label OCR and product photo cut-outs), in its own venv:
+#   python -m venv tools/label_bench/.venv
+#   tools/label_bench/.venv/Scripts/pip install -r tools/label_bench/requirements.txt
+# Models are not in git; see docs/CONFIGURATION.md and docs/DEPLOY_JETSON.md section 13.
+# Versions tested on Windows: rapidocr 3.10.0, onnxruntime 1.31.1, rembg 2.0.86, numpy 2.4.6.
+rapidocr>=3.10
+onnxruntime
+rembg>=2.0.86
+opencv-python-headless
+scipy
+numpy
+pillow
+psutil

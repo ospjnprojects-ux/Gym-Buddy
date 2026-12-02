@@ -1,0 +1,32 @@
+MENU (ADDENDUM F2, Settings > Menu) - progress log of the menu agent
+=====================================================================
+2026-11-04
+- Read CONTRACT F2 / X2 / X3 / D1 / D2 / Q1, BUILD_RULES, HANDOFF, food code.
+- pubspec already registers the whole folder `assets/food/` -> new asset files are
+  bundled WITHOUT a pubspec edit (no pubspec change needed).
+- Plan:
+  lib/menu/menu_models.dart       MenuGroup, MenuItem, MenuKind, groups/assignments parsers (pure Dart)
+  lib/menu/menu_group_store.dart  per-user override store (SharedPreferences JSON, versioned) + memory store
+  lib/menu/menu_catalog.dart      gathers ingredients, dishes, logged foods, products; resolves groups; search; counts
+  lib/menu/menu_screen.dart       the screen (list, search + chips at the bottom = thumb zone)
+  lib/menu/menu_item_screen.dart  facts of a dish / logged food / product + group picker sheet
+  lib/menu/menu_entry.dart        the Settings card (one line in screens.dart)
+  assets/food/menu_groups.json, assets/food/menu_assignments.json
+  test/menu_logic_test.dart, test/menu_ui_test.dart, test/menu_golden_test.dart
+- WRITTEN: all lib/menu files, both assets, screens.dart (+import, +1 entry line after _dietCard()),
+  test/menu_fakes.dart + the three test files. NEXT: analyze, run tests, view goldens.
+- analyze clean on lib/menu, screens.dart and the menu tests. menu_logic_test: 20/20 pass.
+  menu_ui_test: fixed (real fonts; 'biyyam' also matches sago). Goldens being generated.
+- menu_ui_test 10/10, goldens (8) generated and VIEWED: list light/dark, dish facts light/dark,
+  Telugu search dark, group sheet, empty group, product facts with photo. Fixed: Telugu name was
+  split mid-word (now one Text.rich paragraph).
+- FINAL: analyze clean (lib/menu, screens.dart, menu tests). menu_* 37/37 pass (goldens compared).
+  food_data/food_flow/food_ui/food_ui_golden, v80_ui (Wrap audit), v74_feel (haptics audit),
+  streak_settings_ui, v110_ui: pass. ONE existing test breaks: v7_ui_test "Settings opens with Streak
+  first..." - its 2400-px-tall view no longer builds 'server-settings' because the Menu card pushes it
+  below the ListView's built area (verified: passes with the line removed). Not my file: fix there by a
+  taller view (physicalSize 1080x6000 -> 1080x6600) or by scrolling. Left for the manager.
+- Product thumbnail now prefers the F1.3 clean cut-out (cleanPhotoName from product_store.dart).
+- DONE. Not committed.
+- Lock script: call it WITHOUT the `--` (PowerShell 5.1 treats `--` as an ambiguous parameter):
+  powershell -File scripts\with-flutter-lock.ps1 -WorkDir app flutter test test\menu_logic_test.dart

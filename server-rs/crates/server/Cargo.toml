@@ -1,0 +1,39 @@
+[package]
+name = "gymbuddy-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "GymBuddy server (Rust drop-in for the Python reference server)"
+
+[[bin]]
+name = "gymbuddy-server"
+path = "src/main.rs"
+
+[dependencies]
+gb-core.workspace = true
+gb-sync.workspace = true
+gb-files.workspace = true
+gb-products.workspace = true
+gb-reports.workspace = true
+gb-labels.workspace = true
+gb-admin.workspace = true
+tokio.workspace = true
+axum.workspace = true
+hyper.workspace = true
+hyper-util.workspace = true
+http.workspace = true
+http-body.workspace = true
+http-body-util.workspace = true
+tower.workspace = true
+bytes.workspace = true
+futures-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rusqlite.workspace = true
+parking_lot.workspace = true
+qrcode = { version = "0.14", default-features = false }
+png = "0.17"
+
+[target.'cfg(target_env = "musl")'.dependencies]
+mimalloc = { version = "0.1", default-features = false }

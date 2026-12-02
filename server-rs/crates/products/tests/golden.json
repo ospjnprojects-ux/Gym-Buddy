@@ -1,0 +1,5818 @@
+{
+ "product": [
+  {
+   "body": {
+    "name": "Biscuit",
+    "nutrients": {
+     "kcal": 450,
+     "protein": 7.5
+    },
+    "serving_size_g": 30
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "Biscuit",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": 30.0,
+     "kcal_100g": 450.0,
+     "protein_100g": 7.5,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "Biscuit",
+    "nutrients": {
+     "kcal": 450,
+     "protein": 7.5
+    },
+    "serving_size_g": 30
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "Biscuit",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": 30.0,
+     "kcal_100g": 450.0,
+     "protein_100g": 7.5,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "Biscuit",
+    "nutrients": {
+     "kcal": 450,
+     "protein": 7.5
+    },
+    "serving_size_g": 30
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "Biscuit",
+     "serving_size_g": 30.0,
+     "kcal_100g": 450.0,
+     "protein_100g": 7.5
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "Biscuit",
+    "nutrients": {
+     "kcal": 450,
+     "protein": 7.5
+    },
+    "serving_size_g": 30
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "Biscuit",
+     "serving_size_g": 30.0,
+     "kcal_100g": 450.0,
+     "protein_100g": 7.5
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "  \u00a0Tea\u0001\u007f  ",
+    "brand": "Acme\n",
+    "quantity": "",
+    "source": "openfoodfacts"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "Tea",
+     "brand": "Acme",
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "openfoodfacts"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "  \u00a0Tea\u0001\u007f  ",
+    "brand": "Acme\n",
+    "quantity": "",
+    "source": "openfoodfacts"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "Tea",
+     "brand": "Acme",
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "openfoodfacts"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "  \u00a0Tea\u0001\u007f  ",
+    "brand": "Acme\n",
+    "quantity": "",
+    "source": "openfoodfacts"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "Tea",
+     "brand": "Acme",
+     "quantity": null,
+     "source": "openfoodfacts"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "  \u00a0Tea\u0001\u007f  ",
+    "brand": "Acme\n",
+    "quantity": "",
+    "source": "openfoodfacts"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "Tea",
+     "brand": "Acme",
+     "quantity": null,
+     "source": "openfoodfacts"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": "other"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "x",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": "other"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "x",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": "other"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "x",
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": "other"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "x",
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": [
+     "user"
+    ]
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "x",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": [
+     "user"
+    ]
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "x",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": [
+     "user"
+    ]
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "x",
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "x",
+    "source": [
+     "user"
+    ]
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "x",
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "name is longer than 200 characters"
+   }
+  },
+  {
+   "body": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "name is longer than 200 characters"
+   }
+  },
+  {
+   "body": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "name is longer than 200 characters"
+   }
+  },
+  {
+   "body": {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "name is longer than 200 characters"
+   }
+  },
+  {
+   "body": {
+    "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": 5
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "name must be text"
+   }
+  },
+  {
+   "body": {
+    "name": 5
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "name must be text"
+   }
+  },
+  {
+   "body": {
+    "name": 5
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "name must be text"
+   }
+  },
+  {
+   "body": {
+    "name": 5
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "name must be text"
+   }
+  },
+  {
+   "body": {
+    "brand": true
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "brand must be text"
+   }
+  },
+  {
+   "body": {
+    "brand": true
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "brand must be text"
+   }
+  },
+  {
+   "body": {
+    "brand": true
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "brand must be text"
+   }
+  },
+  {
+   "body": {
+    "brand": true
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "brand must be text"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5001
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be between 0 and 5000"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5001
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be between 0 and 5000"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5001
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be between 0 and 5000"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5001
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be between 0 and 5000"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5000
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": 5000.0,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5000
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": 5000.0,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5000
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "serving_size_g": 5000.0
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": 5000
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "serving_size_g": 5000.0
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": -0.0
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": -0.0,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": -0.0
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": -0.0,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": -0.0
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "serving_size_g": -0.0
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": -0.0
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "serving_size_g": -0.0
+    }
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": "3"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": "3"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": "3"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": "3"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": false
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": false
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": false
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "serving_size_g": false
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "serving_size_g must be a number"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 900.0,
+     "fat": 100,
+     "salt": 0
+    }
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": 900.0,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": 100.0,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": 0.0,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 900.0,
+     "fat": 100,
+     "salt": 0
+    }
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": 900.0,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": 100.0,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": 0.0,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 900.0,
+     "fat": 100,
+     "salt": 0
+    }
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "kcal_100g": 900.0,
+     "fat_100g": 100.0,
+     "salt_100g": 0.0
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 900.0,
+     "fat": 100,
+     "salt": 0
+    }
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "kcal_100g": 900.0,
+     "fat_100g": 100.0,
+     "salt_100g": 0.0
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 901
+    }
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "kcal must be between 0 and 900"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 901
+    }
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "kcal must be between 0 and 900"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 901
+    }
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "kcal must be between 0 and 900"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": 901
+    }
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "kcal must be between 0 and 900"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "protein": 100.5
+    }
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "protein must be between 0 and 100"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "protein": 100.5
+    }
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "protein must be between 0 and 100"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "protein": 100.5
+    }
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "protein must be between 0 and 100"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "protein": 100.5
+    }
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "protein must be between 0 and 100"
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "bogus": 1
+    }
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "bogus": 1
+    }
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "bogus": 1
+    }
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "bogus": 1
+    }
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": []
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "nutrients must be an object"
+   }
+  },
+  {
+   "body": {
+    "nutrients": []
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "nutrients must be an object"
+   }
+  },
+  {
+   "body": {
+    "nutrients": []
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "nutrients must be an object"
+   }
+  },
+  {
+   "body": {
+    "nutrients": []
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "nutrients must be an object"
+   }
+  },
+  {
+   "body": {
+    "nutrients": null
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": null
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": null
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": null
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": {}
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {}
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {}
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": {}
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": null,
+     "sugars": 1e-07
+    }
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": 1e-07,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": null,
+     "sugars": 1e-07
+    }
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": 1e-07,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": null,
+     "sugars": 1e-07
+    }
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "kcal_100g": null,
+     "sugars_100g": 1e-07
+    }
+   }
+  },
+  {
+   "body": {
+    "nutrients": {
+     "kcal": null,
+     "sugars": 1e-07
+    }
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "kcal_100g": null,
+     "sugars_100g": 1e-07
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_text": "line1\nline2\ttab\r\u000b end  ",
+    "name_te": " \u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02 "
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": "line1\nline2\ttab end",
+     "name_te": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02",
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_text": "line1\nline2\ttab\r\u000b end  ",
+    "name_te": " \u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02 "
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": "line1\nline2\ttab end",
+     "name_te": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02",
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_text": "line1\nline2\ttab\r\u000b end  ",
+    "name_te": " \u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02 "
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "ingredients_text": "line1\nline2\ttab end",
+     "name_te": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_text": "line1\nline2\ttab\r\u000b end  ",
+    "name_te": " \u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02 "
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "ingredients_text": "line1\nline2\ttab end",
+     "name_te": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": " E211\n",
+    "preservatives_text": "ignored"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": "E211",
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": " E211\n",
+    "preservatives_text": "ignored"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": "E211",
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": " E211\n",
+    "preservatives_text": "ignored"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "preservatives_text": "E211"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": " E211\n",
+    "preservatives_text": "ignored"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "preservatives_text": "E211"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives_text": "alias used"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": "alias used",
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives_text": "alias used"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": "alias used",
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives_text": "alias used"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "preservatives_text": "alias used"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives_text": "alias used"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "preservatives_text": "alias used"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": null
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": null
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": null
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "preservatives_text": null
+    }
+   }
+  },
+  {
+   "body": {
+    "preservatives": null
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "preservatives_text": null
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_te": "\u200e\u202etext\u2028"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": "\u200e\u202etext",
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_te": "\u200e\u202etext\u2028"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": "\u200e\u202etext",
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_te": "\u200e\u202etext\u2028"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "ingredients_te": "\u200e\u202etext"
+    }
+   }
+  },
+  {
+   "body": {
+    "ingredients_te": "\u200e\u202etext\u2028"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "ingredients_te": "\u200e\u202etext"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "ready",
+    "analysis_note": "  note "
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "ready",
+    "analysis_note": "  note "
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user",
+     "analysis_state": "ready",
+     "analysis_note": "note"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "ready",
+    "analysis_note": "  note "
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "ready",
+    "analysis_note": "  note "
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "analysis_state": "ready",
+     "analysis_note": "note"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "bogus"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "bogus"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "analysis_state must be one of: none, processing, needs_photo, ready"
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "bogus"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "analysis_state": "bogus"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "analysis_state must be one of: none, processing, needs_photo, ready"
+   }
+  },
+  {
+   "body": {
+    "analysis_state": null
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_state": null
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "analysis_state must be one of: none, processing, needs_photo, ready"
+   }
+  },
+  {
+   "body": {
+    "analysis_state": null
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "analysis_state": null
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "analysis_state must be one of: none, processing, needs_photo, ready"
+   }
+  },
+  {
+   "body": {
+    "analysis_note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "analysis_note is longer than 500 characters"
+   }
+  },
+  {
+   "body": {
+    "analysis_note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "analysis_note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "analysis_note is longer than 500 characters"
+   }
+  },
+  {
+   "body": {
+    "analysis_note": ""
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_note": ""
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": null,
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user",
+     "analysis_note": null
+    }
+   }
+  },
+  {
+   "body": {
+    "analysis_note": ""
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {}
+   }
+  },
+  {
+   "body": {
+    "analysis_note": ""
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "analysis_note": null
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u2003spaced\u3000"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "spaced",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u2003spaced\u3000"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "spaced",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u2003spaced\u3000"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "spaced"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u2003spaced\u3000"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "spaced"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u001ctrimmed\u001f"
+   },
+   "partial": false,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "trimmed",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u001ctrimmed\u001f"
+   },
+   "partial": false,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "trimmed",
+     "brand": null,
+     "quantity": null,
+     "ingredients_text": null,
+     "name_te": null,
+     "ingredients_te": null,
+     "preservatives_text": null,
+     "serving_size_g": null,
+     "kcal_100g": null,
+     "protein_100g": null,
+     "carbs_100g": null,
+     "fat_100g": null,
+     "sugars_100g": null,
+     "fiber_100g": null,
+     "salt_100g": null,
+     "sat_fat_100g": null,
+     "source": "user"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u001ctrimmed\u001f"
+   },
+   "partial": true,
+   "admin": false,
+   "out": {
+    "ok": {
+     "name": "trimmed"
+    }
+   }
+  },
+  {
+   "body": {
+    "name": "\u001ctrimmed\u001f"
+   },
+   "partial": true,
+   "admin": true,
+   "out": {
+    "ok": {
+     "name": "trimmed"
+    }
+   }
+  },
+  {
+   "body": [],
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": [],
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": [],
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": [],
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": "text",
+   "partial": false,
+   "admin": false,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": "text",
+   "partial": false,
+   "admin": true,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": "text",
+   "partial": true,
+   "admin": false,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  },
+  {
+   "body": "text",
+   "partial": true,
+   "admin": true,
+   "out": {
+    "error": "body must be a JSON object"
+   }
+  }
+ ],
+ "ingredient": [
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "BAD ID",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "a",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "ok": {
+     "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "_x",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": 5,
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "BAD ID"
+   },
+   "out": {
+    "errors": [
+     "id must be 2-64 characters of a-z, 0-9 and _ (starting with a letter or digit)",
+     "names must be an object {en, te, aliases}",
+     "group must be one of: cereal, millet, pulse, vegetable, leafy_vegetable, root_tuber, fruit, nut_seed, spice, oil_fat, dairy, egg, meat, fish, sugar, beverage, condiment, prepared, other",
+     "source is required",
+     "confidence is required: one of draft, verified, estimated"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02",
+     "aliases": [
+      "rice",
+      "Chawal",
+      "chawal",
+      " ",
+      null,
+      7,
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     ]
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "alias must be text",
+     "alias is longer than 60 characters"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "",
+     "zz": 1,
+     "aa": 2
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "unknown names key: aa, zz",
+     "names.en is required"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "R",
+     "aliases": "x"
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "names.aliases must be a list"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "R",
+     "aliases": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "a14",
+      "a15",
+      "a16",
+      "a17",
+      "a18",
+      "a19",
+      "a20",
+      "a21",
+      "a22",
+      "a23",
+      "a24",
+      "a25",
+      "a26",
+      "a27",
+      "a28",
+      "a29",
+      "a30",
+      "a31",
+      "a32",
+      "a33",
+      "a34"
+     ]
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "at most 30 aliases"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "R",
+     "aliases": null
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "R",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": "Rice",
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "names must be an object {en, te, aliases}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "nope",
+    "state": "boiled",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "group must be one of: cereal, millet, pulse, vegetable, leafy_vegetable, root_tuber, fruit, nut_seed, spice, oil_fat, dairy, egg, meat, fish, sugar, beverage, condiment, prepared, other",
+     "state must be one of: raw, cooked, prepared"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": null,
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "state must be one of: raw, cooked, prepared"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 901
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "nutrient energy_kcal must be between 0 and 900"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "protein_g": 50,
+     "carbs_g": 40,
+     "fat_g": 10,
+     "water_g": 10
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "protein + carbs + fat + water exceeds 105 g per 100 g"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "sugars_g": 5,
+     "carbs_g": 4
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "sugars_g is more than carbs_g"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "fibre_g": 5.6,
+     "carbs_g": 5
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "fibre_g is more than carbs_g (carbs include fibre)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "fat_g": 10,
+     "sat_fat_g": 5,
+     "mono_fat_g": 4,
+     "poly_fat_g": 3,
+     "trans_fat_g": 0
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "saturated + mono + poly + trans fat is more than fat_g"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "fat_g": 10,
+     "sat_fat_g": 5,
+     "mono_fat_g": 4,
+     "trans_fat_g": 9
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": null,
+      "protein_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": 10.0,
+      "sat_fat_g": 5.0,
+      "mono_fat_g": 4.0,
+      "poly_fat_g": null,
+      "trans_fat_g": 9.0,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "zzz": 1,
+     "aaa": true,
+     "energy_kcal": "1"
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "unknown nutrient key: aaa, zzz",
+     "nutrient energy_kcal must be a number or null"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "protein_g": true
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "nutrient protein_g must be a number or null"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": [
+     1
+    ],
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "nutrients must be an object"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": null,
+    "source": "IFCT 2017",
+    "confidence": "draft"
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": null,
+      "protein_g": null,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "edible_pct": 0
+   },
+   "out": {
+    "errors": [
+     "edible_pct must be above 0 (max 100)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "edible_pct": 100
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": 100.0,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "edible_pct": 100.5
+   },
+   "out": {
+    "errors": [
+     "edible_pct must be above 0 (max 100)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "edible_pct": "5"
+   },
+   "out": {
+    "errors": [
+     "edible_pct must be a number"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "edible_pct": null
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "yield": 2.5,
+     "cooked_of": "rice_cooked",
+     "oil_absorption": {
+      "deep_fried": 12,
+      "raw": 1,
+      "zap": 2
+     }
+    }
+   },
+   "out": {
+    "errors": [
+     "factors.oil_absorption: unknown method raw",
+     "factors.oil_absorption: unknown method zap"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "yield": 0.05,
+     "cooked_of": "rice_raw",
+     "extra": 1
+    }
+   },
+   "out": {
+    "errors": [
+     "unknown factors key: extra",
+     "factors.yield must be between 0.1 and 10",
+     "factors.cooked_of cannot point to itself"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "oil_absorption": [
+      1
+     ]
+    }
+   },
+   "out": {
+    "errors": [
+     "factors.oil_absorption must be an object {method: grams of oil per 100 g raw}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "oil_absorption": {
+      "boiled": 61
+     }
+    }
+   },
+   "out": {
+    "errors": [
+     "factors.oil_absorption.boiled must be between 0 and 60"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "oil_absorption": {}
+    }
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": []
+   },
+   "out": {
+    "errors": [
+     "factors must be an object"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "factors": {
+     "yield": null,
+     "cooked_of": null,
+     "oil_absorption": null
+    }
+   },
+   "out": {
+    "ok": {
+     "id": "rice_raw",
+     "names": {
+      "en": "Rice",
+      "te": null,
+      "aliases": []
+     },
+     "group": "cereal",
+     "state": "raw",
+     "nutrients": {
+      "energy_kcal": 345.0,
+      "protein_g": 6.8,
+      "carbs_g": null,
+      "sugars_g": null,
+      "fibre_g": null,
+      "fat_g": null,
+      "sat_fat_g": null,
+      "mono_fat_g": null,
+      "poly_fat_g": null,
+      "trans_fat_g": null,
+      "cholesterol_mg": null,
+      "water_g": null,
+      "calcium_mg": null,
+      "iron_mg": null,
+      "magnesium_mg": null,
+      "phosphorus_mg": null,
+      "potassium_mg": null,
+      "sodium_mg": null,
+      "zinc_mg": null,
+      "copper_mg": null,
+      "manganese_mg": null,
+      "selenium_ug": null,
+      "iodine_ug": null,
+      "vit_a_rae_ug": null,
+      "vit_b1_mg": null,
+      "vit_b2_mg": null,
+      "vit_b3_mg": null,
+      "vit_b5_mg": null,
+      "vit_b6_mg": null,
+      "vit_b9_ug": null,
+      "vit_b12_ug": null,
+      "vit_c_mg": null,
+      "vit_d_ug": null,
+      "vit_e_mg": null,
+      "vit_k_ug": null
+     },
+     "edible_pct": null,
+     "factors": {},
+     "unit_weights": {},
+     "source": "IFCT 2017",
+     "source_ref": null,
+     "confidence": "draft"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "unit_weights": {
+     "cup": 200,
+     "Big Cup": 1,
+     "katori small": 0.05,
+     "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": 3,
+     "it's": 1
+    }
+   },
+   "out": {
+    "errors": [
+     "unit_weights: bad unit name 'Big Cup' (lowercase letters, digits, space, - or _)",
+     "unit_weights.katori small must be between 0.1 and 5000",
+     "unit_weights: bad unit name 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx' (lowercase letters, digits, space, - or _)",
+     "unit_weights: bad unit name \"it's\" (lowercase letters, digits, space, - or _)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "unit_weights": {
+     "u0": 1,
+     "u1": 1,
+     "u2": 1,
+     "u3": 1,
+     "u4": 1,
+     "u5": 1,
+     "u6": 1,
+     "u7": 1,
+     "u8": 1,
+     "u9": 1,
+     "u10": 1,
+     "u11": 1,
+     "u12": 1,
+     "u13": 1,
+     "u14": 1,
+     "u15": 1,
+     "u16": 1,
+     "u17": 1,
+     "u18": 1,
+     "u19": 1,
+     "u20": 1,
+     "u21": 1
+    }
+   },
+   "out": {
+    "errors": [
+     "at most 20 unit weights"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "unit_weights": []
+   },
+   "out": {
+    "errors": [
+     "unit_weights must be an object {unit: grams}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "unit_weights": {
+     "tab\tname": 1,
+     "\u00fcnit": 2
+    }
+   },
+   "out": {
+    "errors": [
+     "unit_weights: bad unit name 'tab\\tname' (lowercase letters, digits, space, - or _)",
+     "unit_weights: bad unit name '\u00fcnit' (lowercase letters, digits, space, - or _)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": null,
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "source is required"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "  ",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "source is required"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+    "confidence": "draft"
+   },
+   "out": {
+    "errors": [
+     "source is longer than 100 characters"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "source_ref": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"
+   },
+   "out": {
+    "errors": [
+     "source_ref is longer than 500 characters"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "maybe"
+   },
+   "out": {
+    "errors": [
+     "confidence is required: one of draft, verified, estimated"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": null
+   },
+   "out": {
+    "errors": [
+     "confidence is required: one of draft, verified, estimated"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "extra1": 1,
+    "extra2": 2,
+    "version": 3,
+    "updated_at": "x",
+    "deleted": false
+   },
+   "out": {
+    "errors": [
+     "unknown field: extra1, extra2"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "rice_raw",
+    "names": {
+     "en": "Rice",
+     "te": null,
+     "aliases": []
+    },
+    "group": "cereal",
+    "state": "raw",
+    "nutrients": {
+     "energy_kcal": 345,
+     "protein_g": 6.8
+    },
+    "source": "IFCT 2017",
+    "confidence": "draft",
+    "k0": 0,
+    "k1": 1,
+    "k2": 2,
+    "k3": 3,
+    "k4": 4,
+    "k5": 5,
+    "k6": 6
+   },
+   "out": {
+    "errors": [
+     "unknown field: k0, k1, k2, k3, k4"
+    ]
+   }
+  },
+  {
+   "body": [],
+   "out": {
+    "errors": [
+     "each ingredient must be an object"
+    ]
+   }
+  },
+  {
+   "body": null,
+   "out": {
+    "errors": [
+     "each ingredient must be an object"
+    ]
+   }
+  }
+ ],
+ "dish": [
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical"
+   },
+   "check": true,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": null,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical"
+   },
+   "check": false,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": null,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": "boiled",
+    "portion": {
+     "unit": "katori",
+     "grams": 150,
+     "label_en": " small bowl ",
+     "label_te": ""
+    },
+    "cooked_weight_g": 450,
+    "notes": " n "
+   },
+   "check": true,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "boiled",
+     "portion": {
+      "unit": "katori",
+      "grams": 150.0,
+      "label_en": "small bowl"
+     },
+     "cooked_weight_g": 450.0,
+     "source": "typical",
+     "notes": "n"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": "boiled",
+    "portion": {
+     "unit": "katori",
+     "grams": 150,
+     "label_en": " small bowl ",
+     "label_te": ""
+    },
+    "cooked_weight_g": 450,
+    "notes": " n "
+   },
+   "check": false,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "boiled",
+     "portion": {
+      "unit": "katori",
+      "grams": 150.0,
+      "label_en": "small bowl"
+     },
+     "cooked_weight_g": 450.0,
+     "source": "typical",
+     "notes": "n"
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "nope",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": "fried"
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "category must be one of: breakfast, rice_staples, pappu_dal, kura_curry, pachadi_chutney, snack, sweet, drink, other",
+     "method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented, mixed"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "nope",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": "fried"
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "category must be one of: breakfast, rice_staples, pappu_dal, kura_curry, pachadi_chutney, snack, sweet, drink, other",
+     "method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented, mixed"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": null
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented, mixed"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "method": null
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented, mixed"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [],
+    "source": "typical"
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "ingredients must be a non-empty list of {ingredientId, rawG}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [],
+    "source": "typical"
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "ingredients must be a non-empty list of {ingredientId, rawG}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": "x",
+    "source": "typical"
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "ingredients must be a non-empty list of {ingredientId, rawG}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": "x",
+    "source": "typical"
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "ingredients must be a non-empty list of {ingredientId, rawG}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 0
+     },
+     {
+      "ingredientId": "nope_x",
+      "rawG": 5
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 20001
+     },
+     "str",
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": "deep_fried"
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": "mixed",
+      "x": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": null
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": ""
+     }
+    ],
+    "source": "typical"
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "ingredients[0].rawG must be above 0 (max 20000)",
+     "ingredients[1]: unknown ingredient nope_x",
+     "ingredients[2].rawG must be above 0 (max 20000)",
+     "ingredients[3] must be an object",
+     "ingredients[5].method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented",
+     "ingredients[5] has unknown keys",
+     "ingredients[7].method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 0
+     },
+     {
+      "ingredientId": "nope_x",
+      "rawG": 5
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 20001
+     },
+     "str",
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": "deep_fried"
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": "mixed",
+      "x": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": null
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 5,
+      "method": ""
+     }
+    ],
+    "source": "typical"
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "ingredients[0].rawG must be above 0 (max 20000)",
+     "ingredients[2].rawG must be above 0 (max 20000)",
+     "ingredients[3] must be an object",
+     "ingredients[5].method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented",
+     "ingredients[5] has unknown keys",
+     "ingredients[7].method must be one of: raw, boiled, steamed, pressure_cooked, deep_fried, shallow_fried, roasted, baked, grilled, sauteed, just_heated, fermented"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     }
+    ],
+    "source": "typical"
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "at most 40 ingredients per dish"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     },
+     {
+      "ingredientId": "rice_raw",
+      "rawG": 1
+     }
+    ],
+    "source": "typical"
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "at most 40 ingredients per dish"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": {
+     "unit": "Plate",
+     "grams": null
+    }
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "portion.unit must be lowercase text such as piece, katori, plate",
+     "portion.grams must be a number"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": {
+     "unit": "Plate",
+     "grams": null
+    }
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "portion.unit must be lowercase text such as piece, katori, plate",
+     "portion.grams must be a number"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": {
+     "unit": "plate",
+     "grams": 1,
+     "x": 1
+    }
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "portion must be an object {unit, grams, label_en?, label_te?}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": {
+     "unit": "plate",
+     "grams": 1,
+     "x": 1
+    }
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "portion must be an object {unit, grams, label_en?, label_te?}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": [
+     1
+    ]
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "portion must be an object {unit, grams, label_en?, label_te?}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": [
+     1
+    ]
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "portion must be an object {unit, grams, label_en?, label_te?}"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": null
+   },
+   "check": true,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": null,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "portion": null
+   },
+   "check": false,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": null,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "cooked_weight_g": 0
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "cooked_weight_g must be above 0 (max 50000)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "cooked_weight_g": 0
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "cooked_weight_g must be above 0 (max 50000)"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "cooked_weight_g": 50000
+   },
+   "check": true,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": 50000.0,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": "typical",
+    "cooked_weight_g": 50000
+   },
+   "check": false,
+   "out": {
+    "ok": {
+     "id": "pappu",
+     "names": {
+      "en": "Pappu",
+      "te": null,
+      "aliases": []
+     },
+     "category": "pappu_dal",
+     "ingredients": [
+      {
+       "ingredientId": "toor_dal",
+       "rawG": 100.0
+      }
+     ],
+     "method": "mixed",
+     "portion": null,
+     "cooked_weight_g": 50000.0,
+     "source": "typical",
+     "notes": null
+    }
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": null,
+    "notes": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "bogus": 1
+   },
+   "check": true,
+   "out": {
+    "errors": [
+     "source is required",
+     "notes is longer than 500 characters",
+     "unknown field: bogus"
+    ]
+   }
+  },
+  {
+   "body": {
+    "id": "pappu",
+    "names": {
+     "en": "Pappu",
+     "te": null,
+     "aliases": []
+    },
+    "category": "pappu_dal",
+    "ingredients": [
+     {
+      "ingredientId": "toor_dal",
+      "rawG": 100
+     }
+    ],
+    "source": null,
+    "notes": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "bogus": 1
+   },
+   "check": false,
+   "out": {
+    "errors": [
+     "source is required",
+     "notes is longer than 500 characters",
+     "unknown field: bogus"
+    ]
+   }
+  },
+  {
+   "body": [],
+   "check": true,
+   "out": {
+    "errors": [
+     "each dish must be an object"
+    ]
+   }
+  },
+  {
+   "body": [],
+   "check": false,
+   "out": {
+    "errors": [
+     "each dish must be an object"
+    ]
+   }
+  }
+ ],
+ "review": [
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "short",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "client_id must be 8-128 characters of A-Z a-z 0-9 _ -"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "abcdefgh\n",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "ok": {
+     "client_id": "abcdefgh\n",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "abcdefgh\n\n",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "client_id must be 8-128 characters of A-Z a-z 0-9 _ -"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "ok": {
+     "client_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "client_id must be 8-128 characters of A-Z a-z 0-9 _ -"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "bad id!!",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "client_id must be 8-128 characters of A-Z a-z 0-9 _ -"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "Rice",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "item_id must be 1-64 characters of a-z 0-9 _"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice\n",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice\n",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "",
+    "field": "name_te",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "item_id must be 1-64 characters of a-z 0-9 _"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name",
+    "verdict": "correct"
+   },
+   "out": {
+    "error": "field must be one of: name_te, fact"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "maybe"
+   },
+   "out": {
+    "error": "verdict must be one of: correct, wrong, unsure"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "wrong",
+    "suggestion": "  \u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02\u200f  ",
+    "note": "typo\u202e x"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "wrong",
+     "suggestion": "\u0c2c\u0c3f\u0c2f\u0c4d\u0c2f\u0c02",
+     "note": "typo x",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "suggestion": "ignored",
+    "note": "n"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "n",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "wrong",
+    "suggestion": "<b>"
+   },
+   "out": {
+    "error": "suggestion and note must be plain text (no HTML)"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "note": "a > b"
+   },
+   "out": {
+    "error": "suggestion and note must be plain text (no HTML)"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "wrong",
+    "suggestion": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+    "note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "wrong",
+     "suggestion": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+     "note": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "at": "2026-01-01T00:00:00Z"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": "2026-01-01T00:00:00Z"
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "at": "tttttttttttttttttttttttttttttttttttttttttttttttttt"
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": "tttttttttttttttttttttttttttttttttttttttt"
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "at": "<x>"
+   },
+   "out": {
+    "error": "at must be a timestamp"
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "note": "\u0000\u001f\u007f inner\ttab "
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "innertab",
+     "at": ""
+    }
+   }
+  },
+  {
+   "answer": {
+    "client_id": "answer-000001",
+    "item_id": "rice",
+    "field": "name_te",
+    "verdict": "correct",
+    "suggestion": null,
+    "note": null,
+    "at": null
+   },
+   "out": {
+    "ok": {
+     "client_id": "answer-000001",
+     "item_id": "rice",
+     "field": "name_te",
+     "verdict": "correct",
+     "suggestion": "",
+     "note": "",
+     "at": ""
+    }
+   }
+  }
+ ]
+}

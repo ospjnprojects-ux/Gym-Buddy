@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview before Android 12 (previewImage). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="250dp" android:height="110dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="52dp" android:height="52dp" android:gravity="center_vertical|end"
+        android:right="12dp" android:drawable="@drawable/widget_button_bg" />
+    <item android:width="26dp" android:height="26dp" android:gravity="center_vertical|end"
+        android:right="25dp" android:drawable="@drawable/ic_widget_camera" />
+    <item android:width="120dp" android:height="6dp" android:gravity="bottom|start"
+        android:bottom="40dp" android:left="28dp" android:drawable="@drawable/widget_chip_bg" />
+    <item android:width="150dp" android:height="6dp" android:gravity="bottom|start"
+        android:bottom="27dp" android:left="28dp" android:drawable="@drawable/widget_chip_bg" />
+    <item android:width="90dp" android:height="6dp" android:gravity="bottom|start"
+        android:bottom="14dp" android:left="28dp" android:drawable="@drawable/widget_chip_bg" />
+</layer-list>

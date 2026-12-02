@@ -1,0 +1,12 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Reach your server from anywhere without installing anything on your phone: the PC publishes a secure public address and the app just connects",
+    "New safeguards for a public server: the admin controls stay blocked from the internet, new accounts need an invite code or can be switched off, and sign-ups and logins are rate limited"
+  ],
+  "minor": [
+    "The server app has a Public access card with step by step setup, the public address and a QR code",
+    "Invite codes you can create and revoke from the server app",
+    "The app picks the best address automatically: Wi-Fi at home, the public address anywhere else"
+  ]
+}

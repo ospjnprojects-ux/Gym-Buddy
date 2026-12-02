@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_streak_label">Streak</string>
+    <string name="widget_streak_description">Your streak and rest days left this week</string>
+    <string name="widget_week_label">This week</string>
+    <string name="widget_week_description">Your week at a glance and the weekly goal</string>
+    <string name="widget_next_label">Next gym</string>
+    <string name="widget_next_description">Your next gym time, countdown, travel time and a Start button</string>
+    <string name="widget_open_app">Open Gym Buddy</string>
+    <string name="widget_start">Start</string>
+    <string name="widget_food_label">Today\'s food</string>
+    <string name="widget_food_description">Today\'s calories with protein, carbs and fat, and a camera button to scan food</string>
+    <string name="widget_food_scan">Scan food</string>
+</resources>

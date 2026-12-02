@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview before Android 12 (previewImage). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="250dp" android:height="110dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="220dp" android:height="32dp" android:gravity="center_horizontal|bottom"
+        android:bottom="16dp" android:drawable="@drawable/widget_week_preview" />
+    <item android:width="40dp" android:height="40dp" android:gravity="top|end"
+        android:top="12dp" android:right="12dp" android:drawable="@drawable/widget_goal_preview" />
+</layer-list>

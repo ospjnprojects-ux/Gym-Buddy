@@ -1,0 +1,27 @@
+{
+  "min_build": 16,
+  "major": [
+    "Bigger nutrition overview in Diet: a pie chart of what today's food is made of (protein, carbs and fat by their share of the calories), a bar for each, and sugars, fibre, saturated fat and salt. Values that no food recorded say 'not recorded' instead of showing 0",
+    "Under it, a detailed list of the day in time order: time, meal, food, calories, protein, carbs and fat, and a note when the amount is approximate (for example half a pack of unknown size, or ml counted as g)",
+    "Switch the overview between Day and Week: calories for each day of the week, the week's mix and the average per logged day",
+    "New home-screen widget 'GymBuddy food': today's calories with protein, carbs and fat bars, and a camera button that opens Gym Buddy straight into scanning food",
+    "Scanning a product you already have opens a tray with its photo, the values per 100 g and per pack, and allergens. Pick how much you ate (Whole pack, 1/2, 1/4, 1 serving, or any amount with a slider) and tap Log; calories and protein, carbs and fat update live. The edit form never opens by itself: Edit and Crosscheck are the two buttons at the top",
+    "Crosscheck: the label photo zooms onto exactly where a value was read and highlights it, with the text the phone read there and the value it understood. One tap 'This is right' or 'Type the real value'; your answer is saved as the right value (and, with product sharing on, helps measure the label reading)",
+    "The amount you eat is now noted: grams (ml for drinks, counted as about the same number of grams and marked approximate), how you picked it, and sugars, fibre, salt and saturated fat when the product knows them. The pack size is read from the label's 'Net Qty' line when it is printed",
+    "Add food: a small round + at the bottom right opens a search with the keyboard ready, over your recent foods, the Menu (ingredients, dishes, logged foods) and your scanned products. The barcode scanner is inside the search field. One tap on a result goes straight to the amount; 'Add a new food' (the form) is the last option",
+    "Settings is one scrolling page in six groups: Account and server, Privacy and backup, Training, Food, App feel, Help and feedback. Every setting is in one place",
+    "Gym Buddy now updates itself: it looks for a new version when you open it, every few hours in the background, and as soon as your server says there is one. It downloads only on Wi-Fi (never on mobile data, also not through Tailscale on mobile data), never during a workout, checks the download's fingerprint (SHA-256), and installs when you are not using the app. Switch: Settings > Account and server > 'Update automatically' (on)",
+    "Android asks you to confirm the first self-install once (and you must allow 'Install unknown apps' for Gym Buddy). After that, on Android 12 or newer, updates install without a tap; otherwise a notification 'Update ready, tap to install' appears",
+    "After an update, 'What's new' shows once with the changes",
+    "The backup strip and the rubies chip at the top are gone. Rubies now show in the progress strip (streak, this week, rubies) on Timeline and Progress; tap them for the Rubies page. Backup status and any backup problem are in Settings > Privacy and backup and on the Data activity page"
+  ],
+  "minor": [
+    "The food widget updates when you log food and at midnight, without extra battery use; signed out, its camera button simply opens the app",
+    "The amount you picked last time is remembered for each food",
+    "Menu: every row has an 'Eat this' button that opens the same amount step",
+    "Editing an entry by hand (calories or amount) drops the picked portion so the numbers stay true",
+    "Update problems are explained in plain words in Settings (not enough space, signed differently, network lost) and retried later; a refused signature is never retried by itself",
+    "'Send problem reports' and Feedback are now also in Settings (Privacy and backup / Help and feedback)",
+    "The manual 'Update now' uses the same installer, so Gym Buddy becomes its own installer and later updates can be silent"
+  ]
+}

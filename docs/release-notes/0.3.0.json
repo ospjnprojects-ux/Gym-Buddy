@@ -1,0 +1,13 @@
+﻿{
+  "major": [
+    "Profiles: sign in with a username and password; each profile has its own data",
+    "Routines: build reusable workout plans and start a session from one",
+    "Sessions: several sessions per day (e.g. morning yoga, evening calisthenics) with editable names",
+    "In-app updater: check for and install updates without leaving the app"
+  ],
+  "minor": [
+    "Delete exercises with a visible button anywhere, including finished sessions",
+    "Progress screen: best weight, volume and a trend chart per exercise",
+    "Update screen now lists what changed before you install"
+  ]
+}

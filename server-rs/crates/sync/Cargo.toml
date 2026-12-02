@@ -1,0 +1,24 @@
+[package]
+name = "gb-sync"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "GymBuddy server: POST /api/sync and the per-user list routes (SPEC 6)"
+
+[dependencies]
+gb-core.workspace = true
+tokio.workspace = true
+axum.workspace = true
+http.workspace = true
+bytes.workspace = true
+futures-util.workspace = true
+http-body-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rusqlite.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+hex.workspace = true
+base64.workspace = true
+parking_lot.workspace = true

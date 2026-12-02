@@ -1,0 +1,11 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Progress now puts your biggest data first: the sessions and exercises you have logged most get the largest, most prominent graphs, and the ones with only a few entries shrink out of the way"
+  ],
+  "minor": [
+    "Session and exercise chips are ordered by how much data they have, with the busiest selected first",
+    "Sections with no data collapse into a small hint instead of an empty graph",
+    "The frost style for rest days is used consistently on the calendar, the week row and the Timeline"
+  ]
+}

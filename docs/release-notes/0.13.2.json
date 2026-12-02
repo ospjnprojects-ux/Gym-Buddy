@@ -1,0 +1,14 @@
+{
+  "min_build": 16,
+  "major": [
+    "Health gems: finishing a session now vibrates and shows a reward, and you earn Emeralds (pink stones) for it",
+    "Your Emeralds balance sits at the top of the app; tap it to see how you earn them and everything you earned"
+  ],
+  "minor": [
+    "Earn 10 for a finished session, 5 for a check-in photo right after, 3 for each new personal record (up to 3), 15 when you reach your weekly goal and 2 for a streak day",
+    "Each reward is paid once: opening or editing a session again never pays twice; older workouts are not counted, everyone starts at 0",
+    "Emeralds are included in your encrypted backup together with your workouts",
+    "The app now accepts a Cloudflare tunnel address (https://....trycloudflare.com) as 'Anywhere (tunnel)' and picks up a new tunnel address automatically when you connect at home",
+    "Connection problems now say 'Check that the server and the tunnel are running' instead of pointing at Tailscale"
+  ]
+}

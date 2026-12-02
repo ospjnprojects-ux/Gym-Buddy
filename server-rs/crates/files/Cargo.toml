@@ -1,0 +1,24 @@
+[package]
+name = "gb-files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "GymBuddy server: feedback media, the end-to-end encrypted vault, phone devices, purge (SPEC 6-8)"
+
+[dependencies]
+gb-core.workspace = true
+tokio.workspace = true
+axum.workspace = true
+http.workspace = true
+bytes.workspace = true
+futures-util.workspace = true
+http-body-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rusqlite.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+hex.workspace = true
+base64.workspace = true
+parking_lot.workspace = true

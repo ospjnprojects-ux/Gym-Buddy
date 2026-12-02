@@ -1,0 +1,11 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Reach your server from anywhere: when Tailscale is on, the server shows a second address, Anywhere, and your phone can connect to it from any network",
+    "The server app shows both addresses with copy buttons and a QR for each, and the phone picks whichever one works"
+  ],
+  "minor": [
+    "A friendly checklist in the server app if Tailscale is not set up yet",
+    "Updates and feedback work over either address"
+  ]
+}

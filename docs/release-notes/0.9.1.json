@@ -1,0 +1,12 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "The Timeline now works like a treadmill belt: flat and straight in the middle, curving over the roller only at the very top and bottom",
+    "Today's card and any workout you open are much bigger, with larger text, icons and exercise rows"
+  ],
+  "minor": [
+    "An empty or short Timeline is just a clean flat page, with no ring effect",
+    "The colour lines stay straight and only bend at the ends",
+    "The streak week row uses the same belt look, curving only at the far left and right"
+  ]
+}

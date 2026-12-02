@@ -1,0 +1,14 @@
+﻿{
+  "min_build": 9,
+  "major": [
+    "Guided label capture in Diet: scan a barcode, then photograph the nutrition table, the ingredients and the product",
+    "A shared product database on your server: products and photos you capture help every user when a barcode is missing elsewhere",
+    "You are asked for consent before anything is shared, and your diary stays private"
+  ],
+  "minor": [
+    "Enter manually, Skip, Back and Cancel are available at every step",
+    "Saved label photos are reused when you scan the same product again",
+    "The server app has a Products tab to review, fix or delete shared products",
+    "The Users tab shows how much each person contributed, as totals only"
+  ]
+}

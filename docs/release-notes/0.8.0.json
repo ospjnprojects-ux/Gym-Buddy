@@ -1,0 +1,15 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Machines and locations: define the equipment at each gym and at Home, what it does, which muscles it works, and how its weight steps up",
+    "Search first: find an existing exercise by machine, name or muscle before creating a new one; new equipment can be added while you work out",
+    "A new sets screen: each set is a vertical bar; swipe up or down to change its weight or reps, with firm haptics",
+    "Choose kilograms or pounds in Settings"
+  ],
+  "minor": [
+    "All option rows now scroll sideways instead of wrapping",
+    "Exercises show their machine and muscles",
+    "Home is a location, so yoga and home workouts have their own place",
+    "Machines, exercises and locations stay on your phone unless you switch sharing on in Privacy"
+  ]
+}

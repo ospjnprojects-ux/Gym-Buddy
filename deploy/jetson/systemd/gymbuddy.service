@@ -1,0 +1,96 @@
+# GymBuddy server - systemd unit (installed to /etc/systemd/system/gymbuddy.service by install.sh).
+#
+# Layout (see docs/DEPLOY_JETSON.md):
+#   /opt/gymbuddy/current            -> symlink to the active release (releases/<id>)
+#   /opt/gymbuddy/current/server     the Python server code (copied from the repo's server/ folder)
+#   /opt/gymbuddy/current/venv       that release's own Python virtual environment
+#   /opt/gymbuddy/bin/gymbuddy-server  (future) the Rust server binary
+#   /var/lib/gymbuddy/data           ALL real data (GYMBUDDY_DATA)
+#   /etc/gymbuddy/gymbuddy.env       settings (port, bind address, data folder, backup target)
+#
+# SWITCHING TO THE RUST SERVER = change ONE line: comment out the Python ExecStart and
+# uncomment the Rust ExecStart below, then: sudo systemctl daemon-reload && sudo systemctl restart gymbuddy
+# Same user, same port, same data folder, same env file. Rollback = swap the line back.
+# (deploy/jetson/gymbuddy-rust.service.example is the same unit with the Rust line active and tighter limits.)
+#
+# Written for systemd 237 (Ubuntu 18.04 / JetPack 4.x) and newer. Options a given systemd
+# does not know are skipped with a warning in the journal, they do not stop the service.
+
+[Unit]
+Description=GymBuddy server (sync, vault, media, APK hosting)
+Documentation=file:///opt/gymbuddy/current/docs/DEPLOY_JETSON.md
+After=network-online.target local-fs.target
+Wants=network-online.target
+# The data folder must be mounted (SSD). If it is not, do not start on the empty microSD folder.
+RequiresMountsFor=/var/lib/gymbuddy
+# Give up after 5 crashes in 10 minutes (then the health timer / an admin looks at it).
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=gymbuddy
+Group=gymbuddy
+EnvironmentFile=/etc/gymbuddy/gymbuddy.env
+WorkingDirectory=/opt/gymbuddy/current/server
+
+# ---- the ONE line that decides which server runs -----------------------------------------
+ExecStart=/opt/gymbuddy/current/venv/bin/python -m uvicorn main:app --host ${GYMBUDDY_BIND} --port ${GYMBUDDY_PORT}
+#ExecStart=/opt/gymbuddy/bin/gymbuddy-server
+# -------------------------------------------------------------------------------------------
+
+Restart=on-failure
+RestartSec=5
+# uvicorn finishes open requests on SIGTERM; give it time before SIGKILL.
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+# ---- memory / CPU (4 GB Jetson Nano; the GPU shares this RAM) ------------------------------
+# The optional label reader (OCR / cut-out) runs as a CHILD process inside this same limit and
+# needs up to ~1.5 GB at its peak; without it the server itself needs roughly 100-200 MB.
+# Without label reading you can lower these to MemoryHigh=384M / MemoryMax=512M.
+MemoryAccounting=yes
+MemoryHigh=1536M
+MemoryMax=2G
+# cgroup v1 name of the same limit (Ubuntu 18.04 / systemd 237); newer systemd ignores it.
+MemoryLimit=2G
+TasksMax=256
+Nice=5
+# Let the kernel kill this service before core system services if RAM runs out.
+OOMScoreAdjust=300
+
+# ---- hardening ------------------------------------------------------------------------------
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+# AF_UNIX: talk to tailscaled; AF_NETLINK: list network interfaces for the LAN address.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+CapabilityBoundingSet=
+AmbientCapabilities=
+UMask=0027
+# The ONLY place the server may write.
+ReadWritePaths=/var/lib/gymbuddy
+# Newer systemd only (ignored with a warning on 237):
+ProtectKernelLogs=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+# Not set on purpose: MemoryDenyWriteExecute (breaks the optional OCR engine's JIT, numba/onnxruntime).
+
+# ---- logging --------------------------------------------------------------------------------
+# stdout/stderr go to the journal: journalctl -u gymbuddy -f
+# Size cap: /etc/systemd/journald.conf.d/gymbuddy.conf (installed by install.sh).
+# The server also writes its own redacted daily logs to $GYMBUDDY_DATA/logs (keeps 14 days).
+SyslogIdentifier=gymbuddy
+
+[Install]
+WantedBy=multi-user.target

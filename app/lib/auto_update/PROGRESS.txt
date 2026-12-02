@@ -1,0 +1,22 @@
+G1-A progress (agent A, 2026-11-07)
+
+DONE:
+- Settings six sections (screens.dart), keys settings-section-*, new rows settings-backup,
+  settings-problem-reports, settings-feedback, auto-update-settings/-switch, settings-about.
+- home_shell: strip + chip removed (VaultHeader = restore banner only); AutoUpdate wired (start,
+  lifecycle, what's new). Rubies: GemStripItem in today/game_strip.dart (progress strip on Today + Progress),
+  strip height unchanged (padding 2 when rubies shown).
+- lib/auto_update/: auto_update_native.dart (+Fake), auto_update_policy.dart, auto_update.dart,
+  update_entry.dart (headless entry, exported from main.dart). updater.dart download(dir:), update_ui.dart
+  (banner ready state, AutoUpdateTile, showWhatsNew). api.dart sync -> AutoUpdate.observeServer.
+- Kotlin UpdateChannel.kt (+UpdateWorker, UpdateResultReceiver), MainActivity install line,
+  manifest (UPDATE_PACKAGES_WITHOUT_USER_ACTION + receiver), proguard keeps.
+- scripts/with-flutter-lock.ps1: catches AbandonedMutexException (lock was stuck abandoned).
+- tests: g1a_auto_update_test (24), g1a_settings_test (15 incl. 6 goldens), settings_scroll.dart helper;
+  v7/v80/v81/v95/v101/v110/v132_gems_ui updated; test_support registers AutoUpdate reset.
+- goldens regenerated + viewed: g1a_*, today_* (strip), v110_timeline_* (strip).
+- analyze clean; 390 tests in 16 affected files pass (serial run).
+- release notes appended to docs/release-notes/0.17.0.json.
+- game_ui_test 'state is cached until the data version changes' times out (pure Game test, no file of mine).
+
+- release APK built via the lock (app-release.apk 114.9 MB, R8 on), not copied. Nothing ran on a phone.

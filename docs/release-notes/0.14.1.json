@@ -1,0 +1,12 @@
+{
+  "min_build": 16,
+  "major": [
+    "Encrypted backup no longer freezes the phone: the heavy locking of your data now runs in the background instead of on the screen thread",
+    "Backup of photos and videos now sends small pieces and carries on from where it stopped, instead of restarting a big file again and again (the old 12 items that never went)"
+  ],
+  "minor": [
+    "A file that gets nowhere after 3 tries is marked failed with a plain reason instead of retrying forever",
+    "Sending is paced and only one backup runs at a time, with smaller batches while the app is open or the phone is short of memory",
+    "The app's own log now has short timing lines for the backup (no names, ids or secrets), to find slow steps"
+  ]
+}

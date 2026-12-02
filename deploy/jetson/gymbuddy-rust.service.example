@@ -1,0 +1,78 @@
+# GymBuddy server - systemd unit for the FUTURE Rust binary (example, not installed by default).
+#
+# Contract the Rust binary must honour so it is a drop-in replacement for the Python server:
+#   * file:   /opt/gymbuddy/bin/gymbuddy-server  (static aarch64 musl build:
+#             cargo build --release --target aarch64-unknown-linux-musl)
+#   * reads:  the same /etc/gymbuddy/gymbuddy.env (GYMBUDDY_PORT, GYMBUDDY_BIND, GYMBUDDY_DATA, GYMBUDDY_DB)
+#   * listens on ${GYMBUDDY_BIND}:${GYMBUDDY_PORT} (8000), same routes (docs/api/SPEC.md, docs/api/openapi.json)
+#   * uses the same data folder and SQLite file (docs/api/schema.sql), same admin token file
+#   * answers GET /api/health with HTTP 200 (healthcheck.sh and update.sh rely on it)
+#   * stops cleanly on SIGTERM; logs to stdout/stderr (journald) and never logs bodies/tokens/barcodes
+#
+# Two ways to switch:
+#   A) simplest: in /etc/systemd/system/gymbuddy.service swap the two ExecStart lines (one line), or
+#   B) use this file:  sudo cp gymbuddy-rust.service.example /etc/systemd/system/gymbuddy.service
+#      then: sudo systemctl daemon-reload && sudo systemctl restart gymbuddy
+# Rollback: put the Python ExecStart back (or reinstall deploy/jetson/gymbuddy.service) and restart.
+# Take a backup first (sudo /opt/gymbuddy/deploy/backup.sh): the Rust server must not migrate the
+# database in a way the Python server cannot read, or rollback needs that backup.
+
+[Unit]
+Description=GymBuddy server (Rust)
+After=network-online.target local-fs.target
+Wants=network-online.target
+RequiresMountsFor=/var/lib/gymbuddy
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=gymbuddy
+Group=gymbuddy
+EnvironmentFile=/etc/gymbuddy/gymbuddy.env
+WorkingDirectory=/var/lib/gymbuddy
+
+#ExecStart=/opt/gymbuddy/current/venv/bin/python -m uvicorn main:app --host ${GYMBUDDY_BIND} --port ${GYMBUDDY_PORT}
+ExecStart=/opt/gymbuddy/bin/gymbuddy-server
+
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+# A native server needs far less RAM than Python (no label reader child process assumed).
+MemoryAccounting=yes
+MemoryHigh=256M
+MemoryMax=384M
+MemoryLimit=384M
+TasksMax=128
+Nice=5
+OOMScoreAdjust=300
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+# A static Rust binary has no JIT, so this tighter option is safe here.
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+CapabilityBoundingSet=
+AmbientCapabilities=
+UMask=0027
+ReadWritePaths=/var/lib/gymbuddy
+ProtectKernelLogs=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+SyslogIdentifier=gymbuddy
+
+[Install]
+WantedBy=multi-user.target

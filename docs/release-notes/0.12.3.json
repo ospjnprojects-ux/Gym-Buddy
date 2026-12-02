@@ -1,0 +1,14 @@
+{
+  "min_build": 16,
+  "major": [
+    "Reminders are now on by default: a morning weigh-in, gym time and streak reminders (at most 3 a day, never at night)",
+    "A new evening daily check lists only what you have not logged yet today (weight, a meal, a workout); nothing missing, no notification",
+    "Gym Buddy asks once, in plain words, before Android's notification prompt; Not now leaves a Turn on button in Reminders"
+  ],
+  "minor": [
+    "The weigh-in reminder still comes later in the day if the phone was asleep, and disappears once you log your weight",
+    "Reminders shows what will fire today and why, a Send a test notification button and a background log of the last 7 days",
+    "A hint for the phone's battery setting when background checks have not run for a day",
+    "Switching reminders off in Settings > Reminders is kept as your choice from now on"
+  ]
+}

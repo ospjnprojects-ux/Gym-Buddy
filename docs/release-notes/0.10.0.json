@@ -1,0 +1,13 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "NFC: pair the stickers on your machines with the machines in the app, then tap a sticker to jump straight to that machine's exercises during a workout",
+    "Gym check-in: tap the gym tag to check in, set your location and start a workout, and it counts as being at the gym for your streak"
+  ],
+  "minor": [
+    "A pairing wizard walks through every machine at a gym, one sticker at a time",
+    "Tapping a sticker with the app closed opens the app on the right screen",
+    "Unknown tags can be paired on the spot",
+    "Everything NFC stays on your phone"
+  ]
+}

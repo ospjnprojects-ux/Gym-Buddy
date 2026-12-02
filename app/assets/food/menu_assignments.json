@@ -1,0 +1,5 @@
+{
+ "version": 1,
+ "_about": "Settings > Menu: which group each food item is in (ADDENDUM F2). Empty on purpose: everything is Unsorted until the owner decides. Format: \"<item id>\": \"<group id from menu_groups.json>\". Item ids: ingredient:<id> (ingredients.json), dish:<id> (dishes_to_define.json), food:<name in lower case> (foods logged on the phone), product:<barcode>. A bare id (\"rice\") works when only one item has it. Unknown items or groups are ignored. A group the user picks on the phone wins over this file.",
+ "assignments": {}
+}

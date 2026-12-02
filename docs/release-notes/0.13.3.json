@@ -1,0 +1,16 @@
+{
+  "min_build": 16,
+  "major": [
+    "Motivation notifications: bright, colourful nudges in your notification panel that help you fill the streak every day",
+    "A morning message, a 'no workout yet' nudge, an evening 'your streak is not saved yet' nudge, comebacks after missed days and a celebration at 3, 7, 14, 30, 50 and 100 days",
+    "Reminders > Motivation: pick Cheeky, Gentle or Quotes only, switch each nudge on or off, set the times, and press Preview to see a real notification right away"
+  ],
+  "minor": [
+    "Over 200 messages: original lines plus a few public-domain classics (Marcus Aurelius, Seneca, Aristotle, Confucius, Lao Tzu, Emerson, Thoreau, Epictetus) with their sources; browse them in the Message library",
+    "Never mean, never about your body: rest, sick and travel days get no nagging, at most a kind rest-day note",
+    "No message repeats within your last 14; never in quiet hours; at most 4 reminders a day in all (you can change it)",
+    "Buttons: Let's go opens your workout, Later reminds you again in 2 hours",
+    "Mentions your health gems (+10 for today's session) - you can switch that off",
+    "The new 'GymBuddy nudges' channel can be muted on its own in Android's notification settings"
+  ]
+}

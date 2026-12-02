@@ -1,0 +1,18 @@
+F1.2 server label reading - progress log (so a restarted agent can continue)
+- read: CONTRACT F1 + F1.0 RESULT, BUILD_RULES, HANDOFF, products.py, product_rules.py, control.py, admin.py,
+  gymbuddy_cli.py, mcp_tools.py, gymbuddy_mcp.py, bench prototype (ocr_run, parse_label, combine, cutout, ramgate).
+- plan: label_parse.py (pure parser + merge + GS1 barcode helpers), label_worker.py (runs in tools\label_bench\.venv,
+  JSON job file in, JSON result file out, no network), labels.py (persisted queue DATA\labels_queue.json, runner thread,
+  RAM gate + backoff, busy deferral, timeout, label.json/cutout.webp/clean.webp writer, /admin/labels router, status
+  from files for CLI/MCP), wiring in admin.install (router + startup/shutdown), control.py (/control/labels*),
+  CLI `labels`, MCP read tool label_status (ALL_TOOLS 30 -> 31: count asserts in old tests updated).
+- barcode bug: products.py has NO normalisation (valid_barcode = 8-14 digits only). 034340570480 is a valid UPC-A and
+  8906144570480 a valid EAN-13: a scanner misread, not a normalisation. Fix: GS1 check-digit helpers, UPC-A <-> EAN-13
+  (leading 0) equivalent lookup in products.py, and the label job flags a printed EAN on the label that differs from
+  the folder barcode (OCR reads "8906144|5704807" on 034340570480_ingredients).
+- 15:25 wrote label_parse.py, label_worker.py, labels.py; wired admin/control/products/cli/mcp; bumped MCP tool counts 30->31 in 7 old tests; added /control/labels rows to test_control_layer ROUTES. next: run control-layer test, write tests/test_labels.py + fake worker
+- 15:37 tests/test_labels.py written; fake-worker run passes (see report). next: product tests + other suites, real OCR run
+- 15:58 all server suites pass (logbook in-flight check flaky once, passed on re-run). next: real OCR run
+- 16:00 docs: SETUP.md section + CONTRACT F1.2 NOTE appended. worker probe in label venv OK (rapidocr 3.10.0, ort 1.31.1, rembg 2.0.86, models present). Free RAM ~139 MB -> real run waiting
+- 16:01 waiting (background, up to 30 min) for >=1700 MB free RAM to run GYMBUDDY_REAL_OCR=1 test_labels.py
+- 16:34 real OCR run NOT done: free RAM stayed 48-726 MB for 30+ min (gate needs 1500). Worker probe in label venv OK. DONE otherwise; report handed back.

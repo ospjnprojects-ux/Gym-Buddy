@@ -1,0 +1,12 @@
+﻿{
+  "min_build": 13,
+  "major": [
+    "When you pick a session you now choose: Start now, Start later, or Already done - log it",
+    "Quick log: for a session you have already finished, just pick it, set the start and end times and the gym, and it is saved as done"
+  ],
+  "minor": [
+    "Quick log marks all the session's exercises as done; you can untick any of them afterwards",
+    "The same three choices appear in the Sessions library and on the Today hero card",
+    "Quick log remembers the last gym you used"
+  ]
+}

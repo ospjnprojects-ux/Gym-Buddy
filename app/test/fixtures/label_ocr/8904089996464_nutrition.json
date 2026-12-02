@@ -1,0 +1,428 @@
+{
+ "source": "tools/label_bench/raw/rapid_v6s__raw__8904089996464_nutrition.json (RapidOCR PP-OCRv6 small, raw photo; text and boxes only)",
+ "photo": "8904089996464_nutrition",
+ "size": [
+  1200,
+  1600
+ ],
+ "items": [
+  {
+   "box": [
+    [
+     373.0,
+     95.0
+    ],
+    [
+     1062.0,
+     53.0
+    ],
+    [
+     1066.0,
+     122.0
+    ],
+    [
+     377.0,
+     164.0
+    ]
+   ],
+   "text": "ro rentily the Manufacturing and / or packaging",
+   "score": 0.867
+  },
+  {
+   "box": [
+    [
+     371.0,
+     140.0
+    ],
+    [
+     1052.0,
+     102.0
+    ],
+    [
+     1055.0,
+     161.0
+    ],
+    [
+     374.0,
+     199.0
+    ]
+   ],
+   "text": "address and FSSAI License Mo. Please see the fira",
+   "score": 0.971
+  },
+  {
+   "box": [
+    [
+     370.0,
+     187.0
+    ],
+    [
+     998.0,
+     154.0
+    ],
+    [
+     1001.0,
+     210.0
+    ],
+    [
+     373.0,
+     243.0
+    ]
+   ],
+   "text": "character of the Lot No. and Scan the QR Code",
+   "score": 0.994
+  },
+  {
+   "box": [
+    [
+     132.0,
+     212.0
+    ],
+    [
+     294.0,
+     203.0
+    ],
+    [
+     297.0,
+     248.0
+    ],
+    [
+     134.0,
+     257.0
+    ]
+   ],
+   "text": "GES",
+   "score": 0.692
+  },
+  {
+   "box": [
+    [
+     57.0,
+     255.0
+    ],
+    [
+     1078.0,
+     214.0
+    ],
+    [
+     1081.0,
+     290.0
+    ],
+    [
+     60.0,
+     331.0
+    ]
+   ],
+   "text": "Marteted y:HERITAGE F00DS LTD.,H.No.8-2-293/82/A/1286,Plot NOo.1286",
+   "score": 0.914
+  },
+  {
+   "box": [
+    [
+     55.0,
+     312.0
+    ],
+    [
+     880.0,
+     278.0
+    ],
+    [
+     882.0,
+     340.0
+    ],
+    [
+     58.0,
+     374.0
+    ]
+   ],
+   "text": "Road No.1& 65, JubileeHills, Hyderabad-500 033, Telangana,",
+   "score": 0.931
+  },
+  {
+   "box": [
+    [
+     47.0,
+     348.0
+    ],
+    [
+     1103.0,
+     322.0
+    ],
+    [
+     1105.0,
+     403.0
+    ],
+    [
+     49.0,
+     429.0
+    ]
+   ],
+   "text": "Phone No.:040-233911/2,040-421299,Website:wwheritagefo",
+   "score": 0.722
+  },
+  {
+   "box": [
+    [
+     53.0,
+     419.0
+    ],
+    [
+     680.0,
+     391.0
+    ],
+    [
+     683.0,
+     448.0
+    ],
+    [
+     56.0,
+     476.0
+    ]
+   ],
+   "text": "CPCB Reg. No.B0-19-000-06-AAACH2778K-22",
+   "score": 0.968
+  },
+  {
+   "box": [
+    [
+     52.0,
+     468.0
+    ],
+    [
+     686.0,
+     449.0
+    ],
+    [
+     689.0,
+     532.0
+    ],
+    [
+     54.0,
+     551.0
+    ]
+   ],
+   "text": "fssat Lic. No.10014047000258",
+   "score": 0.972
+  },
+  {
+   "box": [
+    [
+     49.0,
+     551.0
+    ],
+    [
+     942.0,
+     513.0
+    ],
+    [
+     944.0,
+     576.0
+    ],
+    [
+     51.0,
+     614.0
+    ]
+   ],
+   "text": "Ingredients: Pasteurized Double Toned Milk & Active Lactic Cultures.",
+   "score": 0.984
+  },
+  {
+   "box": [
+    [
+     50.0,
+     611.0
+    ],
+    [
+     444.0,
+     591.0
+    ],
+    [
+     447.0,
+     644.0
+    ],
+    [
+     52.0,
+     664.0
+    ]
+   ],
+   "text": "Made from Double Toned Milk",
+   "score": 0.995
+  },
+  {
+   "box": [
+    [
+     44.0,
+     666.0
+    ],
+    [
+     527.0,
+     639.0
+    ],
+    [
+     530.0,
+     696.0
+    ],
+    [
+     47.0,
+     723.0
+    ]
+   ],
+   "text": "Allergen information: Contains Milk.",
+   "score": 0.992
+  },
+  {
+   "box": [
+    [
+     37.0,
+     712.0
+    ],
+    [
+     1030.0,
+     691.0
+    ],
+    [
+     1032.0,
+     760.0
+    ],
+    [
+     39.0,
+     781.0
+    ]
+   ],
+   "text": "MUTRITIOMAL INFORMATION (Approzimate Values) Per 100 g (%) ADA",
+   "score": 0.928
+  },
+  {
+   "box": [
+    [
+     22.0,
+     818.0
+    ],
+    [
+     951.0,
+     807.0
+    ],
+    [
+     952.0,
+     879.0
+    ],
+    [
+     23.0,
+     890.0
+    ]
+   ],
+   "text": "Added Sugar0.0g(0),Toal Fat 1.8g (1.3%),Saturated at 12g(2.7%).",
+   "score": 0.888
+  },
+  {
+   "box": [
+    [
+     20.0,
+     870.0
+    ],
+    [
+     1095.0,
+     864.0
+    ],
+    [
+     1096.0,
+     940.0
+    ],
+    [
+     20.0,
+     946.0
+    ]
+   ],
+   "text": "Trans Fat0.0g (0),Cholsterol5.4mg (-) Calium 131mg (6.6%) Sodium50mg (1.3%)",
+   "score": 0.719
+  },
+  {
+   "box": [
+    [
+     21.0,
+     938.0
+    ],
+    [
+     1128.0,
+     930.0
+    ],
+    [
+     1128.0,
+     993.0
+    ],
+    [
+     21.0,
+     1001.0
+    ]
+   ],
+   "text": "Per serve contribution to Recommended Dietary Allowance (RDA calculated e basis of",
+   "score": 0.855
+  },
+  {
+   "box": [
+    [
+     20.0,
+     999.0
+    ],
+    [
+     1139.0,
+     987.0
+    ],
+    [
+     1140.0,
+     1052.0
+    ],
+    [
+     21.0,
+     1064.0
+    ]
+   ],
+   "text": "2000kcal Energy.Your daily values may be higher or lower deending on yo calore needs.",
+   "score": 0.852
+  },
+  {
+   "box": [
+    [
+     47.0,
+     1129.0
+    ],
+    [
+     1152.0,
+     1120.0
+    ],
+    [
+     1153.0,
+     1186.0
+    ],
+    [
+     48.0,
+     1195.0
+    ]
+   ],
+   "text": "consumer care ell: TLL FREENO.:1-80-425-2931 Email customercar@heritageloods.in",
+   "score": 0.844
+  },
+  {
+   "box": [
+    [
+     48.0,
+     1181.0
+    ],
+    [
+     1182.0,
+     1195.0
+    ],
+    [
+     1181.0,
+     1273.0
+    ],
+    [
+     47.0,
+     1259.0
+    ]
+   ],
+   "text": "Strcty avod ierng and dipse ol s  ding  oca ast uidelines'",
+   "score": 0.556
+  }
+ ]
+}

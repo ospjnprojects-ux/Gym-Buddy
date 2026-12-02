@@ -1,0 +1,16 @@
+﻿{
+  "min_build": 7,
+  "major": [
+    "Progress redesign: a calendar of every workout day, streaks, and total workout hours in a purple-to-blue look",
+    "Cardio exercises: running, cycling and more with inclination, speed, distance and total time",
+    "Plan a session with an estimated time and your gym; save gyms by pasting coordinates from Google Maps",
+    "Add a past session manually, with date, times and location",
+    "Tick exercises off as you finish them (they grey out) and repeat them if needed"
+  ],
+  "minor": [
+    "Swiping cards near the screen edge no longer triggers Android's back gesture",
+    "The time bar now fills against your estimated session time",
+    "Update screen lists the changes from every version you skipped",
+    "Phones that are too old are asked to update before syncing"
+  ]
+}

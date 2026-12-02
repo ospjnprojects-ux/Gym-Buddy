@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Gym Buddy</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#14171f;--mute:#5d6578;--acc:#ff5a2c;--acc2:#ff8a3d;--bd:#e3e7f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1117;--card:#171b24;--fg:#eef1f7;--mute:#9aa3b5;--bd:#262c3a}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
+background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.card{width:100%;max-width:420px;background:var(--card);border:1px solid var(--bd);border-radius:24px;
+padding:32px 24px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.12)}
+.logo{width:72px;height:72px;margin:0 auto 12px;border-radius:20px;display:grid;place-items:center;font-size:36px;
+background:linear-gradient(135deg,var(--acc),var(--acc2))}
+h1{margin:0;font-size:28px;letter-spacing:-.5px}
+.ver{display:inline-block;margin:8px 0 20px;padding:3px 12px;border-radius:99px;border:1px solid var(--bd);color:var(--mute);font-size:13px}
+.btn{display:block;padding:18px;border-radius:16px;font-size:20px;font-weight:700;color:#fff;text-decoration:none;
+background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 20px rgba(255,90,44,.35)}
+.btn:active{transform:scale(.98)}
+.notes{color:var(--mute);font-size:14px;margin:14px 0 0}
+.qr{margin:24px auto 8px;width:200px;height:200px;border-radius:14px;background:#fff;padding:8px}
+.qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
+.hint{color:var(--mute);font-size:13px;margin:0}
+.url{margin-top:20px;padding:12px;border-radius:12px;background:var(--bg);border:1px dashed var(--bd);
+font:600 16px ui-monospace,Consolas,monospace;word-break:break-all;user-select:all}
+.lbl{color:var(--mute);font-size:12px;margin-top:20px;text-transform:uppercase;letter-spacing:.08em}
+.warn{color:#e5484d;font-size:13px;margin-top:10px}
+</style></head><body><main class="card">
+<div class="logo">&#127947;</div>
+<h1>Gym Buddy</h1>
+<div class="ver">v__VERSION__ (build __BUILD__)</div>
+<a class="btn" href="__APK__">Download for Android</a>
+__WARN__
+<p class="notes">__NOTES__</p>
+__LAN__
+__TS__
+__PUB__
+__TUN__
+<p class="hint" style="margin-top:14px">Or just scan the QR inside the app</p>
+</main></body></html>

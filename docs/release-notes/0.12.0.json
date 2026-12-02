@@ -1,0 +1,14 @@
+{
+  "min_build": 16,
+  "major": [
+    "Tap an exercise to expand it in place and see its sets; the pen icon at its top right edits it",
+    "Start workout with a running clock; tap Done set to record each set's time and move to the next",
+    "Session variants: the same session with different sets and weights, each with its own targets",
+    "Starting a session shows what you did last time for that variant, so you can match or beat it"
+  ],
+  "minor": [
+    "The exercise tick is gone; an exercise is complete when all its sets are done",
+    "Changing a set makes the later sets follow it, except sets you set by hand; earlier sets never move",
+    "Finished sessions show how long each set took and your total active time"
+  ]
+}

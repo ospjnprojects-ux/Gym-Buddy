@@ -1,0 +1,9 @@
+{
+  "min_build": 16,
+  "major": [
+    "Fixes the app closing immediately when opened after the 0.11.0 update"
+  ],
+  "minor": [
+    "Reminders and widgets now start up reliably on every phone"
+  ]
+}

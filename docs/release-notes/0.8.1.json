@@ -1,0 +1,14 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Yoga sessions you define yourself: choose asanas, give each a hold time, set the number of sets",
+    "A calm yoga run screen: bars fill as you hold each pose, with only the countdown and the pose name shown, a soft drum to release and a long bell at the end of each set",
+    "Yoga in three scripts: Devanagari (default), Telugu and English, with a language bar on every yoga screen and a setting"
+  ],
+  "minor": [
+    "Add another set with the plus bar when you finish",
+    "Yoga uses its own words: Set, Asana and Samaya in Devanagari; Set, Pose and Time in English",
+    "A built-in dictionary of asana names with descriptions, and the ready-made flows are gone so the sessions are yours",
+    "A volume slider and mute for the yoga sounds"
+  ]
+}

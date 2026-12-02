@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.13.3 motivation notifications (ADDENDUM R2): the bright backgrounds. Mirrors
+     NudgeTheme in lib/reminders/motivation.dart (a test compares them). White text on
+     both gradient stops has a contrast of at least 4.5:1, so the same colours are used
+     in light and dark mode. -->
+<resources>
+    <color name="nudge_brand_start">#FF5B3FD9</color>
+    <color name="nudge_brand_end">#FF3B5BDB</color>
+    <color name="nudge_brand_accent">#FF6A58FA</color>
+    <color name="nudge_pink_start">#FFC2185B</color>
+    <color name="nudge_pink_end">#FFAD1457</color>
+    <color name="nudge_pink_accent">#FFE91E63</color>
+    <color name="nudge_orange_start">#FFC2410C</color>
+    <color name="nudge_orange_end">#FFB45309</color>
+    <color name="nudge_orange_accent">#FFF97316</color>
+    <color name="nudge_green_start">#FF15803D</color>
+    <color name="nudge_green_end">#FF0F766E</color>
+    <color name="nudge_green_accent">#FF22C55E</color>
+    <color name="nudge_sunrise_start">#FFBE185D</color>
+    <color name="nudge_sunrise_end">#FFC2410C</color>
+    <color name="nudge_sunrise_accent">#FFFB923C</color>
+    <color name="nudge_text">#FFFFFFFF</color>
+    <color name="nudge_pill">#F2FFFFFF</color>
+    <color name="nudge_pill_text">#FFAD1457</color>
+</resources>

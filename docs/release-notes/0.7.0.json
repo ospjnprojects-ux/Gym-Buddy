@@ -1,0 +1,15 @@
+﻿{
+  "min_build": 13,
+  "major": [
+    "A brand-new Today tab: scroll up into your past workouts, down into the days ahead, and open any day to repeat, edit or plan it",
+    "Yoga: poses with hold-time countdowns and flows like Surya Namaskar, with presets",
+    "Sessions replace Routines: reusable plans with descriptions that you can add to any day",
+    "Rest, sick, travel and other day reasons that keep your streak honest, with a Streak page at the top of Settings"
+  ],
+  "minor": [
+    "History is now part of Today; the Routines and History tabs are gone",
+    "Exercises and sessions can have descriptions",
+    "Pick from preset exercises and yoga poses",
+    "Log a workout for any past day from the Today tab"
+  ]
+}

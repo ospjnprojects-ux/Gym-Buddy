@@ -1,0 +1,35 @@
+C3 progress (ADDENDUM F2 Products tab: server label reading in the desktop control panel)
+2026-11-04
+STATUS: built and tested against the fake server; NOT run against the real server. No commit, no exe rebuild.
+
+FILES
+- lib/control_api.dart (small): levelNeedReason(); ControlAdminApi.labelsStatus / labelResult / queueLabelJob
+  (queueLabelJob refuses below CONTROL before sending; the server checks again)
+- lib/labels_model.dart (new, pure Dart): models of GET /control/labels and /control/labels/{barcode}
+  (label.json: nutrition, conflicts, sources, serving, ingredients, allergens, additives, self-checks, repairs,
+  barcode_check, user_confirmed + comparison, cutout), plain texts, level rule, error sentences
+- lib/labels_controller.dart (new): LabelsController (status, per-barcode results, poll, queue, photo URLs);
+  labelsFor(ServerController) via Expando (no edit to controller.dart)
+- lib/labels_view.dart (new): LabelQueueStrip, LabelReadingPanel, LabelPhotoTile, RemoteLabelsView,
+  panelImageProvider hook (tests), LabelsPolling mixin (3 s while the tab is visible)
+- lib/products_tab.dart: queue strip, label flags in rows, detail "Product | Label reading", remote view,
+  images through panelImageProvider
+- lib/ui.dart: one import line (tiny wiring)
+- test/fake_control_server.dart: /control/labels (status, result, read/cutout at CONTROL), labelsMissing,
+  /admin/products(+stats, one product) for THIS PC
+- test/c3_fixtures.dart, c3_rig.dart, c3_labels_test.dart (11), c3_products_test.dart (5), c3_golden_test.dart (6)
+- test/goldens/c3_this_pc_label(_dark).png, c3_this_pc_label_scrolled(_dark).png, c3_remote_watch_failed(_dark).png
+  (all six VIEWED)
+
+VERIFIED
+- flutter analyze clean; full desktop suite 290 passed, 4 skipped (opt-in live tests)
+
+FINDINGS FOR THE OWNER
+- No image route under /control. Missing (server): GET /control/labels/{barcode}/image/{which}, which in
+  nutrition|ingredients|product|cutout|clean, WATCH level, same headers as /admin/labels/{barcode}/image/{which}.
+  Until then photos show only on THIS PC (admin routes, as the Products tab already did); remote shows a note.
+- No product list under /control either: remote panels list barcodes known from the label queue + a lookup.
+- At 900 px wide the signed-in AppBar (account button + Show QR + status) overflows by ~73 px (ui.dart, pre-existing;
+  seen in a widget test, not in the real app).
+- flutter lock helper: `powershell -File scripts\with-flutter-lock.ps1 -WorkDir desktop -- flutter ...` fails
+  (-File treats `--` as a parameter); run it WITHOUT `--`.

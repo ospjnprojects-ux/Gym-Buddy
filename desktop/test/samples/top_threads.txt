@@ -1,0 +1,12 @@
+Tasks: 58 total,   0 running,  58 sleeping,   0 stopped,   0 zombie
+  Mem:  7612088K total,  7393476K used,   218612K free,     7852K buffers
+ Swap:  4194300K total,  1557284K used,  2637016K free,  3032632K cached
+800%cpu  19%user   0%nice  44%sys 728%idle   0%iow   6%irq   3%sirq   0%host
+  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          PROCESS
+32020 u0_a321      10 -10  15G 189M  98M S  6.6   2.5   0:12.34 RenderThread    com.gymbuddy.app
+31993 u0_a321      10 -10  15G 189M  98M S  3.3   2.5   0:20.01 gymbuddy.app    com.gymbuddy.app
+32001 u0_a321      20   0  15G 189M  98M S  0.0   2.5   0:00.02 Signal Catcher  com.gymbuddy.app
+32005 u0_a321      20   0  15G 189M  98M S  1.0   2.5   0:01.50 1.ui            com.gymbuddy.app
+32006 u0_a321      20   0  15G 189M  98M S  0.3   2.5   0:00.40 1.raster        com.gymbuddy.app
+32007 u0_a321      20   0  15G 189M  98M S  0.0   2.5   0:00.11 1.io            com.gymbuddy.app
+ 4410 u0_a99       20   0  12G  80M  40M S 12.0   1.0   1:00.00 main            com.example.other

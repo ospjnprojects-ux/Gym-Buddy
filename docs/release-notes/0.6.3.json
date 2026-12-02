@@ -1,0 +1,14 @@
+﻿{
+  "min_build": 9,
+  "major": [
+    "Gamification: earn XP for every workout, level up, and keep your streak flame alive",
+    "Achievements: badges for workouts, streaks, hours, personal records, yoga holds, check-ins and diet",
+    "Weekly goal ring and three daily quests on the Progress tab",
+    "A celebration screen after each workout shows the XP you earned, new levels and new badges"
+  ],
+  "minor": [
+    "New-record callouts when you beat a previous best",
+    "XP history list on the Progress tab",
+    "Settings: switch gamification off or change your weekly goal"
+  ]
+}

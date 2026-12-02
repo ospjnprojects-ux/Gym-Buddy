@@ -1,0 +1,10 @@
+﻿{
+  "min_build": 13,
+  "major": [
+    "You can now add a saved session to any past day: pick the session, set the start and end times, and it is logged as a finished workout"
+  ],
+  "minor": [
+    "Past days now offer both Add a saved session and Log a workout from scratch",
+    "Sessions added to the past keep their colour, icon, description and exercises"
+  ]
+}

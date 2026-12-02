@@ -1,0 +1,16 @@
+{
+  "min_build": 16,
+  "major": [
+    "Point the camera at a food label: the phone reads the nutrition table and the ingredients by itself (on the phone, works offline) and shows every value next to the photo, with the place it was read highlighted, so you only fix what is wrong",
+    "Values that do not add up are marked in amber with a plain reason; anything the phone could not read stays empty, never guessed. What you confirm is saved on this phone as the right values",
+    "One photo can be both the nutrition table and the ingredients: when the ingredients were read from the first photo, no second photo is needed",
+    "Clean product photos: the product is cut out of the photo with a soft shadow and glow, saved next to the original (the original is kept), and shown when you scan it again and in your food list",
+    "New Menu in Settings: every food item the app knows (ingredients, dishes, foods you logged, scanned products), searchable in English and Telugu. The groups (solid, liquid, sweet, sugar, junk food) are ready but everything is still under Unsorted until we sort it"
+  ],
+  "minor": [
+    "Barcode scanning is stricter: the check digit must be right and the same number must be read twice, and a 12-digit UPC-A and the same 13-digit EAN-13 with a leading 0 count as one product",
+    "If the number printed under the barcode differs from what the scanner read, the app asks which one is right",
+    "The clean photo needs a small Google Play services download on first use; until then the original photo is shown with a soft edge and you can try again. Nothing waits for it",
+    "Sharing with your server is unchanged: only with your consent, and only the product facts and the three label photos"
+  ]
+}

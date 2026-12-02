@@ -1,0 +1,17 @@
+# Nightly GymBuddy backup (started by gymbuddy-backup.timer). Run by hand: sudo systemctl start gymbuddy-backup
+[Unit]
+Description=GymBuddy nightly backup (database + vault + media + products)
+RequiresMountsFor=/var/lib/gymbuddy
+After=gymbuddy.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/gymbuddy/gymbuddy.env
+ExecStart=/opt/gymbuddy/deploy/backup.sh
+# Runs as root so it can read the data folder and write the root-only backup folder.
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=read-only
+SyslogIdentifier=gymbuddy-backup

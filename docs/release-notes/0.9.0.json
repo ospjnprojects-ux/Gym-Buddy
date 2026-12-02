@@ -1,0 +1,13 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "The Timeline is now a curved wheel: today sits large in the centre and the days before and after curve away into the distance, with everything moving up and down only",
+    "Opening any workout expands it exactly like today's card, with a tap to switch between the summary and the exercises",
+    "When you have two workouts in one day, just scroll up and down between them"
+  ],
+  "minor": [
+    "Yesterday only peeks in and tucks behind today's card",
+    "The colour lines bend with the wheel",
+    "No more sideways paging on the Timeline"
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "A rigid, snappy Timeline: it moves less and only travels when you really swipe",
+    "Swipe sideways between today's workouts; a long hard swipe leaves focus and takes you through the Timeline, with a firm haptic",
+    "Light haptic ticks on the tabs and when a past workout scrolls into view; everything else stays silent"
+  ],
+  "minor": [
+    "The screen background takes a darker shade of a workout's colour when you open it",
+    "Edit is now a pencil in the top right of an opened workout and Repeat today sits at the bottom centre",
+    "The Today tab is now called Timeline",
+    "New Haptics and Timeline haptics switches in Settings"
+  ]
+}
+

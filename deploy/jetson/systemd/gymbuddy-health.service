@@ -1,0 +1,16 @@
+# GymBuddy health check (started every 2 minutes by gymbuddy-health.timer).
+# Restarts the server after HEALTH_FAILS_BEFORE_RESTART failed checks in a row (a hung process
+# that systemd's Restart=on-failure cannot see, because it did not exit).
+[Unit]
+Description=GymBuddy health check / watchdog
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/gymbuddy/gymbuddy.env
+ExecStart=/opt/gymbuddy/deploy/healthcheck.sh
+# Root is needed only to run "systemctl restart gymbuddy".
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+StateDirectory=gymbuddy-health
+SyslogIdentifier=gymbuddy-health

@@ -1,0 +1,45 @@
+F1.3 phone camera flow (ADDENDUM F2) - progress log for a restarted agent
+Owner of: app/lib/label_ui/**, app/lib/native/native_label.dart (+ export in native.dart),
+  android Kotlin LabelChannel.kt + build.gradle.kts deps + proguard-rules.pro,
+  guided_capture.dart / guided_flow.dart / product_store.dart / food_sheet.dart,
+  app/test/label_ui_*_test.dart, docs/release-notes/0.15.0.json
+RULE: every flutter/gradle command via powershell -File scripts\with-flutter-lock.ps1 -WorkDir app -- ...
+
+2026-11-04 step 1: read docs + code. Plan:
+ - native: channel 'gymbuddy/label' in LabelChannel.kt: recognize(path) bundled Latin text recognition
+   (EXIF-upright, <=2048px), cutout(src,dst) subject segmentation (optional, Play services model),
+   composite (contact shadow + glow) -> WebP with alpha; segmenterStatus / requestModel.
+ - Dart: lib/native/native_label.dart (interface + MethodChannel + Fake)
+ - label_ui: barcode_check.dart (GS1 check digits, UPC-A==EAN-13 leading 0, printed number in OCR),
+   label_store.dart (sibling JSON store per barcode: reading + user-confirmed values + cutout file),
+   label_review.dart (photo with highlighted boxes + editable fields + flags), product_image.dart
+ - corrections store = JSON files in the products dir (no DB migration needed)
+
+2026-11-04 step 2 (DONE): Kotlin LabelChannel.kt + MainActivity install + gradle deps (text-recognition 16.0.1,
+  play-services-mlkit-subject-segmentation 16.0.0-beta1) + proguard keep rules. A release build with them
+  succeeded (112.1 MB, 765 s). Lock command that WORKS: powershell -NoProfile -Command "& .\scripts\with-flutter-lock.ps1 -WorkDir app -- flutter ..."
+  (powershell -File ... -- fails in PS 5.1: '--' is an ambiguous parameter).
+step 3 (DONE, analyze clean): lib/native/native_label.dart (+native.dart export/reset), label_ui/{barcode_check,
+  label_values, label_store, product_image, label_review, label_session}.dart; guided_flow (needsPhoto,
+  ingredientsFromLabel, labelPhotos, rebarcode), guided_capture (read after nutrition/ingredients photo,
+  'Read the label', cut-out after product photo, picture block + retry), product_store (cleanPhotoName,
+  deletePhotos deletes _clean.webp, alias cache lookup), food_sheet (ScanVote 2 reads, DetectionSpeed.normal),
+  diet_screen (leading productThumb + preload; ProductImages.changes listener), test_support (ProductImages reset).
+NEXT: tests test/label_ui_*_test.dart + goldens, full analyze, release build again, release notes 0.15.0.json.
+step 4 (DONE): tests label_ui_logic (20), label_ui_store (12), label_ui_widget (15) all pass.
+  Fixes found by tests: OcrResult.fromChannel cast; ProductImages.cutout whenComplete self-wait deadlock;
+  draftFrom drops nutrient values read from inside the ingredient list (parser took "sugar ... INS 330"
+  as total sugars 330: F1.1 parser weakness, reported) and re-runs checks on shown values;
+  OverflowBar for Retake/Read buttons (Row overflowed at 360 px); BoxPainter renamed OcrHighlightPainter.
+NEXT: goldens test/label_ui_golden_test.dart (review light/dark with recorded fixture + picture), view them,
+  full analyze, existing guided tests (v61_test), release build, release notes.
+step 5 (in progress): goldens test/label_ui_golden_test.dart (label_review[_dark], label_picture[_dark]) running with
+  --update-goldens; release notes docs/release-notes/0.15.0.json written; NATIVE_NOTES.md section added;
+  proguard: also keep visionkit.** and gms.dynamite.descriptors.** (checked inside the AARs).
+step 5 (DONE): goldens label_review(_dark), label_picture(_dark) generated and LOOKED AT. precacheImage inside
+  runAsync deadlocks (cache entry made in fake zone) -> alternate runAsync delays + pumps. Review zooms the photo
+  onto the selected value (zoomOnto). Full-project analyze clean after removing 2 unused test imports.
+  Related run: 252 tests pass (label_ui_*, v61, v6, v73, v80 Wrap audit, v74 haptics audit, food_ui*, menu_logic, label_read_*).
+NEXT: final analyze + flutter build apk --release, then report.
+step 6 (DONE 2026-11-04): flutter analyze (whole app) "No issues found"; flutter build apk --release OK (113.3 MB, 485 s,
+  final keep rules included). Not published, not copied, not committed, nothing run on a device. Report sent.

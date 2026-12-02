@@ -1,0 +1,185 @@
+{
+ "_note": "Hand-typed by the benchmark agent from viewing the photos (2026-11-03). Values are per 100 g/ml as printed. Every one of the 6 label photos shows BOTH the nutrition table and the ingredient list, so each label photo is scored on both. Folder 034340570480 holds a Coolberg MINT beer whose printed EAN reads 8 906144 57048x (last digit partly hidden); the folder barcode looks like a mis-read (UPC-A) of the EAN-13 - flag for the app team.",
+ "products": {
+  "034340570480": {
+   "name": "Coolberg Mint Beer (non-alcoholic, malt based), 330 ml glass bottle",
+   "basis": "per 100 ml",
+   "serving_size": "330 ml",
+   "servings_per_pack": 1,
+   "nutrition": {
+    "energy_kcal": 40.8,
+    "fat_g": 0.0,
+    "cholesterol_mg": 0.0,
+    "sodium_mg": 2.34,
+    "carbohydrate_g": 10.2,
+    "total_sugars_g": 10,
+    "added_sugars_g": 9.8,
+    "protein_g": 0.0
+   },
+   "nutrition_printed": {
+    "energy_kcal": "40.8",
+    "fat_g": "0.00",
+    "cholesterol_mg": "0.00",
+    "sodium_mg": "2.34",
+    "carbohydrate_g": "10.2",
+    "total_sugars_g": "10",
+    "added_sugars_g": "9.8",
+    "protein_g": "0.00"
+   },
+   "rda_column_ignored": {
+    "energy": "6.73%",
+    "fat": "0.00%",
+    "sodium": "0.39%",
+    "added_sugars": "64.68%"
+   },
+   "ingredients_text": "CARBONATED WATER, SUGAR, BARLEY MALT, ACIDITY REGULATOR (INS 330), INS 999(i) - QUILLAIA EXTRACT, PERMITTED CLASS II PRESERVATIVES (INS 211), PERMITTED NATURAL FOOD COLOUR (INS 150d), ADDED FLAVOURS- MINT (ARTIFICIAL FLAVOURING SUBSTANCES)",
+   "ingredients": [
+    "carbonated water",
+    "sugar",
+    "barley malt",
+    "acidity regulator (ins 330)",
+    "ins 999(i) - quillaia extract",
+    "permitted class ii preservatives (ins 211)",
+    "permitted natural food colour (ins 150d)",
+    "added flavours- mint (artificial flavouring substances)"
+   ],
+   "additives": [
+    "INS 330",
+    "INS 999(i)",
+    "INS 211",
+    "INS 150d"
+   ],
+   "allergens": [
+    "barley"
+   ],
+   "unreadable": "none in the table; right column (marketed by / FSSAI no.) is cut off by the bottle curve; last digit of the printed barcode hidden",
+   "photos": {
+    "nutrition": "hand-held, mild angle, label on curved bottle; table sharp",
+    "ingredients": "same label, stronger curvature, table rows slant upward to the left (Energy label one row below its value visually)",
+    "product": "bottle standing on a mouse mat in front of a monitor, keys and ring on wooden desk; no hand"
+   }
+  },
+  "8904089996464": {
+   "name": "Heritage Total Curd, 165 g pouch",
+   "basis": "per 100 g",
+   "serving_size": null,
+   "servings_per_pack": null,
+   "nutrition": {
+    "energy_kcal": 53.8,
+    "protein_g": 3.6,
+    "carbohydrate_g": 5.8,
+    "total_sugars_g": 5.8,
+    "added_sugars_g": 0.0,
+    "fat_g": 1.8,
+    "saturated_fat_g": 1.2,
+    "trans_fat_g": 0.0,
+    "cholesterol_mg": 5.4,
+    "calcium_mg": 131,
+    "sodium_mg": 50
+   },
+   "nutrition_printed": {
+    "energy_kcal": "53.8",
+    "protein_g": "3.6",
+    "carbohydrate_g": "5.8",
+    "total_sugars_g": "5.8",
+    "added_sugars_g": "0.0",
+    "fat_g": "1.8",
+    "saturated_fat_g": "1.2",
+    "trans_fat_g": "0.0",
+    "cholesterol_mg": "5.4",
+    "calcium_mg": "131",
+    "sodium_mg": "50"
+   },
+   "rda_column_ignored": {
+    "energy": "1.3%",
+    "protein": "3.3%",
+    "added_sugar": "0",
+    "fat": "1.3%",
+    "saturated": "2.7%",
+    "trans": "0",
+    "calcium": "6.6%",
+    "sodium": "1.3%"
+   },
+   "layout": "NOT a table: one running paragraph 'Energy 53.8 Kcal (1.3%), Protein 3.6 g (3.3%), ...'",
+   "ingredients_text": "Pasteurized Double Toned Milk & Active Lactic Cultures.",
+   "ingredients": [
+    "pasteurized double toned milk",
+    "active lactic cultures"
+   ],
+   "additives": [],
+   "allergens": [
+    "milk"
+   ],
+   "unreadable": "nutrition.jpg: 'Total Sugars 5.8 g' is under glare at the right edge and the '(1.3%)' after sodium is faint; readable by eye. Telugu/Kannada/Tamil words exist only on the product front (curd names), not on the label photos.",
+   "photos": {
+    "nutrition": "crinkled pouch, glare band at top-right, slight blur",
+    "ingredients": "same panel, more of the pouch, glare on right edge",
+    "product": "pouch lying on a GLASS table with strong reflections of a steel jug, a chair and a checked cloth; not hand-held"
+   }
+  },
+  "8906144570510": {
+   "name": "Coolberg High on Cranberry (non-alcoholic malt beer), 330 ml glass bottle",
+   "basis": "per 100 ml",
+   "serving_size": "330 ml",
+   "servings_per_pack": 1,
+   "nutrition": {
+    "energy_kcal": 36.8,
+    "fat_g": 0.0,
+    "cholesterol_mg": 0.0,
+    "sodium_mg": 2.77,
+    "carbohydrate_g": 9.2,
+    "total_sugars_g": 9,
+    "added_sugars_g": 8.8,
+    "protein_g": 0.0
+   },
+   "nutrition_printed": {
+    "energy_kcal": "36.8",
+    "fat_g": "0.00",
+    "cholesterol_mg": "0.00",
+    "sodium_mg": "2.77",
+    "carbohydrate_g": "9.2",
+    "total_sugars_g": "9",
+    "added_sugars_g": "8.8",
+    "protein_g": "0.00"
+   },
+   "rda_column_ignored": {
+    "energy": "6.07%",
+    "fat": "0.00%",
+    "sodium": "0.46%",
+    "added_sugars": "58.08%"
+   },
+   "ingredients_text": "CARBONATED WATER, SUGAR, BARLEY MALT, ACIDITY REGULATOR (INS 330), INS 999(i) - QUILLAIA EXTRACT, PERMITTED CLASS II PRESERVATIVES (INS 211), PERMITTED NATURAL FOOD COLOUR (INS 150d), ADDED FLAVOURS- CRANBERRY (ARTIFICIAL FLAVOURING SUBSTANCES)",
+   "ingredients": [
+    "carbonated water",
+    "sugar",
+    "barley malt",
+    "acidity regulator (ins 330)",
+    "ins 999(i) - quillaia extract",
+    "permitted class ii preservatives (ins 211)",
+    "permitted natural food colour (ins 150d)",
+    "added flavours- cranberry (artificial flavouring substances)"
+   ],
+   "additives": [
+    "INS 330",
+    "INS 999(i)",
+    "INS 211",
+    "INS 150d"
+   ],
+   "allergens": [
+    "barley"
+   ],
+   "unreadable": "right column (marketed by, FSSAI, QR) cut off; ingredients.jpg has strong curvature so the %RDA column sits one row lower than the values",
+   "photos": {
+    "nutrition": "hand-held in dim light, pink label, sharp",
+    "ingredients": "hand-held, strong cylinder curvature, red/pink background",
+    "product": "bottle on a cutting mat next to a solder spool and a soldering iron, dark wooden door behind; no hand"
+   }
+  }
+ },
+ "self_check_by_hand": {
+  "034340570480": "4*0 + 4*10.2 + 9*0 = 40.8 = energy (exact); sugars 10 <= carb 10.2; added 9.8 <= total 10",
+  "8904089996464": "4*3.6 + 4*5.8 + 9*1.8 = 53.8 = energy (exact); sugars 5.8 <= carb 5.8; added 0 <= 5.8; sat 1.2 <= fat 1.8",
+  "8906144570510": "4*9.2 = 36.8 = energy (exact); 9 <= 9.2; 8.8 <= 9"
+ },
+ "_copied_from": "tools/label_bench/truth.json (F1.0, hand-typed)"
+}

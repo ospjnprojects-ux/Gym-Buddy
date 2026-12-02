@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WEEK widget (4x2): week row + goal ring are Canvas bitmaps (WeekRenderer). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/widget_week_label"
+                android:textColor="@color/widget_text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/week_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="2 of 3 workouts"
+                android:textColor="@color/widget_subtext"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/week_streak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="9-day streak"
+                android:textColor="@color/widget_subtext"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/goal_ring"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Weekly goal"
+            android:src="@drawable/widget_goal_preview" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/week_row"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:contentDescription="This week"
+        android:scaleType="fitCenter"
+        android:src="@drawable/widget_week_preview" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+ADDENDUM D2 phone half (D2-A problem reports + D2-B label corrections) - progress log
+Owner: app/lib/diagnostics/**, app/lib/native/native_diag.dart (+ native.dart export/reset),
+  android Kotlin DiagChannel.kt (+1 line MainActivity), small edits main.dart, feedback_screen.dart,
+  label_ui/label_session.dart, screens.dart (one Settings entry), test/diag_*_test.dart,
+  test/test_support.dart registration, docs/release-notes/0.16.0.json draft. NO pubspec bump, NO commit.
+RULE: flutter via powershell -NoProfile -ExecutionPolicy Bypass -File scripts\with-flutter-lock.ps1 -WorkDir app flutter ...
+
+2026-11-07 step 1: read CONTRACT D2/L1/I, BUILD_RULES, HANDOFF, code. Plan:
+ redact.dart (ONE function), breadcrumbs.dart (ring 30 + NavigatorObserver), diag_report.dart (model,
+ fingerprint, wire caps), diag_store.dart (ring 200, size cap, async persist), diag_prefs.dart (Off/Ask/Always),
+ backoff.dart, diag_sender.dart (POST /api/diagnostics), diag_capture.dart (FlutterError/PlatformDispatcher/zone,
+ native crash file at start, prompt), diag_screen.dart (Diagnostics + detail + Settings entry),
+ label_corrections.dart (D2-B builder + queue + POST /api/label-corrections), diagnostics.dart (facade).
+step 2 (DONE): all code written; analyze clean. Tests diag_redact/logic/sender/ui = 80 pass; diag_golden 7 written + viewed.
+  Fix found by tests: the token regex was O(n^2) on long runs (a 1 MB-ish ring test took 4.5 min) -> linear rules + a speed test.
+step 3 (DONE): coordinator wire notes: X-GymBuddy-Product-Sharing: on header on label corrections; 403 no_consent = stop
+  (kept, no retry) until consent changes or 24 h; 429 Retry-After honoured; 400/413 batch -> retried one by one; tests added.
+NEXT: run v7_ui, food*, menu*, label_ui* tests; release APK build; release notes draft 0.16.0.json.
+step 4 (DONE): v7_ui + food* + menu* + label_ui* + diag* = 259 passed. Settings-related files: 2 failures in
+  v95_anywhere / v101_public (Settings server list) that ALSO fail with the Diagnostics entry commented out = pre-existing.
+  Release APK built (114.1 MB, assembleRelease 736 s). Release notes draft docs/release-notes/0.16.0.json. Nothing run on a device.

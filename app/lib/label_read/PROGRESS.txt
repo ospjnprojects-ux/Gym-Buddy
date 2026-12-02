@@ -1,0 +1,39 @@
+F1.1 label parser (pure Dart) - progress log, so a restarted agent can continue
+Owner of: app/lib/label_read/**, app/test/fixtures/label_ocr/**, app/test/label_read_*_test.dart
+STATUS F1.1: DONE (2026-11-03). analyze clean, 35 tests pass (7 recorded + 28 synthetic). Not committed.
+
+- fixtures: test/fixtures/label_ocr/<photo>.json = rapid_v6s raw items (box,text,score), truth.json copied
+- prototype baseline (rapid_v6s raw): nutrition 48/54 per photo, 3 wrong (1 flagged); merged 26/27 (1 wrong);
+  ingredients items exact 13/36, word LCS 68/142, additives 5/16 (+2 extra), allergens 4/6 (+1 extra)
+- Dart result: nutrition 49/54 per photo, 1 wrong (cholesterol 1.4 for 5.4: no check can catch it);
+  merged 26/27 (1 wrong, same field); items 14/36, words 70/142, additives 6/16 (+1), allergens 5/6 (+0);
+  serving 11/12 (1 missing, 0 wrong)
+- files: ocr_box (input), lines (angle-aware line rebuild + far value-cell link), model, nutrition_parser
+  (columns/units/kJ/commas/%RDA/geometric fallback), serving_parser, ingredients_parser (list, additives,
+  allergens), checks (self-checks, flagged decimal repair, 6/9 suggestion), merge, label_reader (readLabel),
+  label_read.dart (barrel)
+- run (FLUTTER LOCK, no '--'): powershell -NoProfile -ExecutionPolicy Bypass -File scripts\with-flutter-lock.ps1 -WorkDir app flutter test -j 1 --no-pub test/label_read_recorded_test.dart ...
+- NOT measured: ML Kit output on a real phone (F1.3); Telugu/kJ/commas/2-column only on synthetic boxes.
+
+D2-C NUMBER SAFEGUARDS (2026-11-07) STATUS: DONE, analyze clean, not committed.
+- RESULT: recorded accuracy unchanged (49/54 per photo, 26/27 merged, ingredients/serving unchanged).
+  Injection harness (test/label_read_injection_test.dart, 194 injected slips into the 6 recorded photos):
+  F1.1 caught 74/194 (38%), silent 111 (57%), dropped 9  ->  D2-C caught 153/194 (79%), silent 40 (21%), dropped 1;
+  100 of the flagged ones carry the right one-tap suggestion.
+  Per kind (D2-C): 6<->9 9/9, decimal 23/25, ml->l 3/3, l->1 22/24, 1<->7 16/21, 0<->8 50/74, 3<->8 23/29, 5<->6 7/9.
+- Still silent (cannot be caught from one photo): cholesterol (no check, no %RDA), "0.00" -> 0.08/0.80 of fat/protein
+  where no % is printed, trans fat / added sugar 0.0 -> 0.8 (no % printed, inequalities still hold), servings per
+  pack 1 -> 7, energy/protein changes within label rounding (40.8 -> 40.3, 53.8 -> 53.0), sugars 5.8 -> 5.0/5.3.
+- Added: %RDA cross-check (rda_consistency): pct x RDA / value is one number per column (= serving/100);
+  RDA reference table rdaReference (FSSAI 2020 + ICMR protein/calcium). Zero rows (0.00 % beside 0.08 g).
+- label_ui_logic_test line 198-199 updated (it asserted the F1.1 weakness "sugar ... INS 330" = 330; now null).
+- tests: label_read_safeguards_test (34), label_read_injection_test (1, prints the tables).
+- step 1 DONE: code written: model (Nutrient.salt, flags possibleMisread/unitDoubt/unitRepaired/spellingRepaired/
+  derivedFromSalt/voteSplit, suspectFlags, flagReason, checkReason, ValueCandidate, WordRepair, ReadField.candidates/
+  printedUnit/suggestionReason, LabelReading.repairs), ocr_box (charConfidences, withText), nutrition_parser
+  (excludeBoxIds, strict: INS/E codes, per-100 basis, list gaps, 'l'/'ml' unitDoubt, salt), serving_parser ('l' plausibility),
+  checks (fibre<=carb, salt_vs_sodium, salt in macro sum, serving_macros<=size, ranked candidates _suggest,
+  energy near-miss, char confidence), spelling.dart (vocab + repair), vote.dart (voteReadings), label_reader
+  (LabelReadOptions{safeguards, vocabulary}; LabelReadOptions.legacy = F1.1 for measuring).
+- step 2 DONE: tests written and passing; %RDA cross-check + zero rows + tie marking added after the first harness run
+  (first run: 48% caught; final 79%).

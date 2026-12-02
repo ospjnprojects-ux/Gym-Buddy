@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.11.0 home-screen widgets: dark theme. -->
+<resources>
+    <color name="widget_bg_start">#2E2669</color>
+    <color name="widget_bg_end">#16295C</color>
+    <color name="widget_text">#FFF2F0FF</color>
+    <color name="widget_subtext">#B3F2F0FF</color>
+    <color name="widget_chip">#26FFFFFF</color>
+    <color name="widget_button">#FF8C7DFF</color>
+    <color name="widget_button_text">#FF14123A</color>
+    <color name="widget_flame">#FFFFA726</color>
+    <color name="widget_frost">#FF9CCBFF</color>
+</resources>

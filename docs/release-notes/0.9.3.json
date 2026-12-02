@@ -1,0 +1,11 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Timeline text and icons now always face you: rows near the top and bottom move back, shrink and fade away without rotating or distorting",
+    "The colour lines are now smooth, flowing curves like a git history graph, with curved links to each workout"
+  ],
+  "minor": [
+    "Rows glide forward from the bottom and settle into the flat middle",
+    "No more angular or low-poly looking bends in the lines"
+  ]
+}

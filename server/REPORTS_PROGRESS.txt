@@ -1,0 +1,14 @@
+ADDENDUM D2 server half (problem reports + label corrections) - progress log
+2026-11-07
+- read CONTRACT D2/L1/C1/C2/F1.2, BUILD_RULES, HANDOFF, db/main/admin/control/labels/cli/mcp code
+- finding: the server has NO product-sharing consent record (products.py trusts the phone). Gate chosen: header
+  X-GymBuddy-Product-Sharing: on  OR  the account already has accepted product contributions (users.last_contrib_at).
+- plan: new server/reports.py (schema+migrate, redaction, ingest, groups, ack, export, label corrections, accuracy, routers)
+  main.py: migrate call + routers + body caps; control.py: /control/reports routes; admin.py: admin router include;
+  cli: reports + labels accuracy; mcp: problem_reports read tool (31 -> 32); tests/test_reports.py (ports 8046 offline / 8047 live)
+- DONE code: reports.py, main.py, admin.py, control.py, mcp_tools.py, gymbuddy_mcp.py, gymbuddy_cli.py; count checks 31->32 in
+  10 older test files; level matrix in test_control_layer.py
+- test_reports.py: 99/99 PASS
+- next: run test_control_layer, test_labels, test_products, test_vault, test_control, test_stdio_cli (+ v06 v07 v073 v08 v130)
+- DONE: all 22 server test files pass (test_reports 99, control_layer 151, labels 108, products 112, vault 137, control 72,
+  stdio_cli 30, v101 139, v130 125, logbook 76, ...). Ports 8046/8047 free afterwards. Not run on the live server. Not committed.

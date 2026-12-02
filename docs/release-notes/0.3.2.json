@@ -1,0 +1,11 @@
+﻿{
+  "major": [
+    "Connect to your server by scanning its QR code - no more typing the server address",
+    "New app icon: a white dumbbell on a purplish-blue background"
+  ],
+  "minor": [
+    "The login page shows which server you are connected to, with a Change option",
+    "Clear message and one-tap rescan if the server address changes",
+    "Manual address entry is still available as a fallback"
+  ]
+}

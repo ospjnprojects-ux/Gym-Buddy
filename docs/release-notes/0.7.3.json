@@ -1,0 +1,13 @@
+﻿{
+  "min_build": 13,
+  "major": [
+    "Privacy first: nothing leaves your phone except the feedback you send. Check-in photos, voice notes and videos stay in the app and never appear in your gallery unless you choose to save one",
+    "New streak rules: rest days freeze your streak (6 a month, up to 2 in a row) and three days off in a row end it; everything is adjustable in Settings",
+    "A new Privacy page in Settings with a switch for each kind of data (all off) and a button to delete your synced data from the server"
+  ],
+  "minor": [
+    "XP, levels, daily quests and achievements are removed for now; your streak and weekly goal stay",
+    "The server app can delete synced data while keeping feedback",
+    "Optional Save to gallery for a single photo, only when you tap it"
+  ]
+}

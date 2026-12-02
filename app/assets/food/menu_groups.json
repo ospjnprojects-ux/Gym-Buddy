@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "_about": "Settings > Menu groups (ADDENDUM F2). Edit freely: add, rename or reorder groups. id = short lower-case key used by menu_assignments.json; sort = order of the chips (low first). 'unsorted' always exists (the app adds it when missing). Telugu names are drafts until the owner checks them.",
+ "groups": [
+  {"id": "unsorted", "name_en": "Unsorted", "name_te": "వర్గం లేనివి", "te_transliteration": "vargam lenivi", "sort": 0},
+  {"id": "solid", "name_en": "Solid", "name_te": "ఘన ఆహారం", "te_transliteration": "ghana aahaaram", "sort": 10},
+  {"id": "liquid", "name_en": "Liquid", "name_te": "ద్రవ ఆహారం", "te_transliteration": "drava aahaaram", "sort": 20},
+  {"id": "sweet", "name_en": "Sweet", "name_te": "తీపి పదార్థాలు", "te_transliteration": "teepi padaarthaalu", "sort": 30},
+  {"id": "sugar", "name_en": "Sugar", "name_te": "చక్కెర", "te_transliteration": "chakkera", "sort": 40},
+  {"id": "junk_food", "name_en": "Junk food", "name_te": "జంక్ ఫుడ్", "te_transliteration": "junk food", "sort": 50}
+ ]
+}

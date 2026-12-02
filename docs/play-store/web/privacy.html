@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Gym Buddy privacy policy</title>
+<!--
+  Google Play "Privacy policy" page for Gym Buddy, built from docs/play-store/PRIVACY_POLICY.md (keep both in
+  step). Self-contained: no scripts, no external files, no cookies.
+  Before publishing, replace every [SQUARE BRACKET] placeholder (date, developer name, contact, deletion page URL).
+-->
+<style>
+  :root { --bg:#fbfaff; --fg:#1b1b21; --muted:#5d5c69; --card:#ffffff; --line:#dcdae6; --accent:#4f46b8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#131318; --fg:#e5e1ec; --muted:#aaa7b6; --card:#1c1b22; --line:#35343f; --accent:#c4c0ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 8px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+  p, li { margin:6px 0; }
+  ul { padding-left:1.3em; }
+  .meta { color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:12px 0; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; min-width:520px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-top:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gym Buddy - Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> [DATE]<br>
+    <strong>Developer:</strong> [DEVELOPER NAME]<br>
+    <strong>Contact:</strong> [CONTACT EMAIL]</p>
+
+  <h2>Short version</h2>
+  <div class="card">
+    <ul>
+      <li>Gym Buddy is a workout, food and habit log that keeps your data <strong>on your phone</strong>.</li>
+      <li>It works fully <strong>without any account and without any server</strong> ("Use without a server").</li>
+      <li>It has <strong>no ads, no analytics of our own, no tracking</strong>, and we do not sell data.</li>
+      <li>Only if <strong>you</strong> connect it to a GymBuddy server (one you or someone you trust runs, usually on a
+        computer at home) can data go there, and only the kinds you switch on. Gym Buddy is open source and the
+        server is self-hosted: that data lives on that server, not with us.</li>
+      <li>A few features talk to outside services only when you use them: Open Food Facts (barcode lookups) and,
+        if you choose and bring your own key, a travel-time provider.</li>
+    </ul>
+  </div>
+
+  <h2>1. Data kept on your phone</h2>
+  <p>Everything you log stays in the app's private storage on your phone: workouts and sets, sessions and
+    routines, check-in notes, photos, voice notes and videos, gyms you save (with their map position), food diary
+    entries, products you scanned, notes, reminders and their log, gym visits (kept 90 days), NFC sticker ids you
+    paired, streaks and rewards, settings. Other apps cannot read it. Uninstalling the app, or Android
+    Settings &gt; Apps &gt; Gym Buddy &gt; Storage &gt; Clear data, deletes all of it.</p>
+
+  <h2>2. Permissions and why</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Permission</th><th>Used for</th><th>When</th></tr>
+    <tr><td>Camera</td><td>Scanning a server's QR code, food barcodes and nutrition labels; check-in and product photos</td><td>Only while you use those screens</td></tr>
+    <tr><td>Microphone</td><td>Voice notes in check-ins and feedback</td><td>Only while you record</td></tr>
+    <tr><td>Location (precise / approximate)</td><td>Knowing whether you are at your gym (streak rule), start/end point of a workout, distance to a saved gym</td><td>While the app is open</td></tr>
+    <tr><td>Location in the background ("Allow all the time")</td><td>Optional <strong>gym presence</strong>: Android tells the app when you arrive at or leave a gym you saved, for reminders and streaks. No route is recorded, no constant GPS. Off until you switch it on after an explanation screen</td><td>Only after you opt in</td></tr>
+    <tr><td>Notifications</td><td>Workout and food reminders, motivation messages (max 4 a day)</td><td>If you allow them</td></tr>
+    <tr><td>NFC</td><td>Reading the id of gym stickers you pair (nothing is written)</td><td>When you tap a sticker</td></tr>
+    <tr><td>Network / Internet</td><td>Optional server sync, barcode lookups, travel time</td><td>See sections 3 and 4</td></tr>
+    <tr><td>Run at startup, keep awake</td><td>Re-plan reminders after a restart; keep the screen on during a timed exercise</td><td>Automatic</td></tr>
+  </table>
+  </div>
+  <p>Label reading uses Google's on-device text recognition (ML Kit): the photo is read <strong>on the phone</strong>
+    and is not sent anywhere by Gym Buddy. Cutting a product out of its photo uses Google Play services on the
+    phone. Google's ML Kit libraries send Google anonymous technical data (device model, Android version, app
+    version, a per-installation id, performance and error codes) for diagnostics; they do not send your photos or
+    text. See Google's ML Kit data disclosure.</p>
+
+  <h2>3. Optional: your own GymBuddy server</h2>
+  <p>Gym Buddy can sync with a GymBuddy server, software that runs on a computer you control (or that a person you
+    trust runs, for example the person who invited you). We do not run a server for Play users and we receive
+    nothing from it unless it is our own server and you chose to connect to it.</p>
+  <p>If you connect a server:</p>
+  <ul>
+    <li><strong>Account:</strong> a username and password on that server. The password is checked by the server;
+      the phone keeps only a salted hash to let you log in offline.</li>
+    <li><strong>Encrypted backup (optional):</strong> your data is encrypted <strong>on your phone</strong> before it is
+      sent (PIN + an object you remember). The server stores it but <strong>cannot read it</strong>.</li>
+    <li><strong>Readable sync (optional, every kind off until you switch it on in Settings &gt; Privacy):</strong>
+      workouts and check-in text, sessions, notes, gyms with their location, day marks, food diary, machines and
+      equipment, your own exercises. Check-in photos, voice and video are never sent readable.</li>
+    <li><strong>Feedback:</strong> messages and voice notes you send on purpose from the Feedback page.</li>
+    <li><strong>Problem reports:</strong> when the app hits an error it keeps a short report on the phone (the error
+      text with personal details removed, the app and Android version, the phone model, the last screens you
+      visited). It is sent to your server <strong>only with your consent</strong>: the default is "Ask each time"; you
+      can choose Off or Always in Settings.</li>
+    <li><strong>Food name check answers:</strong> your answers in Food &gt; Check names, sent when you tap "Send my
+      corrections" (or automatically if you switch that on).</li>
+    <li><strong>Product sharing and label corrections (optional, off by default):</strong> barcode, nutrition values,
+      ingredients and label photos of packaged products, and what the label reader read versus what you corrected.
+      Product data only, never your diary or who you are.</li>
+  </ul>
+  <p>Connection: on your home Wi-Fi the app talks to the server over plain HTTP (inside your own network); on an
+    "Anywhere" address it uses HTTPS. The encrypted backup is protected either way.</p>
+  <p><strong>Delete server data:</strong> Settings &gt; Privacy &gt; "Delete my synced data from the server" removes
+    your synced workouts, sessions, notes, locations, machines, exercises, day marks, food entries and check-in
+    files from that server.</p>
+  <p><strong>Delete your account:</strong> Settings &gt; Privacy and backup &gt; "Delete my account" (asks for your
+    password and the word DELETE) deletes, at once and for good, your account on that server and everything tied
+    to it: username and password, every phone signed in to it, synced data, feedback and voice notes, the encrypted
+    backup and its PIN recovery, problem reports from your phones and your food name answers, also inside the
+    server's own database backup copies. Then the app erases itself on your phone. Products and label photos you
+    shared stay, because they are stored without your name. See also section 6.</p>
+
+  <h2>4. Outside services (only when you use the feature)</h2>
+  <ul>
+    <li><strong>Open Food Facts</strong> (world.openfoodfacts.org): when you scan a packaged food, only the
+      <strong>barcode</strong> is sent (plus a contact email only if you typed one in Settings). Their privacy policy
+      applies to that request.</li>
+    <li><strong>Travel time (optional, off by default):</strong> if you pick Mapbox, TomTom or Google in Reminders and
+      enter <strong>your own</strong> API key, your current position and your gym's position are sent to that one
+      provider, at most 3 times a day plus when you tap Test. With "Fixed minutes" nothing is sent.</li>
+    <li><strong>Maps link:</strong> "Open in Maps" hands a gym's position to your maps app.</li>
+  </ul>
+
+  <h2>5. What we do not do</h2>
+  <p>No advertising, no ad ids, no analytics or crash SDK of our own, no selling or renting of data, no data
+    brokers, no access to your contacts, photos library, calls or messages.</p>
+
+  <h2>6. Your choices and deletion</h2>
+  <ul>
+    <li>Use the app with "Use without a server": nothing leaves the phone except the outside services in section 4
+      when you use them.</li>
+    <li>Turn any sync switch off at any time (Settings &gt; Privacy).</li>
+    <li>Delete server data or your whole account in the app (section 3), or ask the server's operator.</li>
+    <li>With "Use without a server" there is no account: Settings &gt; Privacy and backup &gt; "Delete all data on
+      this phone" erases everything (the same as uninstalling or clearing the app's data).</li>
+    <li>Account deletion without the app: see [ACCOUNT DELETION PAGE URL].</li>
+  </ul>
+
+  <h2>7. Children</h2>
+  <p>Gym Buddy is not directed at children under 13 and does not knowingly collect their data.</p>
+
+  <h2>8. Changes</h2>
+  <p>We will update this page and its date when the app's data use changes.</p>
+
+  <h2>9. Contact</h2>
+  <p>[CONTACT EMAIL]</p>
+
+  <footer><p>Gym Buddy by [DEVELOPER NAME]. Last updated: [DATE].</p></footer>
+</main>
+</body>
+</html>

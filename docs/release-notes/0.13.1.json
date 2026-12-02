@@ -1,0 +1,13 @@
+{
+  "min_build": 16,
+  "major": [
+    "Get your data back with a 6-digit PIN and an object you remember; nothing to write down",
+    "The app shows you an object with a picture when you set up backup, and asks you to practise the PIN and the object every week at first"
+  ],
+  "minor": [
+    "Restoring on a new phone: log in, enter your PIN and object, and your data comes back",
+    "Too many wrong tries make the next wait longer; the server cannot read your PIN, your object or your data",
+    "The 24 recovery words are now optional, for people who want maximum security",
+    "A speed test in Data activity shows how long one unlock takes on your phone"
+  ]
+}

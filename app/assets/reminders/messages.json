@@ -1,0 +1,2101 @@
+{
+ "format": 1,
+ "version": 1,
+ "lang": "en",
+ "note": "GymBuddy motivation messages (0.13.3, ADDENDUM R2). Original lines by GymBuddy plus a few public-domain classics (pre-1927 translations), each with its source. Placeholders: {streak} {gems} {days} {minutes} {time}. Translations go in a per-language file with the same ids.",
+ "messages": [
+  {
+   "id": "mq_q01",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Marcus Aurelius",
+   "body": "Confine thyself to the present.",
+   "emoji": "🏛️",
+   "theme": "sunrise",
+   "cta": "Start today",
+   "source": "Marcus Aurelius, Meditations VII.29, tr. George Long (1862)"
+  },
+  {
+   "id": "mq_q02",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Marcus Aurelius",
+   "body": "Such as are thy habitual thoughts, such also will be the character of thy mind.",
+   "emoji": "🏛️",
+   "theme": "brand",
+   "cta": "Start today",
+   "source": "Marcus Aurelius, Meditations V.16, tr. George Long (1862)"
+  },
+  {
+   "id": "mq_q03",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Seneca",
+   "body": "Hold every hour in your grasp.",
+   "emoji": "📜",
+   "theme": "sunrise",
+   "cta": "Make it count",
+   "source": "Seneca, Moral Letters to Lucilius, Letter 1, tr. Richard M. Gummere (1917)"
+  },
+  {
+   "id": "mq_q04",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Seneca",
+   "body": "Nothing, Lucilius, is ours, except time.",
+   "emoji": "📜",
+   "theme": "orange",
+   "cta": "Use it well",
+   "source": "Seneca, Moral Letters to Lucilius, Letter 1, tr. Richard M. Gummere (1917)"
+  },
+  {
+   "id": "mq_q05",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Aristotle",
+   "body": "We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.",
+   "emoji": "🏺",
+   "theme": "green",
+   "cta": "Do one act",
+   "source": "Aristotle, Nicomachean Ethics II.1, tr. W. D. Ross (1908)"
+  },
+  {
+   "id": "mq_q06",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Confucius",
+   "body": "Is virtue a thing remote? I wish to be virtuous, and lo! virtue is at hand.",
+   "emoji": "🎋",
+   "theme": "green",
+   "cta": "It is at hand",
+   "source": "Confucius, Analects VII.29, tr. James Legge (1861)"
+  },
+  {
+   "id": "mq_q07",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Lao Tzu",
+   "body": "The journey of a thousand li commenced with a single step.",
+   "emoji": "☯️",
+   "theme": "sunrise",
+   "cta": "One step",
+   "source": "Lao Tzu, Tao Te Ching 64, tr. James Legge (1891)"
+  },
+  {
+   "id": "mq_q08",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Lao Tzu",
+   "body": "He who overcomes others is strong; he who overcomes himself is mighty.",
+   "emoji": "☯️",
+   "theme": "brand",
+   "cta": "Be mighty",
+   "source": "Lao Tzu, Tao Te Ching 33, tr. James Legge (1891)"
+  },
+  {
+   "id": "mq_q09",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Ralph Waldo Emerson",
+   "body": "Trust thyself: every heart vibrates to that iron string.",
+   "emoji": "🌲",
+   "theme": "green",
+   "cta": "Trust it",
+   "source": "Ralph Waldo Emerson, Self-Reliance (1841)"
+  },
+  {
+   "id": "mq_q10",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Ralph Waldo Emerson",
+   "body": "Nothing great was ever achieved without enthusiasm.",
+   "emoji": "🔥",
+   "theme": "orange",
+   "cta": "Bring it",
+   "source": "Ralph Waldo Emerson, Circles (1841)"
+  },
+  {
+   "id": "mq_q11",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Henry David Thoreau",
+   "body": "Our life is frittered away by detail. Simplify, simplify.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Keep it simple",
+   "source": "Henry David Thoreau, Walden (1854)"
+  },
+  {
+   "id": "mq_q12",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Epictetus",
+   "body": "First say to yourself what you would be; and then do what you have to do.",
+   "emoji": "🗿",
+   "theme": "brand",
+   "cta": "Decide",
+   "source": "Epictetus, Discourses III.23, tr. George Long (1890)"
+  },
+  {
+   "id": "mq_q13",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Epictetus",
+   "body": "No great thing is produced suddenly.",
+   "emoji": "🍇",
+   "theme": "pink",
+   "cta": "Be patient",
+   "source": "Epictetus, Discourses I.15, tr. George Long (1890)"
+  },
+  {
+   "id": "mq_q14",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Good morning",
+   "body": "Small steps, every day. That is the whole secret.",
+   "emoji": "🌅",
+   "theme": "sunrise",
+   "cta": "Start small"
+  },
+  {
+   "id": "mq_q15",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Strong is built one ordinary day at a time.",
+   "emoji": "💪",
+   "theme": "brand",
+   "cta": "Build it"
+  },
+  {
+   "id": "mq_q16",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "You do not need a perfect day. You need a started one.",
+   "emoji": "🌱",
+   "theme": "green",
+   "cta": "Start it"
+  },
+  {
+   "id": "mq_q17",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Showing up is the hardest rep. The rest is just counting.",
+   "emoji": "⭐",
+   "theme": "orange",
+   "cta": "Show up"
+  },
+  {
+   "id": "mq_q18",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Motivation comes and goes. Habits stay for breakfast.",
+   "emoji": "🧭",
+   "theme": "brand",
+   "cta": "Keep the habit"
+  },
+  {
+   "id": "mq_q19",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Good morning",
+   "body": "Future you is already grateful for what you do today.",
+   "emoji": "🌞",
+   "theme": "sunrise",
+   "cta": "For future you"
+  },
+  {
+   "id": "mq_q20",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Progress likes patience more than it likes perfect.",
+   "emoji": "🪴",
+   "theme": "green",
+   "cta": "Be patient"
+  },
+  {
+   "id": "mq_q21",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Twenty honest minutes beat a perfect plan you never start.",
+   "emoji": "🔆",
+   "theme": "orange",
+   "cta": "20 minutes"
+  },
+  {
+   "id": "mq_q22",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Consistency is quiet. Its results are loud.",
+   "emoji": "🎯",
+   "theme": "pink",
+   "cta": "Stay steady"
+  },
+  {
+   "id": "mq_q23",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Every session is a brick. You are building something big.",
+   "emoji": "🧱",
+   "theme": "brand",
+   "cta": "Add a brick"
+  },
+  {
+   "id": "mq_q24",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Good morning",
+   "body": "A new day, a clean page. Write one good line on it.",
+   "emoji": "🌄",
+   "theme": "sunrise",
+   "cta": "Write it"
+  },
+  {
+   "id": "mq_q25",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Be kind to your body. Move it because you like it.",
+   "emoji": "🌻",
+   "theme": "green",
+   "cta": "Move kindly"
+  },
+  {
+   "id": "mq_q26",
+   "category": "morning_quote",
+   "tone": "quote",
+   "title": "Today's thought",
+   "body": "Energy follows action. Start, and the mood catches up.",
+   "emoji": "⚡",
+   "theme": "orange",
+   "cta": "Start"
+  },
+  {
+   "id": "mq_c01",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Rise and grind (gently)",
+   "body": "The sun showed up. Your streak would love it if you did too.",
+   "emoji": "☀️",
+   "theme": "sunrise",
+   "cta": "Plan today"
+  },
+  {
+   "id": "mq_c02",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Breakfast of champions",
+   "body": "Coffee, then a plan to move. In that order. We are not monsters.",
+   "emoji": "🥐",
+   "theme": "orange",
+   "cta": "Plan today"
+  },
+  {
+   "id": "mq_c03",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Main character energy",
+   "body": "Today's episode: you, doing the thing. Ratings are expected to be high.",
+   "emoji": "🦸",
+   "theme": "brand",
+   "cta": "Roll camera"
+  },
+  {
+   "id": "mq_c04",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Morning announcement",
+   "body": "Your muscles have scheduled a meeting with you. Attendance is encouraged.",
+   "emoji": "📣",
+   "theme": "pink",
+   "cta": "Accept invite"
+  },
+  {
+   "id": "mq_c05",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Cock-a-doodle-gym",
+   "body": "The rooster did its job. Yours is a short workout later. Deal?",
+   "emoji": "🐓",
+   "theme": "sunrise",
+   "cta": "Deal"
+  },
+  {
+   "id": "mq_c06",
+   "category": "morning_quote",
+   "tone": "cheeky",
+   "title": "Plot twist",
+   "body": "What if today is the day you are weirdly proud of tonight?",
+   "emoji": "🎬",
+   "theme": "orange",
+   "cta": "Find out"
+  },
+  {
+   "id": "mq_g01",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "Good morning",
+   "body": "Whatever today brings, one small move for yourself counts.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "Open Gym Buddy"
+  },
+  {
+   "id": "mq_g02",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "A calm start",
+   "body": "Breathe, stretch, plan one kind thing for your body today.",
+   "emoji": "🍵",
+   "theme": "green",
+   "cta": "Plan it"
+  },
+  {
+   "id": "mq_g03",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "Hello, you",
+   "body": "You are doing better than you think. Keep going, softly.",
+   "emoji": "🌈",
+   "theme": "brand",
+   "cta": "Keep going"
+  },
+  {
+   "id": "mq_g04",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "Easy does it",
+   "body": "No pressure today. Just a little movement when it suits you.",
+   "emoji": "🕊️",
+   "theme": "green",
+   "cta": "When it suits"
+  },
+  {
+   "id": "mq_g05",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "Good morning",
+   "body": "A short walk or a full session. Both are wins.",
+   "emoji": "🌼",
+   "theme": "sunrise",
+   "cta": "Pick one"
+  },
+  {
+   "id": "mq_g06",
+   "category": "morning_quote",
+   "tone": "gentle",
+   "title": "Morning note",
+   "body": "Be patient with yourself today. Steady wins.",
+   "emoji": "💜",
+   "theme": "pink",
+   "cta": "Stay steady"
+  },
+  {
+   "id": "nw_c01",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Psst. The gym called.",
+   "body": "It asked about you. Said something about {minutes} minutes and a good mood.",
+   "emoji": "👀",
+   "theme": "orange",
+   "cta": "Let's go"
+  },
+  {
+   "id": "nw_c02",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "The sofa is winning 1-0",
+   "body": "Equalise with a quick session around {time}? The crowd goes wild.",
+   "emoji": "🛋️",
+   "theme": "pink",
+   "cta": "Equalise"
+  },
+  {
+   "id": "nw_c03",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Your dumbbells miss you",
+   "body": "They have been staring at the door all day. Just saying.",
+   "emoji": "🏋️",
+   "theme": "brand",
+   "cta": "Visit them"
+  },
+  {
+   "id": "nw_c04",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Friendly nudge, not a nag",
+   "body": "OK, it is a little bit of a nag. {minutes} minutes today?",
+   "emoji": "⏰",
+   "theme": "orange",
+   "cta": "Fine, yes"
+  },
+  {
+   "id": "nw_c05",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Playlist is ready",
+   "body": "Your headphones are charged and suspiciously motivated. Are you?",
+   "emoji": "🎧",
+   "theme": "brand",
+   "cta": "Press play"
+  },
+  {
+   "id": "nw_c06",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Afternoon slump?",
+   "body": "Best fix we know: move for {minutes} minutes. Snacks after.",
+   "emoji": "🧃",
+   "theme": "green",
+   "cta": "Move now"
+  },
+  {
+   "id": "nw_c07",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Rawr means move",
+   "body": "Even a dinosaur would do a few squats today. Be the dinosaur.",
+   "emoji": "🦖",
+   "theme": "pink",
+   "cta": "Be the dino"
+  },
+  {
+   "id": "nw_c08",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Today is still open",
+   "body": "Plenty of hours left to make today a workout day. Around {time}?",
+   "emoji": "📈",
+   "theme": "brand",
+   "cta": "Plan it"
+  },
+  {
+   "id": "nw_c09",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Brain says later",
+   "body": "Your brain is a great negotiator. Counter-offer: just start.",
+   "emoji": "🧠",
+   "theme": "orange",
+   "cta": "Just start"
+  },
+  {
+   "id": "nw_c10",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "The door is right there",
+   "body": "Shoes on is 80% of the battle. The other 20% is fun.",
+   "emoji": "🚪",
+   "theme": "sunrise",
+   "cta": "Shoes on"
+  },
+  {
+   "id": "nw_c11",
+   "category": "no_workout_afternoon",
+   "tone": "cheeky",
+   "title": "Small win available",
+   "body": "Claim today's win with a short session. Offer ends at midnight.",
+   "emoji": "🏆",
+   "theme": "pink",
+   "cta": "Claim it"
+  },
+  {
+   "id": "nw_g01",
+   "category": "no_workout_afternoon",
+   "tone": "gentle",
+   "title": "Room for a workout?",
+   "body": "If today allows it, a short session around {time} would feel good.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Plan it"
+  },
+  {
+   "id": "nw_g02",
+   "category": "no_workout_afternoon",
+   "tone": "gentle",
+   "title": "Just checking in",
+   "body": "No workout yet today. Even {minutes} easy minutes count.",
+   "emoji": "💙",
+   "theme": "brand",
+   "cta": "Easy minutes"
+  },
+  {
+   "id": "nw_g03",
+   "category": "no_workout_afternoon",
+   "tone": "gentle",
+   "title": "A little movement",
+   "body": "A walk, a stretch or a full session: whatever fits today.",
+   "emoji": "🚶",
+   "theme": "green",
+   "cta": "Pick one"
+  },
+  {
+   "id": "nw_g04",
+   "category": "no_workout_afternoon",
+   "tone": "gentle",
+   "title": "Afternoon check",
+   "body": "Still time for a workout today, if it suits you.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "If it suits"
+  },
+  {
+   "id": "nw_g05",
+   "category": "no_workout_afternoon",
+   "tone": "gentle",
+   "title": "Kind reminder",
+   "body": "Your body likes moving. Treat it to a short session later.",
+   "emoji": "🫶",
+   "theme": "pink",
+   "cta": "Treat it"
+  },
+  {
+   "id": "sr_c01",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Your streak is crying a little",
+   "body": "{streak} days and counting... unless tonight goes quiet. Fix it in 20 minutes?",
+   "emoji": "🥺",
+   "theme": "pink",
+   "cta": "Save it"
+  },
+  {
+   "id": "sr_c02",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "{streak}-day flame, low battery",
+   "body": "A short workout tonight keeps it burning. No pressure. Some pressure.",
+   "emoji": "🔥",
+   "theme": "orange",
+   "cta": "Recharge"
+  },
+  {
+   "id": "sr_c03",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Streak alert",
+   "body": "Your {streak}-day streak has asked for a quick workout tonight.",
+   "emoji": "🚨",
+   "theme": "pink",
+   "cta": "Rescue it"
+  },
+  {
+   "id": "sr_c04",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Dramatic reading",
+   "body": "Act one: a {streak}-day streak. Act two: you, saving it. Curtain?",
+   "emoji": "🎭",
+   "theme": "brand",
+   "cta": "Take a bow"
+  },
+  {
+   "id": "sr_c05",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Not a fire, a flame",
+   "body": "Keep your {streak}-day flame alive. Twenty minutes is plenty.",
+   "emoji": "🧯",
+   "theme": "orange",
+   "cta": "Keep it lit"
+  },
+  {
+   "id": "sr_c06",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "The owl is watching",
+   "body": "Kidding. Mostly. Your {streak}-day streak needs one session today.",
+   "emoji": "🦉",
+   "theme": "brand",
+   "cta": "On it"
+  },
+  {
+   "id": "sr_c07",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Tick tock, streak o'clock",
+   "body": "{streak} days built. Tonight decides day {streak} plus one.",
+   "emoji": "⏳",
+   "theme": "sunrise",
+   "cta": "Make it count"
+  },
+  {
+   "id": "sr_c08",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Don't leave it on read",
+   "body": "Your {streak}-day streak sent you a message: one workout today, please.",
+   "emoji": "💔",
+   "theme": "pink",
+   "cta": "Reply"
+  },
+  {
+   "id": "sr_c09",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "So close to tomorrow",
+   "body": "Keep {streak} days going with a short session before bed.",
+   "emoji": "🎯",
+   "theme": "orange",
+   "cta": "Do it"
+  },
+  {
+   "id": "sr_c10",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "The streak is melting",
+   "body": "Only slightly. A quick workout refreezes it. {streak} days strong.",
+   "emoji": "🫠",
+   "theme": "pink",
+   "cta": "Refreeze"
+  },
+  {
+   "id": "sr_c11",
+   "category": "streak_at_risk_evening",
+   "tone": "cheeky",
+   "title": "Last call for today",
+   "body": "Your {streak}-day streak is holding the door open for you.",
+   "emoji": "📢",
+   "theme": "brand",
+   "cta": "Walk through"
+  },
+  {
+   "id": "sr_g01",
+   "category": "streak_at_risk_evening",
+   "tone": "gentle",
+   "title": "Your streak: {streak} days",
+   "body": "A short workout tonight keeps it going. Only if it feels right.",
+   "emoji": "🌙",
+   "theme": "brand",
+   "cta": "Keep it going"
+  },
+  {
+   "id": "sr_g02",
+   "category": "streak_at_risk_evening",
+   "tone": "gentle",
+   "title": "Evening note",
+   "body": "{streak} days so far. Ten easy minutes would keep the streak alive.",
+   "emoji": "🕯️",
+   "theme": "sunrise",
+   "cta": "Ten minutes"
+  },
+  {
+   "id": "sr_g03",
+   "category": "streak_at_risk_evening",
+   "tone": "gentle",
+   "title": "Still time today",
+   "body": "Your {streak}-day streak can grow tonight. Gentle is fine.",
+   "emoji": "💜",
+   "theme": "pink",
+   "cta": "Gently"
+  },
+  {
+   "id": "sr_g04",
+   "category": "streak_at_risk_evening",
+   "tone": "gentle",
+   "title": "Keep the rhythm",
+   "body": "One calm session today keeps your {streak}-day rhythm.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Keep rhythm"
+  },
+  {
+   "id": "sr_g05",
+   "category": "streak_at_risk_evening",
+   "tone": "gentle",
+   "title": "You have built something",
+   "body": "{streak} days of effort. A small one tonight protects it.",
+   "emoji": "⭐",
+   "theme": "brand",
+   "cta": "Protect it"
+  },
+  {
+   "id": "c1_c01",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Missed you yesterday",
+   "body": "No drama. Well, a little drama. Today is the perfect comeback.",
+   "emoji": "👋",
+   "theme": "brand",
+   "cta": "Come back"
+  },
+  {
+   "id": "c1_c02",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Yesterday was a rest day",
+   "body": "Officially. We decided. Today is a move day though.",
+   "emoji": "🔁",
+   "theme": "orange",
+   "cta": "Move day"
+  },
+  {
+   "id": "c1_c03",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Respawn available",
+   "body": "One missed day is just a checkpoint. Press start.",
+   "emoji": "🎮",
+   "theme": "pink",
+   "cta": "Press start"
+  },
+  {
+   "id": "c1_c04",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "The sequel is better",
+   "body": "Yesterday was the slow episode. Today's has action.",
+   "emoji": "🍿",
+   "theme": "sunrise",
+   "cta": "Watch it"
+  },
+  {
+   "id": "c1_c05",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Pulling you back in",
+   "body": "The gym has a magnet with your name on it. Resistance is optional.",
+   "emoji": "🧲",
+   "theme": "brand",
+   "cta": "Give in"
+  },
+  {
+   "id": "c1_c06",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Back on the launchpad",
+   "body": "One day off, fully refuelled. Ready for lift-off around {time}?",
+   "emoji": "🚀",
+   "theme": "orange",
+   "cta": "Lift off"
+  },
+  {
+   "id": "c1_c07",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "Slow and steady",
+   "body": "A day off happens to the best of us. The tortoise still won.",
+   "emoji": "🐢",
+   "theme": "green",
+   "cta": "Keep going"
+  },
+  {
+   "id": "c1_c08",
+   "category": "comeback_1day",
+   "tone": "cheeky",
+   "title": "You have a message",
+   "body": "From your muscles: 'Rested. Ready. Your move.'",
+   "emoji": "📬",
+   "theme": "pink",
+   "cta": "Reply"
+  },
+  {
+   "id": "c1_g01",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "A fresh start",
+   "body": "Yesterday was quiet. Today is a good day to move again.",
+   "emoji": "🌱",
+   "theme": "green",
+   "cta": "Start again"
+  },
+  {
+   "id": "c1_g02",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "Welcome back",
+   "body": "One day off is fine. A short session today keeps you on track.",
+   "emoji": "💙",
+   "theme": "brand",
+   "cta": "Short session"
+  },
+  {
+   "id": "c1_g03",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "New day",
+   "body": "Pick up where you left off. Easy is perfect.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "Pick it up"
+  },
+  {
+   "id": "c1_g04",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "No guilt here",
+   "body": "Rest happens. Today, a little movement would feel nice.",
+   "emoji": "🫶",
+   "theme": "pink",
+   "cta": "A little"
+  },
+  {
+   "id": "c1_g05",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "Back to it",
+   "body": "A calm session today and you are right back in rhythm.",
+   "emoji": "🧘",
+   "theme": "green",
+   "cta": "Calm session"
+  },
+  {
+   "id": "c1_g06",
+   "category": "comeback_1day",
+   "tone": "gentle",
+   "title": "Hello again",
+   "body": "Missed a day? Totally normal. Today is yours.",
+   "emoji": "🌸",
+   "theme": "pink",
+   "cta": "Today"
+  },
+  {
+   "id": "c2_c01",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Missing person report",
+   "body": "Last seen {days} days ago near the squat rack. Please return.",
+   "emoji": "🕵️",
+   "theme": "brand",
+   "cta": "Report back"
+  },
+  {
+   "id": "c2_c02",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Your couch filed a claim",
+   "body": "It says you are its now. {days} days. Prove it wrong today.",
+   "emoji": "📉",
+   "theme": "orange",
+   "cta": "Prove it"
+  },
+  {
+   "id": "c2_c03",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "It's quiet. Too quiet.",
+   "body": "{days} days without a workout. The crickets are worried.",
+   "emoji": "🦗",
+   "theme": "green",
+   "cta": "Make noise"
+  },
+  {
+   "id": "c2_c04",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Recalculating route",
+   "body": "{days} days off course. Fastest way back: one short session.",
+   "emoji": "🧭",
+   "theme": "sunrise",
+   "cta": "Reroute"
+  },
+  {
+   "id": "c2_c05",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Your streak balloon",
+   "body": "It is getting a bit floppy after {days} days. Pump it up today?",
+   "emoji": "🎈",
+   "theme": "pink",
+   "cta": "Pump it"
+  },
+  {
+   "id": "c2_c06",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Puppy eyes activated",
+   "body": "Your workout plan is giving you the look. {days} days now.",
+   "emoji": "🐶",
+   "theme": "orange",
+   "cta": "Pat it"
+  },
+  {
+   "id": "c2_c07",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Previously, on your life",
+   "body": "You were on a roll. Then {days} days of commercials. Back to the show?",
+   "emoji": "📺",
+   "theme": "brand",
+   "cta": "Resume"
+  },
+  {
+   "id": "c2_c08",
+   "category": "comeback_2days",
+   "tone": "cheeky",
+   "title": "Ding ding, round three",
+   "body": "Two quiet days were rounds one and two. Win round three today.",
+   "emoji": "🔔",
+   "theme": "pink",
+   "cta": "Win it"
+  },
+  {
+   "id": "c2_g01",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "Let's ease back in",
+   "body": "It has been {days} days. Start small today, anything counts.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Start small"
+  },
+  {
+   "id": "c2_g02",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "Thinking of you",
+   "body": "{days} days off. A gentle session today would be a lovely restart.",
+   "emoji": "💜",
+   "theme": "pink",
+   "cta": "Restart"
+  },
+  {
+   "id": "c2_g03",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "Clean slate",
+   "body": "Two days off, zero judgement. Shall we move a little today?",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "Move a little"
+  },
+  {
+   "id": "c2_g04",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "No rush",
+   "body": "Whenever you are ready today, {minutes} easy minutes is plenty.",
+   "emoji": "🫖",
+   "theme": "green",
+   "cta": "Easy minutes"
+  },
+  {
+   "id": "c2_g05",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "Welcome back soon",
+   "body": "{days} quiet days happen. Your next session is waiting, calmly.",
+   "emoji": "🌈",
+   "theme": "brand",
+   "cta": "When ready"
+  },
+  {
+   "id": "c2_g06",
+   "category": "comeback_2days",
+   "tone": "gentle",
+   "title": "You've got this",
+   "body": "Getting back after {days} days is a win on its own.",
+   "emoji": "🧡",
+   "theme": "orange",
+   "cta": "Win it"
+  },
+  {
+   "id": "c3_c01",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "The comeback tour starts now",
+   "body": "{days} days off was the intermission. Encore today?",
+   "emoji": "🎺",
+   "theme": "orange",
+   "cta": "Encore"
+  },
+  {
+   "id": "c3_c02",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Every hero has a pause",
+   "body": "{days} days of plot buildup. Time for the training montage.",
+   "emoji": "🦸",
+   "theme": "brand",
+   "cta": "Montage"
+  },
+  {
+   "id": "c3_c03",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Hibernation complete?",
+   "body": "{days} days of rest. The bear in you is ready to stretch.",
+   "emoji": "🐻",
+   "theme": "green",
+   "cta": "Stretch"
+  },
+  {
+   "id": "c3_c04",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Is this thing on?",
+   "body": "{days} days of silence. One short session and we are live again.",
+   "emoji": "🎤",
+   "theme": "pink",
+   "cta": "Go live"
+  },
+  {
+   "id": "c3_c05",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Missing piece found",
+   "body": "It is you. {days} days later. The puzzle wants you back.",
+   "emoji": "🧩",
+   "theme": "sunrise",
+   "cta": "Fit in"
+  },
+  {
+   "id": "c3_c06",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Restart the engine",
+   "body": "{days} days parked. Ten minutes of warm-up and you are rolling.",
+   "emoji": "🏁",
+   "theme": "orange",
+   "cta": "Start engine"
+  },
+  {
+   "id": "c3_c07",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Your gym bag is lonely",
+   "body": "{days} days in the corner. It is ready for an adventure.",
+   "emoji": "📦",
+   "theme": "brand",
+   "cta": "Grab it"
+  },
+  {
+   "id": "c3_c08",
+   "category": "comeback_3plus",
+   "tone": "cheeky",
+   "title": "Dormant, not extinct",
+   "body": "{days} days quiet. Time for a small, friendly eruption.",
+   "emoji": "🌋",
+   "theme": "pink",
+   "cta": "Erupt"
+  },
+  {
+   "id": "c3_g01",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "Start where you are",
+   "body": "{days} days off is OK. Today, just {minutes} easy minutes.",
+   "emoji": "🌱",
+   "theme": "green",
+   "cta": "Easy minutes"
+  },
+  {
+   "id": "c3_g02",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "Gentle restart",
+   "body": "No catching up needed. One calm session begins it again.",
+   "emoji": "💙",
+   "theme": "brand",
+   "cta": "Begin"
+  },
+  {
+   "id": "c3_g03",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "A new chapter",
+   "body": "It has been {days} days. A small step today is all it takes.",
+   "emoji": "🌅",
+   "theme": "sunrise",
+   "cta": "Small step"
+  },
+  {
+   "id": "c3_g04",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "We are glad you're here",
+   "body": "Coming back after {days} days takes heart. Go easy today.",
+   "emoji": "🫶",
+   "theme": "pink",
+   "cta": "Go easy"
+  },
+  {
+   "id": "c3_g05",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "Light and easy",
+   "body": "A walk, a stretch, a light session. Any of them counts.",
+   "emoji": "🍃",
+   "theme": "green",
+   "cta": "Pick one"
+  },
+  {
+   "id": "c3_g06",
+   "category": "comeback_3plus",
+   "tone": "gentle",
+   "title": "Fresh streak, fresh energy",
+   "body": "Day one of a new streak could be today. No pressure.",
+   "emoji": "⭐",
+   "theme": "orange",
+   "cta": "Day one"
+  },
+  {
+   "id": "sm_c01",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "{streak} days! Look at you!",
+   "body": "Somebody is on a roll and it is you. Take a bow.",
+   "emoji": "🎉",
+   "theme": "pink",
+   "cta": "Celebrate"
+  },
+  {
+   "id": "sm_c02",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "{streak}-day streak unlocked",
+   "body": "Achievement unlocked: consistency. Very rare drop.",
+   "emoji": "🏆",
+   "theme": "orange",
+   "cta": "Show off"
+  },
+  {
+   "id": "sm_c03",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "{streak} days on fire",
+   "body": "Your streak is so hot it needs sunscreen. Well done!",
+   "emoji": "🔥",
+   "theme": "sunrise",
+   "cta": "Keep going"
+  },
+  {
+   "id": "sm_c04",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "Streak level: {streak}",
+   "body": "Houston, we have consistency. Next stop: the next milestone.",
+   "emoji": "🚀",
+   "theme": "brand",
+   "cta": "Next stop"
+  },
+  {
+   "id": "sm_c05",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "Royalty spotted",
+   "body": "{streak} days in a row. Your crown is on the way.",
+   "emoji": "👑",
+   "theme": "pink",
+   "cta": "Wear it"
+  },
+  {
+   "id": "sm_c06",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "Party time: {streak} days",
+   "body": "Confetti cannons armed. You earned every piece.",
+   "emoji": "🥳",
+   "theme": "orange",
+   "cta": "Pop it"
+  },
+  {
+   "id": "sm_c07",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "Frame this moment",
+   "body": "{streak} days straight. Future you wants a screenshot.",
+   "emoji": "📸",
+   "theme": "sunrise",
+   "cta": "Proud"
+  },
+  {
+   "id": "sm_c08",
+   "category": "streak_milestone",
+   "tone": "cheeky",
+   "title": "{streak} and thriving",
+   "body": "Gold star, high five, small dance. All deserved.",
+   "emoji": "🌟",
+   "theme": "brand",
+   "cta": "Dance"
+  },
+  {
+   "id": "sm_g01",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "{streak} days in a row",
+   "body": "That is real commitment. Be proud of yourself today.",
+   "emoji": "💜",
+   "theme": "pink",
+   "cta": "Be proud"
+  },
+  {
+   "id": "sm_g02",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "A lovely milestone",
+   "body": "{streak} days of showing up. Thank you, from future you.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Thank you"
+  },
+  {
+   "id": "sm_g03",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "{streak}-day streak",
+   "body": "Steady effort adds up. This is what it looks like.",
+   "emoji": "⭐",
+   "theme": "brand",
+   "cta": "Keep going"
+  },
+  {
+   "id": "sm_g04",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "Milestone reached",
+   "body": "{streak} days. Rest well tonight, you earned it.",
+   "emoji": "🌅",
+   "theme": "sunrise",
+   "cta": "Rest well"
+  },
+  {
+   "id": "sm_g05",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "Well done",
+   "body": "{streak} days of care for yourself. That is something.",
+   "emoji": "🌸",
+   "theme": "pink",
+   "cta": "Smile"
+  },
+  {
+   "id": "sm_g06",
+   "category": "streak_milestone",
+   "tone": "gentle",
+   "title": "{streak} days strong",
+   "body": "Small steps became a real streak. Lovely work.",
+   "emoji": "🏅",
+   "theme": "orange",
+   "cta": "Lovely"
+  },
+  {
+   "id": "wi_g01",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Quick weigh-in?",
+   "body": "Just a number for your graph, never a verdict. Takes ten seconds.",
+   "emoji": "⚖️",
+   "theme": "brand",
+   "cta": "Log it"
+  },
+  {
+   "id": "wi_g02",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Morning data point",
+   "body": "Log today's weight if you like. Trends matter, single days do not.",
+   "emoji": "📊",
+   "theme": "green",
+   "cta": "Log it"
+  },
+  {
+   "id": "wi_g03",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Weigh-in time",
+   "body": "A quick log keeps your graph honest. No judgement, just data.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "Log it"
+  },
+  {
+   "id": "wi_g04",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Daily check-in",
+   "body": "Step on, note it, move on. Your graph does the thinking.",
+   "emoji": "🧾",
+   "theme": "brand",
+   "cta": "Note it"
+  },
+  {
+   "id": "wi_g05",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Gentle reminder",
+   "body": "Today's weight helps the trend line. Skip it if it is not a good day.",
+   "emoji": "💙",
+   "theme": "green",
+   "cta": "Log or skip"
+  },
+  {
+   "id": "wi_g06",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Keep the graph going",
+   "body": "One tap to add today's weight. Up, down or same, all fine.",
+   "emoji": "📈",
+   "theme": "orange",
+   "cta": "Add it"
+  },
+  {
+   "id": "wi_g07",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Just the facts",
+   "body": "Log today's weight when you are ready. It is only information.",
+   "emoji": "🌱",
+   "theme": "green",
+   "cta": "When ready"
+  },
+  {
+   "id": "wi_g08",
+   "category": "weigh_in",
+   "tone": "gentle",
+   "title": "Ten-second task",
+   "body": "Weigh-in, done, coffee. That is the whole plan.",
+   "emoji": "🍃",
+   "theme": "sunrise",
+   "cta": "Done"
+  },
+  {
+   "id": "wi_c01",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "Data robot hungry",
+   "body": "Feed the graph one number. It purrs. Robots can purr now.",
+   "emoji": "🤖",
+   "theme": "brand",
+   "cta": "Feed it"
+  },
+  {
+   "id": "wi_c02",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "The graph is waiting",
+   "body": "It has a blank spot shaped exactly like today.",
+   "emoji": "📏",
+   "theme": "orange",
+   "cta": "Fill it"
+  },
+  {
+   "id": "wi_c03",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "Science time",
+   "body": "Today's experiment: one number, zero opinions about it.",
+   "emoji": "🧪",
+   "theme": "pink",
+   "cta": "Experiment"
+  },
+  {
+   "id": "wi_c04",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "Filing department",
+   "body": "We need one form: today's weight. No signature required.",
+   "emoji": "🗂️",
+   "theme": "brand",
+   "cta": "File it"
+  },
+  {
+   "id": "wi_c05",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "Mission control",
+   "body": "Requesting today's data point. Over.",
+   "emoji": "🛰️",
+   "theme": "sunrise",
+   "cta": "Roger"
+  },
+  {
+   "id": "wi_c06",
+   "category": "weigh_in",
+   "tone": "cheeky",
+   "title": "Tiny task alert",
+   "body": "Smaller than a cat video. Log today's weight.",
+   "emoji": "🐾",
+   "theme": "green",
+   "cta": "Tiny task"
+  },
+  {
+   "id": "ph_g01",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "Progress photo",
+   "body": "This week's photo, only for you. It stays on your phone.",
+   "emoji": "📸",
+   "theme": "pink",
+   "cta": "Take it"
+  },
+  {
+   "id": "ph_g02",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "Weekly snapshot",
+   "body": "A quick photo for your own timeline. Private, always.",
+   "emoji": "🖼️",
+   "theme": "brand",
+   "cta": "Snap it"
+  },
+  {
+   "id": "ph_g03",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "For future you",
+   "body": "One photo a week makes a lovely record of your journey.",
+   "emoji": "🌸",
+   "theme": "pink",
+   "cta": "Add one"
+  },
+  {
+   "id": "ph_g04",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "Photo day",
+   "body": "Same spot, same light, one photo. Just for your records.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Take it"
+  },
+  {
+   "id": "ph_g05",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "Your journey",
+   "body": "A weekly photo shows effort over time. Only you will see it.",
+   "emoji": "💜",
+   "theme": "brand",
+   "cta": "Snap it"
+  },
+  {
+   "id": "ph_g06",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "Weekly check-in",
+   "body": "Add this week's progress photo when it suits you.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "When it suits"
+  },
+  {
+   "id": "ph_g07",
+   "category": "photo",
+   "tone": "gentle",
+   "title": "No pressure photo",
+   "body": "Skip it if today is not the day. Next week works too.",
+   "emoji": "🍃",
+   "theme": "green",
+   "cta": "Maybe later"
+  },
+  {
+   "id": "ph_c01",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "Strike a pose",
+   "body": "Any pose. The dramatic one. Your private album awaits.",
+   "emoji": "🤳",
+   "theme": "orange",
+   "cta": "Pose"
+  },
+  {
+   "id": "ph_c02",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "Episode of the week",
+   "body": "Your personal documentary needs this week's frame.",
+   "emoji": "🎞️",
+   "theme": "pink",
+   "cta": "Film it"
+  },
+  {
+   "id": "ph_c03",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "Rare photo opportunity",
+   "body": "Weekly. Private. Slightly heroic. Take it.",
+   "emoji": "🦄",
+   "theme": "brand",
+   "cta": "Snap"
+  },
+  {
+   "id": "ph_c04",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "Say cheese",
+   "body": "Or say squats. This week's photo, just for you.",
+   "emoji": "📷",
+   "theme": "sunrise",
+   "cta": "Cheese"
+  },
+  {
+   "id": "ph_c05",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "It's photo o'clock",
+   "body": "Your timeline has a gap shaped like this week.",
+   "emoji": "🗓️",
+   "theme": "orange",
+   "cta": "Fill it"
+  },
+  {
+   "id": "ph_c06",
+   "category": "photo",
+   "tone": "cheeky",
+   "title": "Art project",
+   "body": "You are the art. Weekly progress photo, private gallery.",
+   "emoji": "🎨",
+   "theme": "pink",
+   "cta": "Create"
+  },
+  {
+   "id": "rd_g01",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Rest day, well earned",
+   "body": "Recovery is part of training. Enjoy it, your streak is safe.",
+   "emoji": "😌",
+   "theme": "green",
+   "cta": "Enjoy"
+  },
+  {
+   "id": "rd_g02",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Today is for resting",
+   "body": "Muscles grow while you rest. Nothing to do but relax.",
+   "emoji": "🛌",
+   "theme": "brand",
+   "cta": "Relax"
+  },
+  {
+   "id": "rd_g03",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Easy day",
+   "body": "Take it slow today. A stretch is a bonus, never a must.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Take it slow"
+  },
+  {
+   "id": "rd_g04",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Recharge mode",
+   "body": "Water, good food, early night. That is today's plan.",
+   "emoji": "🍵",
+   "theme": "sunrise",
+   "cta": "Recharge"
+  },
+  {
+   "id": "rd_g05",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Be gentle today",
+   "body": "Rest is not a pause from progress. It is part of it.",
+   "emoji": "💜",
+   "theme": "pink",
+   "cta": "Rest"
+  },
+  {
+   "id": "rd_g06",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Off day, on purpose",
+   "body": "Today counts as rest. Come back fresh tomorrow.",
+   "emoji": "🌙",
+   "theme": "brand",
+   "cta": "See you"
+  },
+  {
+   "id": "rd_g07",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Take care of you",
+   "body": "Whatever kept you away today, rest well. We are here tomorrow.",
+   "emoji": "🌻",
+   "theme": "green",
+   "cta": "Take care"
+  },
+  {
+   "id": "rd_g08",
+   "category": "rest_day_positive",
+   "tone": "gentle",
+   "title": "Slow day",
+   "body": "No workout needed today. Be kind to yourself.",
+   "emoji": "🫖",
+   "theme": "sunrise",
+   "cta": "Be kind"
+  },
+  {
+   "id": "rd_c01",
+   "category": "rest_day_positive",
+   "tone": "cheeky",
+   "title": "Sloth mode: approved",
+   "body": "Officially approved couch time... we mean recovery. Enjoy.",
+   "emoji": "🦥",
+   "theme": "green",
+   "cta": "Approved"
+  },
+  {
+   "id": "rd_c02",
+   "category": "rest_day_positive",
+   "tone": "cheeky",
+   "title": "Muscle holiday",
+   "body": "Your muscles are on vacation. They sent a postcard: 'Thanks!'",
+   "emoji": "🏖️",
+   "theme": "sunrise",
+   "cta": "Wave back"
+  },
+  {
+   "id": "rd_c03",
+   "category": "rest_day_positive",
+   "tone": "cheeky",
+   "title": "Charging...",
+   "body": "Battery at 70% and rising. Rest day doing its job.",
+   "emoji": "🔋",
+   "theme": "brand",
+   "cta": "Keep charging"
+  },
+  {
+   "id": "rd_c04",
+   "category": "rest_day_positive",
+   "tone": "cheeky",
+   "title": "Cosy day unlocked",
+   "body": "Blanket, tea, zero burpees. Your streak is safe.",
+   "emoji": "🧸",
+   "theme": "pink",
+   "cta": "Get cosy"
+  },
+  {
+   "id": "rd_c05",
+   "category": "rest_day_positive",
+   "tone": "cheeky",
+   "title": "Pause menu",
+   "body": "Game paused for recovery. Progress is saved.",
+   "emoji": "🎮",
+   "theme": "orange",
+   "cta": "Unpause later"
+  },
+  {
+   "id": "wp_c01",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Weekend mode: active",
+   "body": "Weekends are for fun. A workout counts as fun. We checked.",
+   "emoji": "🎉",
+   "theme": "orange",
+   "cta": "Have fun"
+  },
+  {
+   "id": "wp_c02",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Saturday energy",
+   "body": "Sleep in, then move a bit? Best of both worlds.",
+   "emoji": "🌞",
+   "theme": "sunrise",
+   "cta": "Both"
+  },
+  {
+   "id": "wp_c03",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Weekend warrior wanted",
+   "body": "Applications close tonight. Requirements: one short session.",
+   "emoji": "🏖️",
+   "theme": "pink",
+   "cta": "Apply"
+  },
+  {
+   "id": "wp_c04",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Brunch is better after",
+   "body": "Move first, brunch second. Science-ish fact.",
+   "emoji": "🧇",
+   "theme": "orange",
+   "cta": "Move first"
+  },
+  {
+   "id": "wp_c05",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Make the weekend count",
+   "body": "Two free days and one workout fits nicely in the middle.",
+   "emoji": "🎢",
+   "theme": "brand",
+   "cta": "Fit it in"
+  },
+  {
+   "id": "wp_c06",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Fun workout day",
+   "body": "Try something new today. Your gym won't tell anyone.",
+   "emoji": "🛼",
+   "theme": "pink",
+   "cta": "Try it"
+  },
+  {
+   "id": "wp_c07",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Little bird says",
+   "body": "The weekend is the best time for a no-rush session.",
+   "emoji": "🦜",
+   "theme": "green",
+   "cta": "No rush"
+  },
+  {
+   "id": "wp_c08",
+   "category": "weekend_push",
+   "tone": "cheeky",
+   "title": "Weekend bonus round",
+   "body": "Same rules, more free time. Bonus points for showing up.",
+   "emoji": "🎈",
+   "theme": "sunrise",
+   "cta": "Bonus"
+  },
+  {
+   "id": "wp_g01",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Easy weekend",
+   "body": "A relaxed session today would round off the week nicely.",
+   "emoji": "🌿",
+   "theme": "green",
+   "cta": "Round it off"
+  },
+  {
+   "id": "wp_g02",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Weekend moment",
+   "body": "Plenty of time today. Move when it feels good.",
+   "emoji": "🌤️",
+   "theme": "sunrise",
+   "cta": "When it feels"
+  },
+  {
+   "id": "wp_g03",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Slow weekend session",
+   "body": "No alarms, no rush. Just a little movement for you.",
+   "emoji": "💙",
+   "theme": "brand",
+   "cta": "A little"
+  },
+  {
+   "id": "wp_g04",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Weekend care",
+   "body": "A walk in the sun or a short session. Both are lovely.",
+   "emoji": "🌸",
+   "theme": "pink",
+   "cta": "Pick one"
+  },
+  {
+   "id": "wp_g05",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Unwind and move",
+   "body": "A gentle workout can be the best part of a weekend.",
+   "emoji": "🧘",
+   "theme": "green",
+   "cta": "Unwind"
+  },
+  {
+   "id": "wp_g06",
+   "category": "weekend_push",
+   "tone": "gentle",
+   "title": "Your weekend, your pace",
+   "body": "If you feel like it, a short session around {time}.",
+   "emoji": "🍃",
+   "theme": "sunrise",
+   "cta": "If you like"
+  },
+  {
+   "id": "gh_c01",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Gem alert",
+   "body": "{gems} pink gems in your pocket. Today's session adds more. Shiny.",
+   "emoji": "💎",
+   "theme": "pink",
+   "cta": "Earn more"
+  },
+  {
+   "id": "gh_c02",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Treasure available",
+   "body": "Finish a session today and the gem pile grows. Pirates approve.",
+   "emoji": "🤑",
+   "theme": "pink",
+   "cta": "Go get it"
+  },
+  {
+   "id": "gh_c03",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Collect them all",
+   "body": "You have {gems} gems. Today's workout is worth a fresh handful.",
+   "emoji": "🧺",
+   "theme": "orange",
+   "cta": "Collect"
+  },
+  {
+   "id": "gh_c04",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Pink gems on the table",
+   "body": "A finished session pays out today. Easiest treasure ever.",
+   "emoji": "🪙",
+   "theme": "sunrise",
+   "cta": "Cash in"
+  },
+  {
+   "id": "gh_c05",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Your gem jar says hi",
+   "body": "It holds {gems} and has room for more. Feed it a workout.",
+   "emoji": "💖",
+   "theme": "pink",
+   "cta": "Feed it"
+  },
+  {
+   "id": "gh_c06",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Dragon-level hoard",
+   "body": "{gems} gems and counting. Every dragon starts somewhere.",
+   "emoji": "🐉",
+   "theme": "brand",
+   "cta": "Grow it"
+  },
+  {
+   "id": "gh_c07",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Gift waiting",
+   "body": "Today's gems are wrapped and waiting at the end of a session.",
+   "emoji": "🎁",
+   "theme": "pink",
+   "cta": "Unwrap"
+  },
+  {
+   "id": "gh_c08",
+   "category": "gems_hint",
+   "tone": "cheeky",
+   "title": "Sparkle opportunity",
+   "body": "One session, more pink gems, a better mood. Triple win.",
+   "emoji": "🌟",
+   "theme": "orange",
+   "cta": "Win"
+  },
+  {
+   "id": "gh_g01",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "Your gems",
+   "body": "You have collected {gems} pink gems. Each session adds a few more.",
+   "emoji": "💗",
+   "theme": "pink",
+   "cta": "See gems"
+  },
+  {
+   "id": "gh_g02",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "A small reward",
+   "body": "A finished session today earns you more pink gems.",
+   "emoji": "🌸",
+   "theme": "pink",
+   "cta": "Earn some"
+  },
+  {
+   "id": "gh_g03",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "Health gems",
+   "body": "{gems} gems so far, each one a moment you showed up.",
+   "emoji": "💎",
+   "theme": "brand",
+   "cta": "Show up"
+  },
+  {
+   "id": "gh_g04",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "Collect a few today",
+   "body": "A short session adds gems to your collection.",
+   "emoji": "🌷",
+   "theme": "green",
+   "cta": "Collect"
+  },
+  {
+   "id": "gh_g05",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "Gentle reward",
+   "body": "Moving today adds pink gems. Every bit of effort counts.",
+   "emoji": "🪷",
+   "theme": "pink",
+   "cta": "Earn"
+  },
+  {
+   "id": "gh_g06",
+   "category": "gems_hint",
+   "tone": "gentle",
+   "title": "Your collection",
+   "body": "{gems} gems, all earned by you. Add a few more today?",
+   "emoji": "✨",
+   "theme": "sunrise",
+   "cta": "Add some"
+  },
+  {
+   "id": "wb_g01",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Welcome back",
+   "body": "It has been {days} days. So good to see you. Start gently.",
+   "emoji": "🤗",
+   "theme": "pink",
+   "cta": "Start gently"
+  },
+  {
+   "id": "wb_g02",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Fresh start",
+   "body": "{days} days away is fine. Today can be day one.",
+   "emoji": "🌅",
+   "theme": "sunrise",
+   "cta": "Day one"
+  },
+  {
+   "id": "wb_g03",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Back again",
+   "body": "No catching up, no guilt. Just {minutes} easy minutes.",
+   "emoji": "🌱",
+   "theme": "green",
+   "cta": "Easy minutes"
+  },
+  {
+   "id": "wb_g04",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "We kept your spot",
+   "body": "Your plans and progress are right here. Ease back in.",
+   "emoji": "💙",
+   "theme": "brand",
+   "cta": "Ease in"
+  },
+  {
+   "id": "wb_g05",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Hello again",
+   "body": "{days} days later, everything is waiting. One small step today?",
+   "emoji": "🌈",
+   "theme": "brand",
+   "cta": "Small step"
+  },
+  {
+   "id": "wb_g06",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Glad you're here",
+   "body": "Coming back is the bravest rep. Go easy on yourself.",
+   "emoji": "🫶",
+   "theme": "pink",
+   "cta": "Go easy"
+  },
+  {
+   "id": "wb_g07",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "Start light",
+   "body": "A light session or a walk is a perfect restart.",
+   "emoji": "🍃",
+   "theme": "green",
+   "cta": "Start light"
+  },
+  {
+   "id": "wb_g08",
+   "category": "welcome_back",
+   "tone": "gentle",
+   "title": "New chapter",
+   "body": "The next streak starts with one day. Maybe today?",
+   "emoji": "⭐",
+   "theme": "sunrise",
+   "cta": "Maybe today"
+  },
+  {
+   "id": "wb_c01",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "Look who's back!",
+   "body": "{days} days away and still legendary. Shall we?",
+   "emoji": "🎊",
+   "theme": "orange",
+   "cta": "Let's"
+  },
+  {
+   "id": "wb_c02",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "The return of the hero",
+   "body": "Every great saga has a comeback arc. This is yours.",
+   "emoji": "🦸",
+   "theme": "brand",
+   "cta": "Begin arc"
+  },
+  {
+   "id": "wb_c03",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "Touchdown",
+   "body": "Welcome back after {days} days. Your gym bag cried happy tears.",
+   "emoji": "🛬",
+   "theme": "sunrise",
+   "cta": "Unpack"
+  },
+  {
+   "id": "wb_c04",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "Player two has joined",
+   "body": "Actually it's player one. You. Back after {days} days.",
+   "emoji": "🎮",
+   "theme": "pink",
+   "cta": "Play"
+  },
+  {
+   "id": "wb_c05",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "Pizza is for after",
+   "body": "Welcome back! One short session, then celebrate however you like.",
+   "emoji": "🍕",
+   "theme": "orange",
+   "cta": "Deal"
+  },
+  {
+   "id": "wb_c06",
+   "category": "welcome_back",
+   "tone": "cheeky",
+   "title": "Found your way back",
+   "body": "{days} days of exploring. The gym is right where you left it.",
+   "emoji": "🧭",
+   "theme": "green",
+   "cta": "Head in"
+  }
+ ]
+}

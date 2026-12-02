@@ -1,0 +1,2814 @@
+[
+{
+"word": "dog",
+"emoji": "🐶"
+},
+{
+"word": "kitten",
+"emoji": "🐱"
+},
+{
+"word": "mouse",
+"emoji": "🐭"
+},
+{
+"word": "hamster",
+"emoji": "🐹"
+},
+{
+"word": "rabbit",
+"emoji": "🐰"
+},
+{
+"word": "fox",
+"emoji": "🦊"
+},
+{
+"word": "bear",
+"emoji": "🐻"
+},
+{
+"word": "panda",
+"emoji": "🐼"
+},
+{
+"word": "koala",
+"emoji": "🐨"
+},
+{
+"word": "tiger",
+"emoji": "🐯"
+},
+{
+"word": "lion",
+"emoji": "🦁"
+},
+{
+"word": "cow",
+"emoji": "🐮"
+},
+{
+"word": "pig",
+"emoji": "🐷"
+},
+{
+"word": "frog",
+"emoji": "🐸"
+},
+{
+"word": "monkey",
+"emoji": "🐵"
+},
+{
+"word": "chicken",
+"emoji": "🐔"
+},
+{
+"word": "penguin",
+"emoji": "🐧"
+},
+{
+"word": "sparrow",
+"emoji": "🐦"
+},
+{
+"word": "chick",
+"emoji": "🐤"
+},
+{
+"word": "duck",
+"emoji": "🦆"
+},
+{
+"word": "eagle",
+"emoji": "🦅"
+},
+{
+"word": "owl",
+"emoji": "🦉"
+},
+{
+"word": "bat",
+"emoji": "🦇"
+},
+{
+"word": "wolf",
+"emoji": "🐺"
+},
+{
+"word": "horse",
+"emoji": "🐴"
+},
+{
+"word": "unicorn",
+"emoji": "🦄"
+},
+{
+"word": "bee",
+"emoji": "🐝"
+},
+{
+"word": "caterpillar",
+"emoji": "🐛"
+},
+{
+"word": "butterfly",
+"emoji": "🦋"
+},
+{
+"word": "snail",
+"emoji": "🐌"
+},
+{
+"word": "ladybug",
+"emoji": "🐞"
+},
+{
+"word": "ant",
+"emoji": "🐜"
+},
+{
+"word": "mosquito",
+"emoji": "🦟"
+},
+{
+"word": "cricket",
+"emoji": "🦗"
+},
+{
+"word": "spider",
+"emoji": "🕷"
+},
+{
+"word": "scorpion",
+"emoji": "🦂"
+},
+{
+"word": "turtle",
+"emoji": "🐢"
+},
+{
+"word": "snake",
+"emoji": "🐍"
+},
+{
+"word": "lizard",
+"emoji": "🦎"
+},
+{
+"word": "trex",
+"emoji": "🦖"
+},
+{
+"word": "dinosaur",
+"emoji": "🦕"
+},
+{
+"word": "octopus",
+"emoji": "🐙"
+},
+{
+"word": "squid",
+"emoji": "🦑"
+},
+{
+"word": "shrimp",
+"emoji": "🦐"
+},
+{
+"word": "lobster",
+"emoji": "🦞"
+},
+{
+"word": "crab",
+"emoji": "🦀"
+},
+{
+"word": "pufferfish",
+"emoji": "🐡"
+},
+{
+"word": "goldfish",
+"emoji": "🐠"
+},
+{
+"word": "salmon",
+"emoji": "🐟"
+},
+{
+"word": "dolphin",
+"emoji": "🐬"
+},
+{
+"word": "whale",
+"emoji": "🐳"
+},
+{
+"word": "shark",
+"emoji": "🦈"
+},
+{
+"word": "crocodile",
+"emoji": "🐊"
+},
+{
+"word": "leopard",
+"emoji": "🐅"
+},
+{
+"word": "jaguar",
+"emoji": "🐆"
+},
+{
+"word": "zebra",
+"emoji": "🦓"
+},
+{
+"word": "gorilla",
+"emoji": "🦍"
+},
+{
+"word": "elephant",
+"emoji": "🐘"
+},
+{
+"word": "hippo",
+"emoji": "🦛"
+},
+{
+"word": "rhino",
+"emoji": "🦏"
+},
+{
+"word": "camel",
+"emoji": "🐪"
+},
+{
+"word": "giraffe",
+"emoji": "🦒"
+},
+{
+"word": "kangaroo",
+"emoji": "🦘"
+},
+{
+"word": "buffalo",
+"emoji": "🐃"
+},
+{
+"word": "racehorse",
+"emoji": "🐎"
+},
+{
+"word": "piglet",
+"emoji": "🐖"
+},
+{
+"word": "ram",
+"emoji": "🐏"
+},
+{
+"word": "sheep",
+"emoji": "🐑"
+},
+{
+"word": "llama",
+"emoji": "🦙"
+},
+{
+"word": "goat",
+"emoji": "🐐"
+},
+{
+"word": "deer",
+"emoji": "🦌"
+},
+{
+"word": "poodle",
+"emoji": "🐕"
+},
+{
+"word": "spaniel",
+"emoji": "🐩"
+},
+{
+"word": "tabby",
+"emoji": "🐈"
+},
+{
+"word": "rooster",
+"emoji": "🐓"
+},
+{
+"word": "turkey",
+"emoji": "🦃"
+},
+{
+"word": "peacock",
+"emoji": "🦚"
+},
+{
+"word": "parrot",
+"emoji": "🦜"
+},
+{
+"word": "swan",
+"emoji": "🦢"
+},
+{
+"word": "flamingo",
+"emoji": "🦩"
+},
+{
+"word": "dove",
+"emoji": "🕊"
+},
+{
+"word": "hare",
+"emoji": "🐇"
+},
+{
+"word": "raccoon",
+"emoji": "🦝"
+},
+{
+"word": "skunk",
+"emoji": "🦨"
+},
+{
+"word": "badger",
+"emoji": "🦡"
+},
+{
+"word": "otter",
+"emoji": "🦦"
+},
+{
+"word": "sloth",
+"emoji": "🦥"
+},
+{
+"word": "squirrel",
+"emoji": "🐿"
+},
+{
+"word": "hedgehog",
+"emoji": "🦔"
+},
+{
+"word": "dragon",
+"emoji": "🐉"
+},
+{
+"word": "orangutan",
+"emoji": "🦧"
+},
+{
+"word": "humpback",
+"emoji": "🐋"
+},
+{
+"word": "seashell",
+"emoji": "🐚"
+},
+{
+"word": "bouquet",
+"emoji": "💐"
+},
+{
+"word": "blossom",
+"emoji": "🌸"
+},
+{
+"word": "rosette",
+"emoji": "🏵"
+},
+{
+"word": "rose",
+"emoji": "🌹"
+},
+{
+"word": "hibiscus",
+"emoji": "🌺"
+},
+{
+"word": "sunflower",
+"emoji": "🌻"
+},
+{
+"word": "daisy",
+"emoji": "🌼"
+},
+{
+"word": "tulip",
+"emoji": "🌷"
+},
+{
+"word": "seedling",
+"emoji": "🌱"
+},
+{
+"word": "evergreen",
+"emoji": "🌲"
+},
+{
+"word": "oak",
+"emoji": "🌳"
+},
+{
+"word": "palm",
+"emoji": "🌴"
+},
+{
+"word": "cactus",
+"emoji": "🌵"
+},
+{
+"word": "wheat",
+"emoji": "🌾"
+},
+{
+"word": "herb",
+"emoji": "🌿"
+},
+{
+"word": "clover",
+"emoji": "🍀"
+},
+{
+"word": "maple",
+"emoji": "🍁"
+},
+{
+"word": "leaves",
+"emoji": "🍂"
+},
+{
+"word": "breeze",
+"emoji": "🍃"
+},
+{
+"word": "mushroom",
+"emoji": "🍄"
+},
+{
+"word": "chestnut",
+"emoji": "🌰"
+},
+{
+"word": "xmastree",
+"emoji": "🎄"
+},
+{
+"word": "bamboo",
+"emoji": "🎋"
+},
+{
+"word": "pinedecor",
+"emoji": "🎍"
+},
+{
+"word": "wilted",
+"emoji": "🥀"
+},
+{
+"word": "apple",
+"emoji": "🍎"
+},
+{
+"word": "tangerine",
+"emoji": "🍊"
+},
+{
+"word": "lemon",
+"emoji": "🍋"
+},
+{
+"word": "banana",
+"emoji": "🍌"
+},
+{
+"word": "watermelon",
+"emoji": "🍉"
+},
+{
+"word": "grapes",
+"emoji": "🍇"
+},
+{
+"word": "strawberry",
+"emoji": "🍓"
+},
+{
+"word": "melon",
+"emoji": "🍈"
+},
+{
+"word": "cherry",
+"emoji": "🍒"
+},
+{
+"word": "peach",
+"emoji": "🍑"
+},
+{
+"word": "mango",
+"emoji": "🥭"
+},
+{
+"word": "pineapple",
+"emoji": "🍍"
+},
+{
+"word": "coconut",
+"emoji": "🥥"
+},
+{
+"word": "kiwi",
+"emoji": "🥝"
+},
+{
+"word": "tomato",
+"emoji": "🍅"
+},
+{
+"word": "eggplant",
+"emoji": "🍆"
+},
+{
+"word": "avocado",
+"emoji": "🥑"
+},
+{
+"word": "broccoli",
+"emoji": "🥦"
+},
+{
+"word": "lettuce",
+"emoji": "🥬"
+},
+{
+"word": "cucumber",
+"emoji": "🥒"
+},
+{
+"word": "chili",
+"emoji": "🌶"
+},
+{
+"word": "corn",
+"emoji": "🌽"
+},
+{
+"word": "garlic",
+"emoji": "🧄"
+},
+{
+"word": "onion",
+"emoji": "🧅"
+},
+{
+"word": "potato",
+"emoji": "🥔"
+},
+{
+"word": "croissant",
+"emoji": "🥐"
+},
+{
+"word": "bagel",
+"emoji": "🥯"
+},
+{
+"word": "bread",
+"emoji": "🍞"
+},
+{
+"word": "baguette",
+"emoji": "🥖"
+},
+{
+"word": "pretzel",
+"emoji": "🥨"
+},
+{
+"word": "cheese",
+"emoji": "🧀"
+},
+{
+"word": "egg",
+"emoji": "🥚"
+},
+{
+"word": "omelet",
+"emoji": "🍳"
+},
+{
+"word": "butter",
+"emoji": "🧈"
+},
+{
+"word": "pancakes",
+"emoji": "🥞"
+},
+{
+"word": "waffle",
+"emoji": "🧇"
+},
+{
+"word": "bacon",
+"emoji": "🥓"
+},
+{
+"word": "steak",
+"emoji": "🥩"
+},
+{
+"word": "drumstick",
+"emoji": "🍗"
+},
+{
+"word": "ribs",
+"emoji": "🍖"
+},
+{
+"word": "hotdog",
+"emoji": "🌭"
+},
+{
+"word": "burger",
+"emoji": "🍔"
+},
+{
+"word": "fries",
+"emoji": "🍟"
+},
+{
+"word": "pizza",
+"emoji": "🍕"
+},
+{
+"word": "sandwich",
+"emoji": "🥪"
+},
+{
+"word": "falafel",
+"emoji": "🥙"
+},
+{
+"word": "meatball",
+"emoji": "🧆"
+},
+{
+"word": "taco",
+"emoji": "🌮"
+},
+{
+"word": "burrito",
+"emoji": "🌯"
+},
+{
+"word": "salad",
+"emoji": "🥗"
+},
+{
+"word": "paella",
+"emoji": "🥘"
+},
+{
+"word": "spaghetti",
+"emoji": "🍝"
+},
+{
+"word": "noodles",
+"emoji": "🍜"
+},
+{
+"word": "stew",
+"emoji": "🍲"
+},
+{
+"word": "curry",
+"emoji": "🍛"
+},
+{
+"word": "sushi",
+"emoji": "🍣"
+},
+{
+"word": "bento",
+"emoji": "🍱"
+},
+{
+"word": "dumpling",
+"emoji": "🥟"
+},
+{
+"word": "tempura",
+"emoji": "🍤"
+},
+{
+"word": "riceball",
+"emoji": "🍙"
+},
+{
+"word": "rice",
+"emoji": "🍚"
+},
+{
+"word": "cracker",
+"emoji": "🍘"
+},
+{
+"word": "fishcake",
+"emoji": "🍥"
+},
+{
+"word": "fortune",
+"emoji": "🥠"
+},
+{
+"word": "skewer",
+"emoji": "🍢"
+},
+{
+"word": "shavedice",
+"emoji": "🍧"
+},
+{
+"word": "icecream",
+"emoji": "🍨"
+},
+{
+"word": "softserve",
+"emoji": "🍦"
+},
+{
+"word": "cupcake",
+"emoji": "🧁"
+},
+{
+"word": "cake",
+"emoji": "🍰"
+},
+{
+"word": "birthday",
+"emoji": "🎂"
+},
+{
+"word": "custard",
+"emoji": "🍮"
+},
+{
+"word": "lollipop",
+"emoji": "🍭"
+},
+{
+"word": "candy",
+"emoji": "🍬"
+},
+{
+"word": "chocolate",
+"emoji": "🍫"
+},
+{
+"word": "popcorn",
+"emoji": "🍿"
+},
+{
+"word": "donut",
+"emoji": "🍩"
+},
+{
+"word": "cookie",
+"emoji": "🍪"
+},
+{
+"word": "peanut",
+"emoji": "🥜"
+},
+{
+"word": "honey",
+"emoji": "🍯"
+},
+{
+"word": "milk",
+"emoji": "🥛"
+},
+{
+"word": "bottle",
+"emoji": "🍼"
+},
+{
+"word": "greentea",
+"emoji": "🍵"
+},
+{
+"word": "juicebox",
+"emoji": "🧃"
+},
+{
+"word": "soda",
+"emoji": "🥤"
+},
+{
+"word": "wine",
+"emoji": "🍷"
+},
+{
+"word": "champagne",
+"emoji": "🥂"
+},
+{
+"word": "whiskey",
+"emoji": "🥃"
+},
+{
+"word": "cocktail",
+"emoji": "🍸"
+},
+{
+"word": "tropical",
+"emoji": "🍹"
+},
+{
+"word": "mate",
+"emoji": "🧉"
+},
+{
+"word": "icecube",
+"emoji": "🧊"
+},
+{
+"word": "spoon",
+"emoji": "🥄"
+},
+{
+"word": "cutlery",
+"emoji": "🍴"
+},
+{
+"word": "dinnerplate",
+"emoji": "🍽"
+},
+{
+"word": "cereal",
+"emoji": "🥣"
+},
+{
+"word": "takeout",
+"emoji": "🥡"
+},
+{
+"word": "chopsticks",
+"emoji": "🥢"
+},
+{
+"word": "salt",
+"emoji": "🧂"
+},
+{
+"word": "tincan",
+"emoji": "🥫"
+},
+{
+"word": "wristwatch",
+"emoji": "⌚"
+},
+{
+"word": "smartphone",
+"emoji": "📱"
+},
+{
+"word": "laptop",
+"emoji": "💻"
+},
+{
+"word": "keyboard",
+"emoji": "⌨"
+},
+{
+"word": "desktop",
+"emoji": "🖥"
+},
+{
+"word": "printer",
+"emoji": "🖨"
+},
+{
+"word": "trackball",
+"emoji": "🖱"
+},
+{
+"word": "minidisc",
+"emoji": "💽"
+},
+{
+"word": "floppy",
+"emoji": "💾"
+},
+{
+"word": "compactdisc",
+"emoji": "💿"
+},
+{
+"word": "dvd",
+"emoji": "📀"
+},
+{
+"word": "videotape",
+"emoji": "📼"
+},
+{
+"word": "camera",
+"emoji": "📷"
+},
+{
+"word": "camcorder",
+"emoji": "📹"
+},
+{
+"word": "moviecamera",
+"emoji": "🎥"
+},
+{
+"word": "projector",
+"emoji": "📽"
+},
+{
+"word": "filmstrip",
+"emoji": "🎞"
+},
+{
+"word": "telephone",
+"emoji": "📞"
+},
+{
+"word": "pager",
+"emoji": "📟"
+},
+{
+"word": "faxmachine",
+"emoji": "📠"
+},
+{
+"word": "television",
+"emoji": "📺"
+},
+{
+"word": "radio",
+"emoji": "📻"
+},
+{
+"word": "microphone",
+"emoji": "🎙"
+},
+{
+"word": "knobs",
+"emoji": "🎛"
+},
+{
+"word": "compass",
+"emoji": "🧭"
+},
+{
+"word": "stopwatch",
+"emoji": "⏱"
+},
+{
+"word": "kitchentimer",
+"emoji": "⏲"
+},
+{
+"word": "alarmclock",
+"emoji": "⏰"
+},
+{
+"word": "mantelclock",
+"emoji": "🕰"
+},
+{
+"word": "hourglass",
+"emoji": "⌛"
+},
+{
+"word": "satellitedish",
+"emoji": "📡"
+},
+{
+"word": "battery",
+"emoji": "🔋"
+},
+{
+"word": "plug",
+"emoji": "🔌"
+},
+{
+"word": "lightbulb",
+"emoji": "💡"
+},
+{
+"word": "flashlight",
+"emoji": "🔦"
+},
+{
+"word": "candle",
+"emoji": "🕯"
+},
+{
+"word": "extinguisher",
+"emoji": "🧯"
+},
+{
+"word": "oilbarrel",
+"emoji": "🛢"
+},
+{
+"word": "banknote",
+"emoji": "💸"
+},
+{
+"word": "dollar",
+"emoji": "💵"
+},
+{
+"word": "moneybag",
+"emoji": "💰"
+},
+{
+"word": "creditcard",
+"emoji": "💳"
+},
+{
+"word": "gemstone",
+"emoji": "💎"
+},
+{
+"word": "scales",
+"emoji": "⚖"
+},
+{
+"word": "toolbox",
+"emoji": "🧰"
+},
+{
+"word": "wrench",
+"emoji": "🔧"
+},
+{
+"word": "hammer",
+"emoji": "🔨"
+},
+{
+"word": "pickaxe",
+"emoji": "⚒"
+},
+{
+"word": "workshop",
+"emoji": "🛠"
+},
+{
+"word": "bolt",
+"emoji": "🔩"
+},
+{
+"word": "chain",
+"emoji": "⛓"
+},
+{
+"word": "brick",
+"emoji": "🧱"
+},
+{
+"word": "magnet",
+"emoji": "🧲"
+},
+{
+"word": "waterpistol",
+"emoji": "🔫"
+},
+{
+"word": "firecracker",
+"emoji": "🧨"
+},
+{
+"word": "axe",
+"emoji": "🪓"
+},
+{
+"word": "knife",
+"emoji": "🔪"
+},
+{
+"word": "dagger",
+"emoji": "🗡"
+},
+{
+"word": "shield",
+"emoji": "🛡"
+},
+{
+"word": "amphora",
+"emoji": "🏺"
+},
+{
+"word": "crystalball",
+"emoji": "🔮"
+},
+{
+"word": "barberpole",
+"emoji": "💈"
+},
+{
+"word": "alembic",
+"emoji": "⚗"
+},
+{
+"word": "telescope",
+"emoji": "🔭"
+},
+{
+"word": "microscope",
+"emoji": "🔬"
+},
+{
+"word": "hole",
+"emoji": "🕳"
+},
+{
+"word": "pill",
+"emoji": "💊"
+},
+{
+"word": "syringe",
+"emoji": "💉"
+},
+{
+"word": "dna",
+"emoji": "🧬"
+},
+{
+"word": "testtube",
+"emoji": "🧪"
+},
+{
+"word": "petridish",
+"emoji": "🧫"
+},
+{
+"word": "thermometer",
+"emoji": "🌡"
+},
+{
+"word": "broom",
+"emoji": "🧹"
+},
+{
+"word": "laundrybasket",
+"emoji": "🧺"
+},
+{
+"word": "toiletroll",
+"emoji": "🧻"
+},
+{
+"word": "toilet",
+"emoji": "🚽"
+},
+{
+"word": "faucet",
+"emoji": "🚰"
+},
+{
+"word": "shower",
+"emoji": "🚿"
+},
+{
+"word": "bathtub",
+"emoji": "🛁"
+},
+{
+"word": "soap",
+"emoji": "🧼"
+},
+{
+"word": "sponge",
+"emoji": "🧽"
+},
+{
+"word": "lotion",
+"emoji": "🧴"
+},
+{
+"word": "key",
+"emoji": "🔑"
+},
+{
+"word": "oldkey",
+"emoji": "🗝"
+},
+{
+"word": "door",
+"emoji": "🚪"
+},
+{
+"word": "couch",
+"emoji": "🛋"
+},
+{
+"word": "teddybear",
+"emoji": "🧸"
+},
+{
+"word": "painting",
+"emoji": "🖼"
+},
+{
+"word": "shoppingbags",
+"emoji": "🛍"
+},
+{
+"word": "trolley",
+"emoji": "🛒"
+},
+{
+"word": "present",
+"emoji": "🎁"
+},
+{
+"word": "balloon",
+"emoji": "🎈"
+},
+{
+"word": "carpstreamer",
+"emoji": "🎏"
+},
+{
+"word": "ribbon",
+"emoji": "🎀"
+},
+{
+"word": "confetti",
+"emoji": "🎊"
+},
+{
+"word": "partypopper",
+"emoji": "🎉"
+},
+{
+"word": "dolls",
+"emoji": "🎎"
+},
+{
+"word": "lantern",
+"emoji": "🏮"
+},
+{
+"word": "windchime",
+"emoji": "🎐"
+},
+{
+"word": "redenvelope",
+"emoji": "🧧"
+},
+{
+"word": "envelope",
+"emoji": "✉"
+},
+{
+"word": "parcel",
+"emoji": "📦"
+},
+{
+"word": "pricetag",
+"emoji": "🏷"
+},
+{
+"word": "mailbox",
+"emoji": "📪"
+},
+{
+"word": "scroll",
+"emoji": "📜"
+},
+{
+"word": "curlpage",
+"emoji": "📃"
+},
+{
+"word": "document",
+"emoji": "📄"
+},
+{
+"word": "bookmarktabs",
+"emoji": "📑"
+},
+{
+"word": "receipt",
+"emoji": "🧾"
+},
+{
+"word": "barchart",
+"emoji": "📊"
+},
+{
+"word": "chartup",
+"emoji": "📈"
+},
+{
+"word": "calendar",
+"emoji": "📅"
+},
+{
+"word": "cardindex",
+"emoji": "📇"
+},
+{
+"word": "cardbox",
+"emoji": "🗃"
+},
+{
+"word": "ballotbox",
+"emoji": "🗳"
+},
+{
+"word": "filecabinet",
+"emoji": "🗄"
+},
+{
+"word": "clipboard",
+"emoji": "📋"
+},
+{
+"word": "folder",
+"emoji": "📁"
+},
+{
+"word": "newspaper",
+"emoji": "📰"
+},
+{
+"word": "rolledpaper",
+"emoji": "🗞"
+},
+{
+"word": "notebook",
+"emoji": "📓"
+},
+{
+"word": "journal",
+"emoji": "📔"
+},
+{
+"word": "ledger",
+"emoji": "📒"
+},
+{
+"word": "redbook",
+"emoji": "📕"
+},
+{
+"word": "greenbook",
+"emoji": "📗"
+},
+{
+"word": "bluebook",
+"emoji": "📘"
+},
+{
+"word": "orangebook",
+"emoji": "📙"
+},
+{
+"word": "books",
+"emoji": "📚"
+},
+{
+"word": "openbook",
+"emoji": "📖"
+},
+{
+"word": "bookmark",
+"emoji": "🔖"
+},
+{
+"word": "link",
+"emoji": "🔗"
+},
+{
+"word": "paperclip",
+"emoji": "📎"
+},
+{
+"word": "clips",
+"emoji": "🖇"
+},
+{
+"word": "triangleruler",
+"emoji": "📐"
+},
+{
+"word": "ruler",
+"emoji": "📏"
+},
+{
+"word": "abacus",
+"emoji": "🧮"
+},
+{
+"word": "pushpin",
+"emoji": "📌"
+},
+{
+"word": "mappin",
+"emoji": "📍"
+},
+{
+"word": "scissors",
+"emoji": "✂"
+},
+{
+"word": "pen",
+"emoji": "🖊"
+},
+{
+"word": "fountainpen",
+"emoji": "🖋"
+},
+{
+"word": "nib",
+"emoji": "✒"
+},
+{
+"word": "paintbrush",
+"emoji": "🖌"
+},
+{
+"word": "crayon",
+"emoji": "🖍"
+},
+{
+"word": "memo",
+"emoji": "📝"
+},
+{
+"word": "pencil",
+"emoji": "✏"
+},
+{
+"word": "magnifier",
+"emoji": "🔍"
+},
+{
+"word": "padlockpen",
+"emoji": "🔏"
+},
+{
+"word": "padlock",
+"emoji": "🔒"
+},
+{
+"word": "unlocked",
+"emoji": "🔓"
+},
+{
+"word": "glasses",
+"emoji": "👓"
+},
+{
+"word": "sunglasses",
+"emoji": "🕶"
+},
+{
+"word": "goggles",
+"emoji": "🥽"
+},
+{
+"word": "labcoat",
+"emoji": "🥼"
+},
+{
+"word": "safetyvest",
+"emoji": "🦺"
+},
+{
+"word": "necktie",
+"emoji": "👔"
+},
+{
+"word": "tshirt",
+"emoji": "👕"
+},
+{
+"word": "jeans",
+"emoji": "👖"
+},
+{
+"word": "scarf",
+"emoji": "🧣"
+},
+{
+"word": "gloves",
+"emoji": "🧤"
+},
+{
+"word": "socks",
+"emoji": "🧦"
+},
+{
+"word": "dress",
+"emoji": "👗"
+},
+{
+"word": "kimono",
+"emoji": "👘"
+},
+{
+"word": "sari",
+"emoji": "🥻"
+},
+{
+"word": "swimsuit",
+"emoji": "🩱"
+},
+{
+"word": "briefs",
+"emoji": "🩲"
+},
+{
+"word": "shorts",
+"emoji": "🩳"
+},
+{
+"word": "bikini",
+"emoji": "👙"
+},
+{
+"word": "blouse",
+"emoji": "👚"
+},
+{
+"word": "coinpurse",
+"emoji": "👛"
+},
+{
+"word": "handbag",
+"emoji": "👜"
+},
+{
+"word": "clutch",
+"emoji": "👝"
+},
+{
+"word": "backpack",
+"emoji": "🎒"
+},
+{
+"word": "sandal",
+"emoji": "🩴"
+},
+{
+"word": "loafer",
+"emoji": "👞"
+},
+{
+"word": "sneaker",
+"emoji": "👟"
+},
+{
+"word": "hikingboot",
+"emoji": "🥾"
+},
+{
+"word": "flatshoe",
+"emoji": "🥿"
+},
+{
+"word": "stiletto",
+"emoji": "👠"
+},
+{
+"word": "slipper",
+"emoji": "👡"
+},
+{
+"word": "ballet",
+"emoji": "🩰"
+},
+{
+"word": "crown",
+"emoji": "👑"
+},
+{
+"word": "sunhat",
+"emoji": "👒"
+},
+{
+"word": "tophat",
+"emoji": "🎩"
+},
+{
+"word": "mortarboard",
+"emoji": "🎓"
+},
+{
+"word": "cap",
+"emoji": "🧢"
+},
+{
+"word": "helmet",
+"emoji": "⛑"
+},
+{
+"word": "lipstick",
+"emoji": "💄"
+},
+{
+"word": "ring",
+"emoji": "💍"
+},
+{
+"word": "briefcase",
+"emoji": "💼"
+},
+{
+"word": "umbrella",
+"emoji": "🌂"
+},
+{
+"word": "rainbrolly",
+"emoji": "☂"
+},
+{
+"word": "thread",
+"emoji": "🧵"
+},
+{
+"word": "yarn",
+"emoji": "🧶"
+},
+{
+"word": "football",
+"emoji": "⚽"
+},
+{
+"word": "basketball",
+"emoji": "🏀"
+},
+{
+"word": "gridiron",
+"emoji": "🏈"
+},
+{
+"word": "softball",
+"emoji": "🥎"
+},
+{
+"word": "tennis",
+"emoji": "🎾"
+},
+{
+"word": "volleyball",
+"emoji": "🏐"
+},
+{
+"word": "rugby",
+"emoji": "🏉"
+},
+{
+"word": "frisbee",
+"emoji": "🥏"
+},
+{
+"word": "billiards",
+"emoji": "🎱"
+},
+{
+"word": "pingpong",
+"emoji": "🏓"
+},
+{
+"word": "badminton",
+"emoji": "🏸"
+},
+{
+"word": "goalnet",
+"emoji": "🥅"
+},
+{
+"word": "hockeystick",
+"emoji": "🏒"
+},
+{
+"word": "fieldhockey",
+"emoji": "🏑"
+},
+{
+"word": "lacrosse",
+"emoji": "🥍"
+},
+{
+"word": "cricketbat",
+"emoji": "🏏"
+},
+{
+"word": "kite",
+"emoji": "🪁"
+},
+{
+"word": "golfflag",
+"emoji": "⛳"
+},
+{
+"word": "fishingrod",
+"emoji": "🎣"
+},
+{
+"word": "snorkel",
+"emoji": "🤿"
+},
+{
+"word": "boxingglove",
+"emoji": "🥊"
+},
+{
+"word": "judogi",
+"emoji": "🥋"
+},
+{
+"word": "runningshirt",
+"emoji": "🎽"
+},
+{
+"word": "skateboard",
+"emoji": "🛹"
+},
+{
+"word": "sled",
+"emoji": "🛷"
+},
+{
+"word": "iceskate",
+"emoji": "⛸"
+},
+{
+"word": "curling",
+"emoji": "🥌"
+},
+{
+"word": "ski",
+"emoji": "🎿"
+},
+{
+"word": "snowboard",
+"emoji": "🏂"
+},
+{
+"word": "barbell",
+"emoji": "🏋"
+},
+{
+"word": "dartboard",
+"emoji": "🎯"
+},
+{
+"word": "yoyo",
+"emoji": "🪀"
+},
+{
+"word": "gamepad",
+"emoji": "🎮"
+},
+{
+"word": "joystick",
+"emoji": "🕹"
+},
+{
+"word": "slotmachine",
+"emoji": "🎰"
+},
+{
+"word": "jigsaw",
+"emoji": "🧩"
+},
+{
+"word": "chesspawn",
+"emoji": "♟"
+},
+{
+"word": "theatermasks",
+"emoji": "🎭"
+},
+{
+"word": "palette",
+"emoji": "🎨"
+},
+{
+"word": "sheetmusic",
+"emoji": "🎼"
+},
+{
+"word": "karaoke",
+"emoji": "🎤"
+},
+{
+"word": "headphones",
+"emoji": "🎧"
+},
+{
+"word": "saxophone",
+"emoji": "🎷"
+},
+{
+"word": "guitar",
+"emoji": "🎸"
+},
+{
+"word": "piano",
+"emoji": "🎹"
+},
+{
+"word": "trumpet",
+"emoji": "🎺"
+},
+{
+"word": "violin",
+"emoji": "🎻"
+},
+{
+"word": "drum",
+"emoji": "🥁"
+},
+{
+"word": "banjo",
+"emoji": "🪕"
+},
+{
+"word": "bell",
+"emoji": "🔔"
+},
+{
+"word": "clapperboard",
+"emoji": "🎬"
+},
+{
+"word": "ticket",
+"emoji": "🎫"
+},
+{
+"word": "admission",
+"emoji": "🎟"
+},
+{
+"word": "trophy",
+"emoji": "🏆"
+},
+{
+"word": "medal",
+"emoji": "🏅"
+},
+{
+"word": "mahjong",
+"emoji": "🀄"
+},
+{
+"word": "hanafuda",
+"emoji": "🎴"
+},
+{
+"word": "automobile",
+"emoji": "🚗"
+},
+{
+"word": "taxi",
+"emoji": "🚕"
+},
+{
+"word": "jeep",
+"emoji": "🚙"
+},
+{
+"word": "bus",
+"emoji": "🚌"
+},
+{
+"word": "trolleybus",
+"emoji": "🚎"
+},
+{
+"word": "racecar",
+"emoji": "🏎"
+},
+{
+"word": "policecar",
+"emoji": "🚓"
+},
+{
+"word": "ambulance",
+"emoji": "🚑"
+},
+{
+"word": "firetruck",
+"emoji": "🚒"
+},
+{
+"word": "minivan",
+"emoji": "🚐"
+},
+{
+"word": "lorry",
+"emoji": "🚚"
+},
+{
+"word": "semitruck",
+"emoji": "🚛"
+},
+{
+"word": "tractor",
+"emoji": "🚜"
+},
+{
+"word": "scooter",
+"emoji": "🛴"
+},
+{
+"word": "bicycle",
+"emoji": "🚲"
+},
+{
+"word": "moped",
+"emoji": "🛵"
+},
+{
+"word": "motorcycle",
+"emoji": "🏍"
+},
+{
+"word": "tuktuk",
+"emoji": "🛺"
+},
+{
+"word": "siren",
+"emoji": "🚨"
+},
+{
+"word": "patrol",
+"emoji": "🚔"
+},
+{
+"word": "sedan",
+"emoji": "🚘"
+},
+{
+"word": "tramway",
+"emoji": "🚡"
+},
+{
+"word": "cablecar",
+"emoji": "🚠"
+},
+{
+"word": "suspension",
+"emoji": "🚟"
+},
+{
+"word": "tramcar",
+"emoji": "🚃"
+},
+{
+"word": "streetcar",
+"emoji": "🚋"
+},
+{
+"word": "mountainrail",
+"emoji": "🚞"
+},
+{
+"word": "monorail",
+"emoji": "🚝"
+},
+{
+"word": "bullettrain",
+"emoji": "🚄"
+},
+{
+"word": "shinkansen",
+"emoji": "🚅"
+},
+{
+"word": "lightrail",
+"emoji": "🚈"
+},
+{
+"word": "steamtrain",
+"emoji": "🚂"
+},
+{
+"word": "railway",
+"emoji": "🚆"
+},
+{
+"word": "subway",
+"emoji": "🚇"
+},
+{
+"word": "station",
+"emoji": "🚉"
+},
+{
+"word": "airplane",
+"emoji": "✈"
+},
+{
+"word": "takeoff",
+"emoji": "🛫"
+},
+{
+"word": "landing",
+"emoji": "🛬"
+},
+{
+"word": "propplane",
+"emoji": "🛩"
+},
+{
+"word": "airseat",
+"emoji": "💺"
+},
+{
+"word": "satellite",
+"emoji": "🛰"
+},
+{
+"word": "rocket",
+"emoji": "🚀"
+},
+{
+"word": "ufo",
+"emoji": "🛸"
+},
+{
+"word": "helicopter",
+"emoji": "🚁"
+},
+{
+"word": "canoe",
+"emoji": "🛶"
+},
+{
+"word": "sailboat",
+"emoji": "⛵"
+},
+{
+"word": "speedboat",
+"emoji": "🚤"
+},
+{
+"word": "yacht",
+"emoji": "🛥"
+},
+{
+"word": "liner",
+"emoji": "🛳"
+},
+{
+"word": "ferry",
+"emoji": "⛴"
+},
+{
+"word": "ship",
+"emoji": "🚢"
+},
+{
+"word": "anchor",
+"emoji": "⚓"
+},
+{
+"word": "fuelpump",
+"emoji": "⛽"
+},
+{
+"word": "roadworks",
+"emoji": "🚧"
+},
+{
+"word": "trafficlight",
+"emoji": "🚦"
+},
+{
+"word": "signal",
+"emoji": "🚥"
+},
+{
+"word": "busstop",
+"emoji": "🚏"
+},
+{
+"word": "worldmap",
+"emoji": "🗺"
+},
+{
+"word": "moai",
+"emoji": "🗿"
+},
+{
+"word": "liberty",
+"emoji": "🗽"
+},
+{
+"word": "tokyotower",
+"emoji": "🗼"
+},
+{
+"word": "castle",
+"emoji": "🏰"
+},
+{
+"word": "pagoda",
+"emoji": "🏯"
+},
+{
+"word": "stadium",
+"emoji": "🏟"
+},
+{
+"word": "ferriswheel",
+"emoji": "🎡"
+},
+{
+"word": "rollercoaster",
+"emoji": "🎢"
+},
+{
+"word": "carousel",
+"emoji": "🎠"
+},
+{
+"word": "fountain",
+"emoji": "⛲"
+},
+{
+"word": "parasol",
+"emoji": "⛱"
+},
+{
+"word": "island",
+"emoji": "🏝"
+},
+{
+"word": "desert",
+"emoji": "🏜"
+},
+{
+"word": "volcano",
+"emoji": "🌋"
+},
+{
+"word": "snowpeak",
+"emoji": "🏔"
+},
+{
+"word": "fuji",
+"emoji": "🗻"
+},
+{
+"word": "camping",
+"emoji": "🏕"
+},
+{
+"word": "tent",
+"emoji": "⛺"
+},
+{
+"word": "cottage",
+"emoji": "🏠"
+},
+{
+"word": "homegarden",
+"emoji": "🏡"
+},
+{
+"word": "houses",
+"emoji": "🏘"
+},
+{
+"word": "derelict",
+"emoji": "🏚"
+},
+{
+"word": "crane",
+"emoji": "🏗"
+},
+{
+"word": "factory",
+"emoji": "🏭"
+},
+{
+"word": "office",
+"emoji": "🏢"
+},
+{
+"word": "department",
+"emoji": "🏬"
+},
+{
+"word": "postoffice",
+"emoji": "🏣"
+},
+{
+"word": "eurpost",
+"emoji": "🏤"
+},
+{
+"word": "hospital",
+"emoji": "🏥"
+},
+{
+"word": "bank",
+"emoji": "🏦"
+},
+{
+"word": "hotel",
+"emoji": "🏨"
+},
+{
+"word": "minimart",
+"emoji": "🏪"
+},
+{
+"word": "school",
+"emoji": "🏫"
+},
+{
+"word": "chapel",
+"emoji": "💒"
+},
+{
+"word": "church",
+"emoji": "⛪"
+},
+{
+"word": "mosque",
+"emoji": "🕌"
+},
+{
+"word": "temple",
+"emoji": "🛕"
+},
+{
+"word": "synagogue",
+"emoji": "🕍"
+},
+{
+"word": "shrine",
+"emoji": "⛩"
+},
+{
+"word": "foggy",
+"emoji": "🌁"
+},
+{
+"word": "nightcity",
+"emoji": "🌃"
+},
+{
+"word": "skyline",
+"emoji": "🏙"
+},
+{
+"word": "sunrise",
+"emoji": "🌄"
+},
+{
+"word": "sunset",
+"emoji": "🌅"
+},
+{
+"word": "twilight",
+"emoji": "🌇"
+},
+{
+"word": "bridge",
+"emoji": "🌉"
+},
+{
+"word": "hotspring",
+"emoji": "♨"
+},
+{
+"word": "earth",
+"emoji": "🌍"
+},
+{
+"word": "americas",
+"emoji": "🌎"
+},
+{
+"word": "asia",
+"emoji": "🌏"
+},
+{
+"word": "globe",
+"emoji": "🌐"
+},
+{
+"word": "waning",
+"emoji": "🌖"
+},
+{
+"word": "sun",
+"emoji": "☀"
+},
+{
+"word": "star",
+"emoji": "⭐"
+},
+{
+"word": "glowstar",
+"emoji": "🌟"
+},
+{
+"word": "shootingstar",
+"emoji": "🌠"
+},
+{
+"word": "cloud",
+"emoji": "☁"
+},
+{
+"word": "thunderstorm",
+"emoji": "⛈"
+},
+{
+"word": "overcast",
+"emoji": "🌥"
+},
+{
+"word": "sunshower",
+"emoji": "🌦"
+},
+{
+"word": "rainy",
+"emoji": "🌧"
+},
+{
+"word": "snowing",
+"emoji": "🌨"
+},
+{
+"word": "lightning",
+"emoji": "🌩"
+},
+{
+"word": "tornado",
+"emoji": "🌪"
+},
+{
+"word": "cyclone",
+"emoji": "🌀"
+},
+{
+"word": "rainbow",
+"emoji": "🌈"
+},
+{
+"word": "raindrop",
+"emoji": "☔"
+},
+{
+"word": "snowflake",
+"emoji": "❄"
+},
+{
+"word": "snowman",
+"emoji": "☃"
+},
+{
+"word": "snowmanball",
+"emoji": "⛄"
+},
+{
+"word": "comet",
+"emoji": "☄"
+},
+{
+"word": "flame",
+"emoji": "🔥"
+},
+{
+"word": "droplet",
+"emoji": "💧"
+},
+{
+"word": "wave",
+"emoji": "🌊"
+},
+{
+"word": "milkyway",
+"emoji": "🌌"
+},
+{
+"word": "saturn",
+"emoji": "🪐"
+},
+{
+"word": "pumpkin",
+"emoji": "🎃"
+},
+{
+"word": "tooth",
+"emoji": "🦷"
+},
+{
+"word": "bone",
+"emoji": "🦴"
+},
+{
+"word": "brain",
+"emoji": "🧠"
+},
+{
+"word": "cobweb",
+"emoji": "🕸"
+},
+{
+"word": "bellhop",
+"emoji": "🛎"
+},
+{
+"word": "luggage",
+"emoji": "🧳"
+},
+{
+"word": "sleeper",
+"emoji": "🛌"
+},
+{
+"word": "razor",
+"emoji": "🪒"
+},
+{
+"word": "diyalamp",
+"emoji": "🪔"
+},
+{
+"word": "parachute",
+"emoji": "🪂"
+},
+{
+"word": "safetypin",
+"emoji": "🧷"
+},
+{
+"word": "bowling",
+"emoji": "🎳"
+},
+{
+"word": "circustent",
+"emoji": "🎪"
+},
+{
+"word": "swords",
+"emoji": "⚔"
+},
+{
+"word": "trident",
+"emoji": "🔱"
+},
+{
+"word": "fleurdelis",
+"emoji": "⚜"
+},
+{
+"word": "posthorn",
+"emoji": "📯"
+},
+{
+"word": "loudspeaker",
+"emoji": "📢"
+},
+{
+"word": "megaphone",
+"emoji": "📣"
+},
+{
+"word": "eyeball",
+"emoji": "👁"
+},
+{
+"word": "sandglass",
+"emoji": "⏳"
+},
+{
+"word": "oldphone",
+"emoji": "☎"
+},
+{
+"word": "wastebasket",
+"emoji": "🗑"
+},
+{
+"word": "spiralpad",
+"emoji": "🗒"
+},
+{
+"word": "deskcalendar",
+"emoji": "🗓"
+},
+{
+"word": "clamp",
+"emoji": "🗜"
+},
+{
+"word": "chimpanzee",
+"emoji": "🐒"
+},
+{
+"word": "ratty",
+"emoji": "🐀"
+},
+{
+"word": "dragonhead",
+"emoji": "🐲"
+},
+{
+"word": "snout",
+"emoji": "🐽"
+},
+{
+"word": "bactrian",
+"emoji": "🐫"
+},
+{
+"word": "guidedog",
+"emoji": "🦮"
+},
+{
+"word": "duckling",
+"emoji": "🐥"
+},
+{
+"word": "hatching",
+"emoji": "🐣"
+},
+{
+"word": "oyster",
+"emoji": "🦪"
+},
+{
+"word": "microbe",
+"emoji": "🦠"
+},
+{
+"word": "mooncake",
+"emoji": "🥮"
+},
+{
+"word": "cheers",
+"emoji": "🍻"
+},
+{
+"word": "greenapple",
+"emoji": "🍏"
+},
+{
+"word": "parsnip",
+"emoji": "🥕"
+},
+{
+"word": "sweetpotato",
+"emoji": "🍠"
+},
+{
+"word": "tart",
+"emoji": "🥧"
+},
+{
+"word": "mochi",
+"emoji": "🍡"
+},
+{
+"word": "tusker",
+"emoji": "🐗"
+},
+{
+"word": "bartlett",
+"emoji": "🍐"
+},
+{
+"word": "sakebottle",
+"emoji": "🍶"
+},
+{
+"word": "cogwheel",
+"emoji": "⚙"
+},
+{
+"word": "overcoat",
+"emoji": "🧥"
+},
+{
+"word": "bootie",
+"emoji": "👢"
+},
+{
+"word": "longbow",
+"emoji": "🏹"
+},
+{
+"word": "gamedice",
+"emoji": "🎲"
+},
+{
+"word": "seashore",
+"emoji": "🏖"
+},
+{
+"word": "alps",
+"emoji": "⛰"
+},
+{
+"word": "tramline",
+"emoji": "🚊"
+},
+{
+"word": "coffee",
+"emoji": "☕"
+},
+{
+"word": "moonviewing",
+"emoji": "🎑"
+},
+{
+"word": "fireworks",
+"emoji": "🎆"
+},
+{
+"word": "sparkler",
+"emoji": "🎇"
+},
+{
+"word": "flashcamera",
+"emoji": "📸"
+},
+{
+"word": "motorway",
+"emoji": "🛣"
+},
+{
+"word": "railtrack",
+"emoji": "🛤"
+},
+{
+"word": "stopsign",
+"emoji": "🛑"
+},
+{
+"word": "nationalpark",
+"emoji": "🏞"
+},
+{
+"word": "colonnade",
+"emoji": "🏛"
+},
+{
+"word": "passport",
+"emoji": "🛂"
+},
+{
+"word": "baseball",
+"emoji": "⚾"
+},
+{
+"word": "bandage",
+"emoji": "🩹"
+},
+{
+"word": "stethoscope",
+"emoji": "🩺"
+},
+{
+"word": "whitecane",
+"emoji": "🦯"
+},
+{
+"word": "wheelchair",
+"emoji": "🦼"
+},
+{
+"word": "pushchair",
+"emoji": "🦽"
+},
+{
+"word": "mattress",
+"emoji": "🛏"
+},
+{
+"word": "oncomingbus",
+"emoji": "🚍"
+},
+{
+"word": "cabride",
+"emoji": "🚖"
+},
+{
+"word": "cityscape",
+"emoji": "🌆"
+},
+{
+"word": "faders",
+"emoji": "🎚"
+},
+{
+"word": "dividers",
+"emoji": "🗂"
+},
+{
+"word": "openfolder",
+"emoji": "📂"
+},
+{
+"word": "inbox",
+"emoji": "📥"
+},
+{
+"word": "openmailbox",
+"emoji": "📬"
+},
+{
+"word": "lockkey",
+"emoji": "🔐"
+},
+{
+"word": "mediumspeaker",
+"emoji": "🔉"
+},
+{
+"word": "callingphone",
+"emoji": "📲"
+},
+{
+"word": "santa",
+"emoji": "🎅"
+},
+{
+"word": "mermaid",
+"emoji": "🧜"
+},
+{
+"word": "fairy",
+"emoji": "🧚"
+},
+{
+"word": "robot",
+"emoji": "🤖"
+},
+{
+"word": "alien",
+"emoji": "👽"
+},
+{
+"word": "ghost",
+"emoji": "👻"
+},
+{
+"word": "genie",
+"emoji": "🧞"
+},
+{
+"word": "vampire",
+"emoji": "🧛"
+},
+{
+"word": "elf",
+"emoji": "🧝"
+},
+{
+"word": "zombie",
+"emoji": "🧟"
+},
+{
+"word": "superhero",
+"emoji": "🦸"
+},
+{
+"word": "sparklingwine",
+"emoji": "🍾"
+},
+{
+"word": "policeman",
+"emoji": "👮"
+},
+{
+"word": "builder",
+"emoji": "👷"
+},
+{
+"word": "prince",
+"emoji": "🤴"
+},
+{
+"word": "princess",
+"emoji": "👸"
+}
+]

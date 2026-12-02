@@ -1,0 +1,11 @@
+﻿{
+  "min_build": 9,
+  "major": [
+    "Workout history can now be edited and deleted: change the name, date, times, gym, exercises and check-in, or hold and drag a workout to the dustbin"
+  ],
+  "minor": [
+    "Notes and feedback messages are deleted the same way, by holding and dragging to the dustbin",
+    "Deleting a workout, feedback message or photo now also removes its photos and voice notes from your server",
+    "Removing a set in the exercise editor can be undone"
+  ]
+}

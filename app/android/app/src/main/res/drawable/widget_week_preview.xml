@@ -1,0 +1,13 @@
+<!-- Picker preview of the week row (replaced by a Canvas bitmap at runtime). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp" android:height="40dp"
+    android:viewportWidth="280" android:viewportHeight="40">
+    <path android:fillColor="#966A58FA" android:pathData="M8,10h104a12,12 0,0 1,0 24h-104a12,12 0,0 1,0 -24z"/>
+    <path android:fillColor="#FF8C7DFF" android:pathData="M20,12a10,10 0,1 1,0 20a10,10 0,1 1,0 -20z"/>
+    <path android:fillColor="#FF5FA8FF" android:pathData="M60,12a10,10 0,1 1,0 20a10,10 0,1 1,0 -20z"/>
+    <path android:fillColor="#FF7FB2FF" android:pathData="M100,15a7,7 0,1 1,0 14a7,7 0,1 1,0 -14z"/>
+    <path android:fillColor="#33FFFFFF" android:pathData="M140,17a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z"/>
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:pathData="M180,10.5a11.5,11.5 0,1 1,0 23a11.5,11.5 0,1 1,0 -23z"/>
+    <path android:fillColor="#33FFFFFF" android:pathData="M220,17a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z"/>
+    <path android:fillColor="#33FFFFFF" android:pathData="M260,17a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z"/>
+</vector>

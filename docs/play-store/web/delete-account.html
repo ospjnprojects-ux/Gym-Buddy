@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Delete your Gym Buddy account and data</title>
+<!--
+  Google Play "Delete account URL" page for Gym Buddy. Self-contained: no scripts, no external files, no cookies.
+  Before publishing, replace every [SQUARE BRACKET] placeholder (contact address, developer name, date).
+  Source of truth for the text: docs/play-store/ACCOUNT_DELETION.md. Keep both in step.
+-->
+<style>
+  :root { --bg:#fbfaff; --fg:#1b1b21; --muted:#5d5c69; --card:#ffffff; --line:#dcdae6; --accent:#4f46b8; --warn:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#131318; --fg:#e5e1ec; --muted:#aaa7b6; --card:#1c1b22; --line:#35343f; --accent:#c4c0ff; --warn:#ffb4ab; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 8px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+  p, li { margin:6px 0; }
+  ul, ol { padding-left:1.3em; }
+  .lead { color:var(--muted); font-size:1.05rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .path { font-weight:600; }
+  .warn { color:var(--warn); font-weight:600; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-top:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  code { font-family:ui-monospace,Consolas,monospace; font-size:.95em; }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Delete your Gym Buddy account and data</h1>
+  <p class="lead">Gym Buddy keeps your data on your phone. You only have an account if you connected the app
+    to a GymBuddy server.</p>
+
+  <div class="card">
+    <p><strong>Gym Buddy is open source and self-hosted.</strong> A GymBuddy server is a program that runs on
+      a computer that you (or someone you chose, for example a friend who invited you) control. Your account
+      and any data you synced live <strong>on that server</strong>, not with the app developer. The developer
+      does not run a server for Google Play users and cannot see or delete data on servers run by other people.</p>
+  </div>
+
+  <h2>1. You use "Use without a server"</h2>
+  <p>There is no account anywhere: everything is on your phone. To delete all of it:</p>
+  <ul>
+    <li>In the app: <span class="path">Settings &gt; Privacy and backup &gt; Delete all data on this phone</span>, type
+      DELETE and confirm. Or</li>
+    <li>Android <span class="path">Settings &gt; Apps &gt; Gym Buddy &gt; Storage &gt; Clear storage</span>, or uninstall the app.</li>
+  </ul>
+
+  <h2>2. You have an account on a GymBuddy server: delete it in the app</h2>
+  <ol>
+    <li>Open Gym Buddy and sign in.</li>
+    <li>Go to <span class="path">Settings &gt; Privacy and backup &gt; Delete my account</span>.</li>
+    <li>Read what will be deleted, type <strong>DELETE</strong> and enter your password.</li>
+    <li>Tap <strong>Delete my account</strong>. The server deletes your account at once; then the app erases
+      itself on your phone and starts fresh.</li>
+  </ol>
+  <p class="warn">This cannot be undone. There is no waiting period.</p>
+
+  <h2>3. Delete without the app</h2>
+  <p>If you no longer have the app or cannot sign in:</p>
+  <ul>
+    <li><strong>Your server is run by someone else</strong> (for example the person who invited you): ask that
+      person. They can delete your account on the server computer with the command
+      <code>gymbuddy users delete &lt;username&gt;</code>. It removes exactly the same data as the button in the app.</li>
+    <li><strong>You run the server yourself:</strong> on the server computer run
+      <code>gymbuddy users delete &lt;username&gt;</code>.</li>
+    <li><strong>The server is run by the app developer</strong> (only if you were invited to it): email
+      <strong>[CONTACT EMAIL]</strong> with the subject "Delete my Gym Buddy account", your username and the
+      server address you used. Do not send your password. We confirm and delete within 30 days, usually much
+      sooner.</li>
+  </ul>
+
+  <h2>What is deleted, and what is kept</h2>
+  <table>
+    <tr><th>Deleted from the server</th><td>
+      Your account (username, password, every phone signed in to it); everything you synced (workouts, sessions,
+      notes, gyms and locations, machines, exercises, day marks, food diary); feedback messages and voice notes;
+      your encrypted backup and its PIN recovery; problem reports sent from your phones; your food name answers.
+      The same data is also removed from the server's own database backup copies.</td></tr>
+    <tr><th>Erased on your phone</th><td>Everything Gym Buddy keeps on the phone, including the encryption key
+      of the backup.</td></tr>
+    <tr><th>Kept</th><td>Packaged-product data and label photos you chose to share with your server. They are
+      stored without any name or account, so nobody can tell they came from you. Server logs never contain your
+      username, your data or your password.</td></tr>
+  </table>
+  <p>Nothing else is kept after deletion, except where the law requires it.</p>
+
+  <h2>Only some data, not the account</h2>
+  <p>In the app, <span class="path">Settings &gt; Privacy &gt; Delete my synced data from the server</span> deletes
+    your synced workouts, sessions, notes, locations, machines, exercises, day marks and food entries but keeps
+    your account. Each kind of sync can also be switched off in <span class="path">Settings &gt; Privacy</span>.</p>
+
+  <footer>
+    <p>Gym Buddy by [DEVELOPER NAME]. Contact: [CONTACT EMAIL]. Privacy policy: [PRIVACY POLICY URL].
+      Last updated: [DATE].</p>
+  </footer>
+</main>
+</body>
+</html>

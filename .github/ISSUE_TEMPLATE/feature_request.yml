@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest an idea or an improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Please search existing issues first. Keep personal data out of the request.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Phone app (Android)
+        - Server
+        - Control panel (Windows)
+        - CLI / MCP
+        - Deploy kit (Linux / Jetson / Docker)
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "When I log a workout at the gym, I ..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy impact
+      description: Would this send new data to the server or a third party, or need a new permission? GymBuddy keeps user data on the phone or end-to-end encrypted by default.

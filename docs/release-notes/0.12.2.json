@@ -1,0 +1,10 @@
+{
+  "min_build": 16,
+  "major": [
+    "Fixes the day streak not counting: every way of starting a workout now checks whether you are at your gym",
+    "A day that did not count now tells you why in its day details"
+  ],
+  "minor": [
+    "The streak calendar no longer draws dates outside its card while it collapses or expands"
+  ]
+}

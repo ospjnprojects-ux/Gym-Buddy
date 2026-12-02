@@ -1,0 +1,11 @@
+﻿{
+  "major": [
+    "Drag a session, exercise or routine to the dustbin at the top of the screen to delete it (with Undo)",
+    "New bottom navigation bar (Today, Routines, Progress, More) and bottom action buttons for one-handed use"
+  ],
+  "minor": [
+    "Sessions on the Today page can now be deleted, including one in progress",
+    "The app now identifies itself to your server so the server app can show connected devices",
+    "Larger touch targets"
+  ]
+}

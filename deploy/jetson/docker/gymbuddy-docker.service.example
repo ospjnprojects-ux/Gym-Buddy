@@ -1,0 +1,42 @@
+# GymBuddy server as a Docker container, run by systemd (OPTION B; not installed by default).
+# Use INSTEAD of deploy/jetson/systemd/gymbuddy.service:
+#   sudo cp deploy/jetson/docker/gymbuddy-docker.service.example /etc/systemd/system/gymbuddy.service
+#   sudo systemctl daemon-reload && sudo systemctl enable --now gymbuddy
+# The backup and health timers work unchanged (same data folder, same port).
+#
+# --network host on purpose: the server treats requests from 127.0.0.1 as "this machine" (admin CLI,
+# health check). With Docker's default bridge network every request would come from 172.17.0.1.
+# Replace 999:999 with the ids printed by:  id -u gymbuddy ; id -g gymbuddy
+#
+# Update: rebuild the image (docker build ... -t gymbuddy-server:local) and sudo systemctl restart gymbuddy.
+# Keep the previous image as a rollback: docker tag gymbuddy-server:local gymbuddy-server:previous (before building).
+
+[Unit]
+Description=GymBuddy server (Docker container)
+After=docker.service network-online.target
+Requires=docker.service
+RequiresMountsFor=/var/lib/gymbuddy
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/gymbuddy/gymbuddy.env
+ExecStartPre=-/usr/bin/docker rm -f gymbuddy
+ExecStart=/usr/bin/docker run --rm --name gymbuddy \
+    --network host \
+    --user 999:999 \
+    --env-file /etc/gymbuddy/gymbuddy.env \
+    -v /var/lib/gymbuddy/data:/var/lib/gymbuddy/data \
+    --memory 2g --memory-swap 2g --pids-limit 256 \
+    --read-only --tmpfs /tmp:rw,size=256m \
+    --cap-drop ALL --security-opt no-new-privileges \
+    --log-driver journald \
+    gymbuddy-server:local
+ExecStop=/usr/bin/docker stop -t 30 gymbuddy
+Restart=on-failure
+RestartSec=5
+SyslogIdentifier=gymbuddy
+
+[Install]
+WantedBy=multi-user.target

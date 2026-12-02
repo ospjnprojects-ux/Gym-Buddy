@@ -1,0 +1,12 @@
+﻿{
+  "major": [
+    "Every set can now have its own weight and reps - log pyramids, ramps and drop sets",
+    "Ramp: add the same weight increase to every set in one gesture"
+  ],
+  "minor": [
+    "Swipe up or down on a set to change its weight quickly",
+    "Exercise cards show each set's weight; Same-as-last-time copies every set",
+    "Progress charts and volume now use per-set weights",
+    "Unfinished plans from past days now show on Today so you can start or remove them"
+  ]
+}

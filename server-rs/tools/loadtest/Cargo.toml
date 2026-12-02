@@ -1,0 +1,15 @@
+[package]
+name = "gb-loadtest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Load generator for the GymBuddy server: N concurrent phones doing /api/sync over keep-alive HTTP/1.1"
+
+[[bin]]
+name = "gb-loadtest"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+serde_json.workspace = true

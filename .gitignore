@@ -1,0 +1,121 @@
+# GymBuddy root .gitignore
+# Rule of thumb: source code, docs, test goldens and small assets go to git.
+# Real data, secrets, build outputs, virtual environments and big binaries never do.
+# See docs/REPO_AUDIT.md for why each block exists.
+
+# ---------------------------------------------------------------- real data (PRIVATE)
+# Everything the server writes: database, backups, vault (encrypted user data), media
+# (voice notes / photos), product photos, logs, admin token, pairing QR, published APK.
+# The server recreates this folder on first start.
+server/data/
+# any other copy of a GymBuddy database or backup, wherever it lands
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.db.bak*
+*.sqlite
+*.sqlite3
+# a data folder copied for testing or a restore
+data-backup*/
+restore-*/
+
+# ---------------------------------------------------------------- secrets
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+admin_token
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+keystore.properties
+upload-keystore*
+google-services.json
+service-account*.json
+play-service-account*.json
+local.properties
+# tunnel credentials (Cloudflare named tunnels, Tailscale auth keys)
+.cloudflared/
+cloudflared-*.json
+tailscale-authkey*
+# pairing / connect QR codes carry a token
+pairing-qr.png
+qr.png
+
+# ---------------------------------------------------------------- build outputs
+build/
+.dart_tool/
+.gradle/
+.kotlin/
+.cxx/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.apk
+*.aab
+*.idsig
+app.*.symbols
+app.*.map.json
+desktop/build/
+desktop/.dart_tool/
+desktop/windows/flutter/ephemeral/
+*.pdb
+# Rust (future gymbuddy-server)
+target/
+
+# ---------------------------------------------------------------- test junk
+# flutter golden-test failure images (regenerated on every failing run)
+**/test/failures/
+coverage/
+
+# ---------------------------------------------------------------- Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------- big third-party binaries / ML models
+# cloudflared.exe (~53 MB): download it, see tools/cloudflared/README.md
+tools/cloudflared/*.exe
+tools/cloudflared/cloudflared
+# label benchmark: models (~340 MB of .onnx), photos and outputs stay local
+tools/label_bench/models/
+tools/label_bench/photos/
+tools/label_bench/raw/
+tools/label_bench/out/
+*.onnx
+*.tflite
+*.safetensors
+
+# ---------------------------------------------------------------- IDE / OS
+*.iml
+*.ipr
+*.iws
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------- logs / runtime files
+*.log
+server.pid
+
+# ---------------------------------------------------------------- owner's private working notes
+# Personal notes (names, devices, home network, habits) live here and are never pushed.
+private/
+*.private.md

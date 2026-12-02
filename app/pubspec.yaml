@@ -1,0 +1,64 @@
+name: gymbuddy
+description: "Gym Buddy - offline-first workout log and notes with LAN sync."
+publish_to: 'none'
+
+version: 0.17.0+43
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.4
+  shared_preferences: ^2.5.5
+  http: ^1.6.0
+  path: ^1.9.0
+  crypto: ^3.0.6
+  uuid: ^4.6.0
+  package_info_plus: ^10.2.2
+  geolocator: ^14.1.1
+  flutter_secure_storage: ^11.2.0
+  mobile_scanner: ^7.4.2
+  url_launcher: ^6.3.2
+  image_picker: ^1.2.3
+  record: ^7.1.1
+  wakelock_plus: ^1.8.0
+  audioplayers: ^6.8.1
+  path_provider: ^2.1.6
+  video_player: ^2.14.1
+  cryptography: ^2.9.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.3
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  # Android build flavors (android/app/build.gradle.kts): 'sideload' = the APK the server
+  # hosts (self-updates), 'play' = Google Play build (no self-update). A plain
+  # 'flutter build apk' builds sideload, as before.
+  default-flavor: sideload
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/yoga_drum.wav
+    - assets/sounds/yoga_bell.wav
+    - assets/vault/bip39_english.txt
+    - assets/vault/objects.json
+    - assets/reminders/messages.json
+    - assets/food/
+
+# Android launcher icons (ADDENDUM E): `dart run flutter_launcher_icons`.
+# The foreground PNG already keeps the dumbbell inside the adaptive safe zone.
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/icon/gymbuddy_phone_icon.png"
+  adaptive_icon_background: "#6A58FA"
+  adaptive_icon_foreground: "assets/icon/gymbuddy_phone_icon_fg.png"
+  adaptive_icon_foreground_inset: 0
+  adaptive_icon_monochrome: "assets/icon/gymbuddy_phone_icon_fg.png"
+  min_sdk_android: 21
+

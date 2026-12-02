@@ -1,0 +1,13 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "A graph-first Progress tab: a streak week that curls like a wheel and opens into a month calendar, with unbroken lines joining consecutive workout days",
+    "Session time graphs numbered by how many times you have done each session, in the session's own colour",
+    "Body weight, exercise weight and nutrition graphs, plus your progress photos day by day"
+  ],
+  "minor": [
+    "Exercise graphs take the colour of the session each point came from",
+    "Photos stay on your phone",
+    "Almost no text, just the numbers you touch"
+  ]
+}

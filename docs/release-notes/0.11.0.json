@@ -1,0 +1,15 @@
+﻿{
+  "min_build": 16,
+  "major": [
+    "Home-screen widgets: your streak, your week and your next gym time, right on your home screen",
+    "Smart reminders: the app learns when you usually go to the gym and nudges you to prepare and to leave on time",
+    "Set a target gym time and see how close you start to it, with a score for every workout",
+    "Reminders to weigh yourself, take progress photos and keep your weekly goal and streak alive"
+  ],
+  "minor": [
+    "Optional presence detection at your gym so the app does not nudge you when you are already there",
+    "Optional travel time with traffic from a provider you choose, so the reminder tells you when to leave",
+    "A Gym time card in Progress with deviation graphs and your average score",
+    "Everything stays on your phone; location and travel lookups are strictly opt-in"
+  ]
+}
