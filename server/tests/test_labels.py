@@ -128,6 +128,9 @@ class Svc(L.LabelService):
 
     def config(self):
         c = super().config()
+        # the engine of every test run is THIS Python + the fake worker, never the optional label venv
+        # (tools/label_bench/.venv exists on a developer machine but not on a fresh clone or CI)
+        c["python"] = sys.executable
         c.update(self.over)
         return c
 

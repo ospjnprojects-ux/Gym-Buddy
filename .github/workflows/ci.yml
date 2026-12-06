@@ -85,6 +85,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
+          # pinned to the version the project is developed and analysed with; newer Flutter releases add
+          # new lints that would fail the build. Raise it on purpose, together with the code fixes.
+          flutter-version: "3.47.5"
           channel: stable
           cache: true
       - name: flutter pub get
