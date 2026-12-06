@@ -1,0 +1,11 @@
+{
+  "min_build": 16,
+  "major": [
+    "Delete your account: Settings > Privacy and backup > 'Delete my account'. It asks for your password and for you to type DELETE, then removes your account and everything stored for it on the server (workouts, food, notes, photos, backups). The phone is signed out and its local copy is cleared. This cannot be undone",
+    "If you use Gym Buddy without a server, Settings > Privacy and backup has 'Delete all data on this phone', which wipes the local profile and returns the app to its first screen"
+  ],
+  "minor": [
+    "The Google Play edition has no self-update and no 'install unknown apps' permission; updates come from the store",
+    "The server can also delete a user from its control panel or with 'gymbuddy users delete <name>'"
+  ]
+}

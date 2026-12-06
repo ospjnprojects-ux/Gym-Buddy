@@ -2,7 +2,7 @@ name: gymbuddy
 description: "Gym Buddy - offline-first workout log and notes with LAN sync."
 publish_to: 'none'
 
-version: 0.17.0+43
+version: 0.17.1+44
 
 environment:
   sdk: ^3.13.4

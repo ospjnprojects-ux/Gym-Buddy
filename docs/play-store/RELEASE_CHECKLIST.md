@@ -35,7 +35,7 @@ unless said otherwise.
 
 - [ ] `app\pubspec.yaml` line `version: X.Y.Z+N`. **N (versionCode) must be higher than every
       build ever uploaded to Play** (and normally matches the server's sideload numbering:
-      0.17.0+43 today). Change it when needed; write `docs\release-notes\<X.Y.Z>.json` as the
+      0.17.1+44 today). Change it when needed; write `docs\release-notes\<X.Y.Z>.json` as the
       project's rule says.
 
 ## 4. Build the bundle
